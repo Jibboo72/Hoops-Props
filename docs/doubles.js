@@ -42,7 +42,8 @@
     var o2=$("boost"); o2.innerHTML=""; bo.forEach(function(p){o2.appendChild(item(p))});
     $("topNote").textContent="The players most likely to get a "+name()+" tonight.";
     $("boostNote").textContent="Players whose chance tonight is furthest above their own usual rate (only players who usually do it at least "+Math.round(MIN_TYP[kind]*100)+"% of the time). A bump comes from more minutes, a faster game or a friendlier matchup.";
-    $("rest").textContent=rest.length?("Everyone else tonight is rated 1%: "+rest.map(function(p){return p.name}).join(", ")+"."):"";
+    var RESTMAX=8, rs=rest.slice(0,RESTMAX);   // closest to the pool cutoff first
+    $("rest").textContent=rest.length?("Don't bet, rated 1%: "+rs.map(function(p){return p.name}).join(", ")+(rest.length>RESTMAX?" and "+(rest.length-RESTMAX)+" more":"")+"."):"";
     $("poolNote").textContent=ps.length+" of "+all.length+" players tonight are in the "+(kind==="dd"?"2x":"3x")+" pool (at least "+Math.round(POOL[kind]*100)+"% to get a "+name()+").";
     var tb=$("all"); tb.innerHTML="";
     ps.sort(function(a,b){return P(b)-P(a)}).forEach(function(p){
@@ -77,10 +78,34 @@
     var two=rr.formats["2"], three=rr.formats["3"];
     $("rrFoot").textContent=(rr.notes||[]).join(" ")+" At the best price for each leg: 2-pick "+money(two.best_price.exp_profit)+", 3-pick "+money(three.best_price.exp_profit)+".";
   }
+  // Estimated money for a night's 6: 2-team round robin (15 x $2) and 3-team (20 x $1.50), one best price per player.
+  // Players with no logged price are paid at fair price less 7% (same rule as parlay.py). Did-not-play legs are voided.
+  var dec=function(pr){return pr>0?1+pr/100:1+100/Math.abs(pr)};
+  function nightMoney(n){
+    var legs=n.picks.map(function(p){
+      var pr=n.prices&&n.prices[p.name], est=false, d;
+      if(typeof pr==="number") d=dec(pr); else { est=true; d=0.93/Math.max(p.chance||0.05,0.05); }
+      return {hit:p.hit,d:Math.max(d,1.01),est:est};
+    });
+    var res={est:legs.some(function(l){return l.est})};
+    [[2,2.0,"two"],[3,1.5,"three"]].forEach(function(f){
+      var k=f[0], st=f[1], ret=0, cnt=0;
+      (function rec(i,left,win,mult){
+        if(left===0){cnt++; if(win) ret+=st*mult; return;}
+        if(legs.length-i<left) return;
+        var l=legs[i];
+        rec(i+1,left-1,win&&l.hit!==0,mult*(l.hit===-1?1:l.d));
+        rec(i+1,left,win,mult);
+      })(0,k,true,1);
+      res[f[2]]=ret-cnt*st;
+    });
+    return res;
+  }
+  var usd=function(v){return (v<0?"−$":"+$")+Math.abs(v).toFixed(2)};
   function renderSix(){
     var key=kind, nights=[], seen={};
     ((SIX&&SIX.markets&&SIX.markets[key]&&SIX.markets[key].nights)||[]).forEach(function(n){
-      seen[n.date]=1; nights.push({date:n.date,hits:n.hits,graded:6,picks:n.picks.map(function(p){return {name:p.name,hit:p.hit}})});
+      seen[n.date]=1; nights.push({date:n.date,hits:n.hits,graded:6,picks:n.picks.map(function(p){return {name:p.name,hit:p.hit,chance:p.chance}})});
     });
     var pk=function(r){return kind==="dd"?r.p_dd:r.p_td}, byDay={};
     LOG.forEach(function(r){(byDay[r.date]=byDay[r.date]||[]).push(r)});
@@ -89,20 +114,27 @@
       var t=byDay[d].sort(function(a,b){return pk(b)-pk(a)}).slice(0,6);
       if(t.length<6||t.some(function(r){return r["hit_"+key]===null||r["hit_"+key]===undefined})) return;   // wait until all six are graded
       nights.push({date:d,hits:t.filter(function(r){return r["hit_"+key]===1}).length,graded:t.filter(function(r){return r["hit_"+key]!==-1}).length,
-        picks:t.map(function(r){return {name:r.name,hit:r["hit_"+key]}})});
+        picks:t.map(function(r){return {name:r.name,hit:r["hit_"+key],chance:pk(r)}})});
     });
+    var px={}; LOG.forEach(function(r){ if(typeof r.dd_price==="number") (px[r.date]=px[r.date]||{})[r.name]=r.dd_price; });
+    nights.forEach(function(n){ n.prices=px[n.date]; });
     nights.sort(function(a,b){return a.date<b.date?1:-1});
-    var tb=$("sixLog"); tb.innerHTML="";
+    var tb=$("sixLog"), m2=0, m3=0, nest=0, showMoney=kind==="dd";
+    document.querySelectorAll(".mny").forEach(function(e){e.hidden=!showMoney}); tb.innerHTML="";
     var sh=0, sg=0, ph=0, pp=0, th=0, tp=0;
     nights.forEach(function(n){
       var pairs=n.hits*(n.hits-1)/2, trio=pairs*(n.hits-2)/3, g=n.graded; sh+=n.hits; sg+=n.graded; ph+=pairs; pp+=g*(g-1)/2; th+=trio; tp+=g*(g-1)*(g-2)/6;
       var tr=document.createElement("tr"), d=new Date(n.date+"T12:00:00");
-      tr.innerHTML="<td>"+d.toLocaleDateString(undefined,{month:"short",day:"numeric"})+"</td><td>"+n.hits+"/"+n.graded+"</td><td>"+pairs+"/"+(n.graded*(n.graded-1)/2)+"</td><td>"+trio+"/"+(g*(g-1)*(g-2)/6)+"</td><td>"+
+      tr.innerHTML="<td>"+d.toLocaleDateString(undefined,{month:"short",day:"numeric"})+"</td><td>"+n.hits+"/"+n.graded+"</td><td>"+pairs+"/"+(n.graded*(n.graded-1)/2)+"</td><td>"+trio+"/"+(g*(g-1)*(g-2)/6)+"</td>"+
+        (showMoney?(function(){var m=nightMoney(n); m2+=m.two; m3+=m.three; if(m.est) nest++;
+          var c=function(v){return "<td class='"+(v>=0?"pos":"neg")+"'>"+usd(v)+(m.est?"*":"")+"</td>"};
+          return c(m.two)+c(m.three);})():"")+"<td>"+
         n.picks.map(function(p){return (p.hit===1?"✔ ":p.hit===-1?"– ":"✘ ")+esc(p.name)}).join("<br>")+"</td>";
       tb.appendChild(tr);
     });
     $("sixLogWrap").hidden=!nights.length;
-    $("sixLogNote").textContent=nights.length?("Each night's best 6. Singles: "+sh+" of "+sg+" hit ("+Math.round(100*sh/Math.max(sg,1))+"%). 2-team round robins (every pair of the 6): "+ph+" of "+pp+" pairs hit. 3-team parlays (every 3 of the 6): "+th+" of "+tp+" hit. ✔ hit, ✘ missed, – did not play. Nights before Nov 3 are a replay of the model on finished games; nights from Nov 3 are saved live."):"The first night appears after tonight's games are graded.";
+    $("sixLogNote").textContent=nights.length?("Each night's best 6. Singles: "+sh+" of "+sg+" hit ("+Math.round(100*sh/Math.max(sg,1))+"%). 2-team round robins (every pair of the 6): "+ph+" of "+pp+" pairs hit. 3-team parlays (every 3 of the 6): "+th+" of "+tp+" hit. ✔ hit, ✘ missed, – did not play. Nights before Nov 3 are a replay of the model on finished games; nights from Nov 3 are saved live."+
+      (showMoney?" Estimated money, at $30 a night: 2-team (15 × $2) "+usd(m2)+", 3-team (20 × $1.50) "+usd(m3)+" over "+nights.length+" nights. Uses each player's best saved price; * means at least one price was not saved, so it is estimated at fair price less 7%. Did-not-play legs are voided. An estimate, not your actual results.":"")):"The first night appears after tonight's games are graded.";
   }
   function renderRecord(){
     var done=LOG.filter(function(r){return r["hit_"+kind]===0||r["hit_"+kind]===1});

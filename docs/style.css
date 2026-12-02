@@ -117,3 +117,4 @@ body{padding-bottom:64px}
 .b6c.good{background:var(--good-bg);color:var(--good-fg);border-color:transparent}
 .b6c.mid{background:var(--mid-bg);color:var(--mid-fg);border-color:transparent}
 .b6c.bad{background:var(--bad-bg);color:var(--bad-fg);border-color:transparent}
+td.neg{color:var(--bad-fg,#c0392b)}
