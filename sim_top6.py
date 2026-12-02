@@ -21,14 +21,18 @@ def main():
            "markets": {}}
     proj = proj.assign(bump_dd=np.where(proj["typ_dd"] >= 0.10, proj["p_dd"] / proj["typ_dd"].clip(lower=1e-9), np.nan),
                        bump_td=np.where(proj["typ_td"] >= 0.02, proj["p_td"] / proj["typ_td"].clip(lower=1e-9), np.nan))
+    out["next"] = {}   # same replay, but ranks 4 to 9: the longer shots after skipping the top 3
     out["bump"] = {}   # same replay, but the 6 picks are the biggest jump over each player's usual rate
-    for dest, key, pcol, ycol, scol, tcol in ((out["markets"], "dd", "p_dd", "dd", "p_dd", "typ_dd"),
+    for dest, key, pcol, ycol, scol, tcol in ((out["next"], "dd", "p_dd", "dd", "p_dd", "typ_dd"),
+                                              (out["next"], "td", "p_td", "td", "p_td", "typ_td"),
+                                              (out["markets"], "dd", "p_dd", "dd", "p_dd", "typ_dd"),
                                               (out["markets"], "td", "p_td", "td", "p_td", "typ_td"),
                                               (out["bump"], "dd", "p_dd", "dd", "bump_dd", "typ_dd"),
                                               (out["bump"], "td", "p_td", "td", "bump_td", "typ_td")):
         nights, tot = [], dict(nights=0, picks=0, single_hits=0, pairs=0, pair_hits=0, trios=0, trio_hits=0, nights_with_a_hit=0, nights_all_6=0)
         for date, g in proj.groupby("date"):
-            top = g.dropna(subset=[scol]).sort_values(scol, ascending=False).head(6)
+            lo = 3 if dest is out["next"] else 0
+            top = g.dropna(subset=[scol]).sort_values(scol, ascending=False).iloc[lo:lo + 6]
             if len(top) < 6:
                 continue
             h = int(top[ycol].sum())
@@ -67,7 +71,7 @@ def main():
     (ROOT / "docs" / "data" / "top6_live.json").write_text(json.dumps(out, indent=1))
     for fam, v in out["extra"].items():
         print("extra", fam, v["totals"])
-    for grp in ("markets", "bump"):
+    for grp in ("markets", "next", "bump"):
         for k, v in out[grp].items():
             print(grp, k, v["totals"])
 
