@@ -117,9 +117,9 @@
         picks:t.map(function(r){return {name:r.name,hit:r["hit_"+key],chance:pk(r)}})});
     });
     var px={}; LOG.forEach(function(r){ if(typeof r.dd_price==="number") (px[r.date]=px[r.date]||{})[r.name]=r.dd_price; });
-    nights.forEach(function(n){ n.prices=px[n.date]; });
+    nights.forEach(function(n){ n.prices=kind==="dd"?px[n.date]:null; });
     nights.sort(function(a,b){return a.date<b.date?1:-1});
-    var tb=$("sixLog"), m2=0, m3=0, nest=0, showMoney=kind==="dd";
+    var tb=$("sixLog"), m2=0, m3=0, nest=0, showMoney=true;
     document.querySelectorAll(".mny").forEach(function(e){e.hidden=!showMoney}); tb.innerHTML="";
     var sh=0, sg=0, ph=0, pp=0, th=0, tp=0;
     nights.forEach(function(n){
@@ -134,7 +134,7 @@
     });
     $("sixLogWrap").hidden=!nights.length;
     $("sixLogNote").textContent=nights.length?("Each night's best 6. Singles: "+sh+" of "+sg+" hit ("+Math.round(100*sh/Math.max(sg,1))+"%). 2-team round robins (every pair of the 6): "+ph+" of "+pp+" pairs hit. 3-team parlays (every 3 of the 6): "+th+" of "+tp+" hit. ✔ hit, ✘ missed, – did not play. Nights before Nov 3 are a replay of the model on finished games; nights from Nov 3 are saved live."+
-      (showMoney?" Estimated money, at $30 a night: 2-team (15 × $2) "+usd(m2)+", 3-team (20 × $1.50) "+usd(m3)+" over "+nights.length+" nights. Uses each player's best saved price; * means at least one price was not saved, so it is estimated at fair price less 7%. Did-not-play legs are voided. An estimate, not your actual results.":"")):"The first night appears after tonight's games are graded.";
+      (showMoney?" Estimated money, at $30 a night: 2-team (15 × $2) "+usd(m2)+", 3-team (20 × $1.50) "+usd(m3)+" over "+nights.length+" nights. "+(kind==="dd"?"Uses each player's best saved price; * means at least one price was not saved, so it is estimated at fair price less 7%.":"Triple-doubles are not priced, so every payout is estimated at fair price less 7% (*).")+" Did-not-play legs are voided. An estimate, not your actual results.":"")):"The first night appears after tonight's games are graded.";
   }
   function renderRecord(){
     var done=LOG.filter(function(r){return r["hit_"+kind]===0||r["hit_"+kind]===1});
