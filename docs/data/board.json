@@ -1,13 +1,13 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-04T13:31+00:00",
+ "generated": "2026-12-04T21:27+00:00",
  "games": [
   {
    "id": "401909450",
    "start": "2026-12-05T00:00Z",
    "away": "PHI",
    "home": "ATL",
-   "total": 227.5,
+   "total": 226.5,
    "spread_home": 1.5
   },
   {
@@ -29,71 +29,71 @@
    "game_id": "401909450",
    "min": 32.9,
    "exp_thr": 1.27,
-   "exp_reb": 6.86,
-   "exp_ast": 6.99,
-   "env": 0.995,
+   "exp_reb": 6.85,
+   "exp_ast": 6.98,
+   "env": 0.992,
    "thr_o1.5": {
-    "p_model": 0.3566,
+    "p_model": 0.3559,
     "line": 1.5,
     "prices": {
-     "DraftKings": 101,
-     "FanDuel": 110,
+     "DraftKings": 103,
+     "FanDuel": 112,
      "theScore Bet": 105,
-     "betPARX": 110,
-     "BetRivers": 110,
-     "BetMGM": 105,
+     "betPARX": 112,
+     "BetRivers": 112,
+     "BetMGM": -105,
      "Hard Rock Bet": 110
     },
     "p_mkt": 0.4532,
-    "p": 0.4194,
-    "fair": 138,
-    "price": 110,
+    "p": 0.4191,
+    "fair": 139,
+    "price": 112,
     "book": "FanDuel",
-    "ev": -0.1193,
+    "ev": -0.1114,
     "likely": false
    },
    "thr_u1.5": {
-    "p_model": 0.6434,
+    "p_model": 0.6441,
     "line": 1.5,
     "prices": {
-     "DraftKings": -133,
-     "FanDuel": -146,
+     "DraftKings": -136,
+     "FanDuel": -142,
      "theScore Bet": -140,
-     "betPARX": -150,
-     "BetRivers": -150,
-     "BetMGM": -140,
+     "betPARX": -152,
+     "BetRivers": -152,
+     "BetMGM": -125,
      "Hard Rock Bet": -135
     },
     "p_mkt": 0.5468,
-    "p": 0.5806,
-    "fair": -138,
-    "price": -133,
-    "book": "DraftKings",
-    "ev": 0.0172,
+    "p": 0.5809,
+    "fair": -139,
+    "price": -125,
+    "book": "BetMGM",
+    "ev": 0.0455,
     "likely": true
    },
    "reb_o6.5": {
-    "p_model": 0.5002,
+    "p_model": 0.4989,
     "line": 6.5,
-    "p": 0.5002,
-    "fair": -100
-   },
-   "reb_u6.5": {
-    "p_model": 0.4998,
-    "line": 6.5,
-    "p": 0.4998,
+    "p": 0.4989,
     "fair": 100
    },
-   "ast_o6.5": {
-    "p_model": 0.5154,
+   "reb_u6.5": {
+    "p_model": 0.5011,
     "line": 6.5,
-    "p": 0.5154,
+    "p": 0.5011,
+    "fair": -100
+   },
+   "ast_o6.5": {
+    "p_model": 0.5141,
+    "line": 6.5,
+    "p": 0.5141,
     "fair": -106
    },
    "ast_u6.5": {
-    "p_model": 0.4846,
+    "p_model": 0.4859,
     "line": 6.5,
-    "p": 0.4846,
+    "p": 0.4859,
     "fair": 106
    }
   },
@@ -113,67 +113,41 @@
     "p_model": 0.2353,
     "line": 3.5,
     "prices": {
-     "DraftKings": 123,
-     "FanDuel": 142,
-     "BetRivers": 128,
-     "betPARX": 128,
-     "BetMGM": 125
+     "DraftKings": 124,
+     "FanDuel": 130,
+     "theScore Bet": 135,
+     "BetRivers": 135,
+     "betPARX": 135,
+     "BetMGM": 125,
+     "Hard Rock Bet": 135
     },
-    "p_mkt": 0.407,
-    "p": 0.3469,
-    "fair": 188,
-    "price": 142,
-    "book": "FanDuel",
-    "ev": -0.1605,
+    "p_mkt": 0.4033,
+    "p": 0.3445,
+    "fair": 190,
+    "price": 135,
+    "book": "theScore Bet",
+    "ev": -0.1904,
     "likely": false
    },
    "thr_u3.5": {
     "p_model": 0.7647,
     "line": 3.5,
     "prices": {
-     "DraftKings": -162,
-     "FanDuel": -192,
-     "BetRivers": -177,
-     "betPARX": -177,
-     "BetMGM": -165
-    },
-    "p_mkt": 0.593,
-    "p": 0.6531,
-    "fair": -188,
-    "price": -162,
-    "book": "DraftKings",
-    "ev": 0.0562,
-    "likely": true
-   },
-   "thr_o2.5": {
-    "p_model": 0.4161,
-    "line": 2.5,
-    "prices": {
+     "DraftKings": -164,
+     "FanDuel": -174,
      "theScore Bet": -180,
-     "Hard Rock Bet": -160
+     "BetRivers": -186,
+     "betPARX": -182,
+     "BetMGM": -165,
+     "Hard Rock Bet": -170
     },
-    "p_mkt": 0.5912,
-    "p": 0.5299,
-    "fair": -113,
-    "price": -160,
-    "book": "Hard Rock Bet",
-    "ev": -0.1389,
-    "likely": false
-   },
-   "thr_u2.5": {
-    "p_model": 0.5839,
-    "line": 2.5,
-    "prices": {
-     "theScore Bet": 135,
-     "Hard Rock Bet": 125
-    },
-    "p_mkt": 0.4088,
-    "p": 0.4701,
-    "fair": 113,
-    "price": 135,
-    "book": "theScore Bet",
-    "ev": 0.1047,
-    "likely": false
+    "p_mkt": 0.5967,
+    "p": 0.6555,
+    "fair": -190,
+    "price": -164,
+    "book": "DraftKings",
+    "ev": 0.0552,
+    "likely": true
    },
    "reb_o4.5": {
     "p_model": 0.3977,
@@ -210,94 +184,94 @@
    "min": 23.7,
    "exp_thr": 1.07,
    "exp_reb": 2.69,
-   "exp_ast": 1.95,
-   "env": 0.995,
+   "exp_ast": 1.94,
+   "env": 0.992,
+   "thr_o0.5": {
+    "p_model": 0.6347,
+    "line": 0.5,
+    "prices": {
+     "DraftKings": -228,
+     "theScore Bet": -225,
+     "Hard Rock Bet": -220
+    },
+    "p_mkt": 0.6472,
+    "p": 0.6428,
+    "fair": -180,
+    "price": -220,
+    "book": "Hard Rock Bet",
+    "ev": -0.065,
+    "likely": false
+   },
+   "thr_u0.5": {
+    "p_model": 0.3653,
+    "line": 0.5,
+    "prices": {
+     "DraftKings": 170,
+     "theScore Bet": 165,
+     "Hard Rock Bet": 160
+    },
+    "p_mkt": 0.3528,
+    "p": 0.3572,
+    "fair": 180,
+    "price": 170,
+    "book": "DraftKings",
+    "ev": -0.0356,
+    "likely": false
+   },
    "thr_o1.5": {
-    "p_model": 0.2897,
+    "p_model": 0.2891,
     "line": 1.5,
     "prices": {
-     "DraftKings": 168,
-     "theScore Bet": 165,
      "betPARX": 155,
      "BetRivers": 155,
      "BetMGM": 195
     },
-    "p_mkt": 0.3528,
-    "p": 0.3307,
-    "fair": 202,
+    "p_mkt": 0.3632,
+    "p": 0.3373,
+    "fair": 197,
     "price": 195,
     "book": "BetMGM",
-    "ev": -0.0244,
+    "ev": -0.0051,
     "likely": false
    },
    "thr_u1.5": {
-    "p_model": 0.7103,
+    "p_model": 0.7109,
     "line": 1.5,
     "prices": {
-     "DraftKings": -224,
-     "theScore Bet": -225,
-     "betPARX": -215,
-     "BetRivers": -215,
+     "betPARX": -220,
+     "BetRivers": -220,
      "BetMGM": -275
     },
-    "p_mkt": 0.6472,
-    "p": 0.6693,
-    "fair": -202,
-    "price": -215,
+    "p_mkt": 0.6368,
+    "p": 0.6627,
+    "fair": -197,
+    "price": -220,
     "book": "betPARX",
-    "ev": -0.0194,
-    "likely": true
-   },
-   "thr_o0.5": {
-    "p_model": 0.6353,
-    "line": 0.5,
-    "prices": {
-     "Hard Rock Bet": -225
-    },
-    "p_mkt": 0.6472,
-    "p": 0.643,
-    "fair": -180,
-    "price": -225,
-    "book": "Hard Rock Bet",
-    "ev": -0.0712,
-    "likely": false
-   },
-   "thr_u0.5": {
-    "p_model": 0.3647,
-    "line": 0.5,
-    "prices": {
-     "Hard Rock Bet": 165
-    },
-    "p_mkt": 0.3528,
-    "p": 0.357,
-    "fair": 180,
-    "price": 165,
-    "book": "Hard Rock Bet",
-    "ev": -0.054,
+    "ev": -0.036,
     "likely": false
    },
    "reb_o2.5": {
-    "p_model": 0.4869,
+    "p_model": 0.486,
     "line": 2.5,
-    "p": 0.4869,
-    "fair": 105
+    "p": 0.486,
+    "fair": 106
    },
    "reb_u2.5": {
-    "p_model": 0.5131,
+    "p_model": 0.514,
     "line": 2.5,
-    "p": 0.5131,
-    "fair": -105
+    "p": 0.514,
+    "fair": -106
    },
    "ast_o1.5": {
-    "p_model": 0.5599,
+    "p_model": 0.5591,
     "line": 1.5,
-    "p": 0.5599,
+    "p": 0.5591,
     "fair": -127
    },
    "ast_u1.5": {
-    "p_model": 0.4401,
+    "p_model": 0.4409,
     "line": 1.5,
-    "p": 0.4401,
+    "p": 0.4409,
     "fair": 127
    }
   },
@@ -310,70 +284,70 @@
    "game_id": "401909450",
    "min": 32.1,
    "exp_thr": 0.88,
-   "exp_reb": 8.88,
+   "exp_reb": 8.87,
    "exp_ast": 4.48,
-   "env": 0.995,
+   "env": 0.992,
    "thr_o0.5": {
-    "p_model": 0.5663,
+    "p_model": 0.5658,
     "line": 0.5,
     "prices": {
-     "DraftKings": -217,
-     "theScore Bet": -215,
-     "betPARX": -235,
-     "BetRivers": -240,
-     "BetMGM": -200,
-     "Hard Rock Bet": -200
+     "DraftKings": -201,
+     "theScore Bet": -190,
+     "betPARX": -200,
+     "BetRivers": -200,
+     "BetMGM": -175,
+     "Hard Rock Bet": -185
     },
-    "p_mkt": 0.6412,
-    "p": 0.615,
-    "fair": -160,
-    "price": -200,
+    "p_mkt": 0.6148,
+    "p": 0.5977,
+    "fair": -149,
+    "price": -175,
     "book": "BetMGM",
-    "ev": -0.0775,
+    "ev": -0.0608,
     "likely": false
    },
    "thr_u0.5": {
-    "p_model": 0.4337,
+    "p_model": 0.4342,
     "line": 0.5,
     "prices": {
-     "DraftKings": 163,
-     "theScore Bet": 160,
-     "betPARX": 170,
-     "BetRivers": 170,
-     "BetMGM": 145,
-     "Hard Rock Bet": 155
+     "DraftKings": 151,
+     "theScore Bet": 140,
+     "betPARX": 143,
+     "BetRivers": 143,
+     "BetMGM": 130,
+     "Hard Rock Bet": 140
     },
-    "p_mkt": 0.3588,
-    "p": 0.385,
-    "fair": 160,
-    "price": 170,
-    "book": "betPARX",
-    "ev": 0.0395,
+    "p_mkt": 0.3852,
+    "p": 0.4023,
+    "fair": 149,
+    "price": 151,
+    "book": "DraftKings",
+    "ev": 0.0099,
     "likely": false
    },
    "reb_o8.5": {
-    "p_model": 0.4967,
+    "p_model": 0.4954,
     "line": 8.5,
-    "p": 0.4967,
-    "fair": 101
+    "p": 0.4954,
+    "fair": 102
    },
    "reb_u8.5": {
-    "p_model": 0.5033,
+    "p_model": 0.5046,
     "line": 8.5,
-    "p": 0.5033,
-    "fair": -101
+    "p": 0.5046,
+    "fair": -102
    },
    "ast_o4.5": {
-    "p_model": 0.4495,
+    "p_model": 0.4484,
     "line": 4.5,
-    "p": 0.4495,
-    "fair": 122
+    "p": 0.4484,
+    "fair": 123
    },
    "ast_u4.5": {
-    "p_model": 0.5505,
+    "p_model": 0.5516,
     "line": 4.5,
-    "p": 0.5505,
-    "fair": -122
+    "p": 0.5516,
+    "fair": -123
    }
   },
   {
@@ -392,66 +366,66 @@
     "p_model": 0.7044,
     "line": 0.5,
     "prices": {
-     "DraftKings": -214,
-     "theScore Bet": -215,
-     "BetRivers": -230,
-     "betPARX": -230,
-     "Hard Rock Bet": -210
+     "DraftKings": -226,
+     "theScore Bet": -225,
+     "BetRivers": -225,
+     "betPARX": -225,
+     "BetMGM": -235,
+     "Hard Rock Bet": -220
     },
-    "p_mkt": 0.6396,
-    "p": 0.6623,
-    "fair": -196,
-    "price": -210,
+    "p_mkt": 0.6464,
+    "p": 0.6667,
+    "fair": -200,
+    "price": -220,
     "book": "Hard Rock Bet",
-    "ev": -0.0223,
-    "likely": true
+    "ev": -0.0303,
+    "likely": false
    },
    "thr_u0.5": {
     "p_model": 0.2956,
     "line": 0.5,
     "prices": {
-     "DraftKings": 160,
-     "theScore Bet": 160,
-     "BetRivers": 165,
-     "betPARX": 165,
-     "Hard Rock Bet": 160
+     "DraftKings": 169,
+     "theScore Bet": 165,
+     "BetRivers": 160,
+     "betPARX": 160,
+     "BetMGM": 175,
+     "Hard Rock Bet": 165
     },
-    "p_mkt": 0.3604,
-    "p": 0.3377,
-    "fair": 196,
-    "price": 165,
-    "book": "BetRivers",
-    "ev": -0.105,
+    "p_mkt": 0.3536,
+    "p": 0.3333,
+    "fair": 200,
+    "price": 175,
+    "book": "BetMGM",
+    "ev": -0.0834,
     "likely": false
    },
    "thr_o1.5": {
     "p_model": 0.3702,
     "line": 1.5,
     "prices": {
-     "FanDuel": 188,
-     "BetMGM": 175
+     "FanDuel": 188
     },
-    "p_mkt": 0.333,
-    "p": 0.346,
-    "fair": 189,
+    "p_mkt": 0.3247,
+    "p": 0.3406,
+    "fair": 194,
     "price": 188,
     "book": "FanDuel",
-    "ev": -0.0035,
+    "ev": -0.019,
     "likely": false
    },
    "thr_u1.5": {
     "p_model": 0.6298,
     "line": 1.5,
     "prices": {
-     "FanDuel": -260,
-     "BetMGM": -235
+     "FanDuel": -260
     },
-    "p_mkt": 0.667,
-    "p": 0.654,
-    "fair": -189,
-    "price": -235,
-    "book": "BetMGM",
-    "ev": -0.0677,
+    "p_mkt": 0.6753,
+    "p": 0.6594,
+    "fair": -194,
+    "price": -260,
+    "book": "FanDuel",
+    "ev": -0.087,
     "likely": false
    },
    "reb_o3.5": {
@@ -489,71 +463,71 @@
    "min": 31.6,
    "exp_thr": 3.38,
    "exp_reb": 3.31,
-   "exp_ast": 3.04,
-   "env": 0.995,
+   "exp_ast": 3.03,
+   "env": 0.992,
    "thr_o3.5": {
-    "p_model": 0.422,
+    "p_model": 0.421,
     "line": 3.5,
     "prices": {
-     "DraftKings": 120,
-     "FanDuel": 102,
-     "theScore Bet": 105,
-     "betPARX": 106,
-     "BetRivers": 106,
+     "DraftKings": 116,
+     "FanDuel": 112,
+     "theScore Bet": 110,
+     "betPARX": 110,
+     "BetRivers": 110,
      "BetMGM": 105,
      "Hard Rock Bet": 110
     },
-    "p_mkt": 0.452,
-    "p": 0.4415,
-    "fair": 127,
-    "price": 120,
+    "p_mkt": 0.4456,
+    "p": 0.437,
+    "fair": 129,
+    "price": 116,
     "book": "DraftKings",
-    "ev": -0.0287,
+    "ev": -0.0561,
     "likely": false
    },
    "thr_u3.5": {
-    "p_model": 0.578,
+    "p_model": 0.579,
     "line": 3.5,
     "prices": {
-     "DraftKings": -159,
-     "FanDuel": -136,
-     "theScore Bet": -140,
-     "betPARX": -143,
-     "BetRivers": -143,
+     "DraftKings": -153,
+     "FanDuel": -142,
+     "theScore Bet": -145,
+     "betPARX": -148,
+     "BetRivers": -150,
      "BetMGM": -140,
-     "Hard Rock Bet": -145
+     "Hard Rock Bet": -140
     },
-    "p_mkt": 0.548,
-    "p": 0.5585,
-    "fair": -127,
-    "price": -136,
-    "book": "FanDuel",
-    "ev": -0.0308,
+    "p_mkt": 0.5544,
+    "p": 0.563,
+    "fair": -129,
+    "price": -140,
+    "book": "BetMGM",
+    "ev": -0.0348,
     "likely": false
    },
    "reb_o3.5": {
-    "p_model": 0.4138,
+    "p_model": 0.4128,
     "line": 3.5,
-    "p": 0.4138,
+    "p": 0.4128,
     "fair": 142
    },
    "reb_u3.5": {
-    "p_model": 0.5862,
+    "p_model": 0.5872,
     "line": 3.5,
-    "p": 0.5862,
+    "p": 0.5872,
     "fair": -142
    },
    "ast_o3.5": {
-    "p_model": 0.3591,
+    "p_model": 0.3582,
     "line": 3.5,
-    "p": 0.3591,
-    "fair": 178
+    "p": 0.3582,
+    "fair": 179
    },
    "ast_u3.5": {
-    "p_model": 0.6409,
+    "p_model": 0.6418,
     "line": 3.5,
-    "p": 0.6409,
-    "fair": -178
+    "p": 0.6418,
+    "fair": -179
    }
   },
   {
@@ -609,40 +583,66 @@
     "p_model": 0.5434,
     "line": 1.5,
     "prices": {
-     "DraftKings": -159,
-     "FanDuel": -146,
+     "DraftKings": -168,
+     "FanDuel": -140,
      "theScore Bet": -150,
-     "BetRivers": -152,
-     "betPARX": -152,
-     "BetMGM": -165,
-     "Hard Rock Bet": -145
+     "BetRivers": -180,
+     "betPARX": -180,
+     "Hard Rock Bet": -150
     },
-    "p_mkt": 0.5612,
-    "p": 0.555,
-    "fair": -125,
-    "price": -145,
-    "book": "Hard Rock Bet",
-    "ev": -0.0623,
+    "p_mkt": 0.5753,
+    "p": 0.5641,
+    "fair": -129,
+    "price": -140,
+    "book": "FanDuel",
+    "ev": -0.0329,
     "likely": false
    },
    "thr_u1.5": {
     "p_model": 0.4566,
     "line": 1.5,
     "prices": {
-     "DraftKings": 121,
-     "FanDuel": 110,
+     "DraftKings": 127,
+     "FanDuel": 106,
      "theScore Bet": 115,
-     "BetRivers": 112,
-     "betPARX": 112,
-     "BetMGM": 125,
+     "BetRivers": 130,
+     "betPARX": 130,
      "Hard Rock Bet": 115
     },
-    "p_mkt": 0.4388,
-    "p": 0.445,
-    "fair": 125,
-    "price": 125,
+    "p_mkt": 0.4247,
+    "p": 0.4359,
+    "fair": 129,
+    "price": 130,
+    "book": "BetRivers",
+    "ev": 0.0025,
+    "likely": false
+   },
+   "thr_o2.5": {
+    "p_model": 0.3021,
+    "line": 2.5,
+    "prices": {
+     "BetMGM": 180
+    },
+    "p_mkt": 0.3333,
+    "p": 0.3224,
+    "fair": 210,
+    "price": 180,
     "book": "BetMGM",
-    "ev": 0.0013,
+    "ev": -0.0973,
+    "likely": false
+   },
+   "thr_u2.5": {
+    "p_model": 0.6979,
+    "line": 2.5,
+    "prices": {
+     "BetMGM": -250
+    },
+    "p_mkt": 0.6667,
+    "p": 0.6776,
+    "fair": -210,
+    "price": -250,
+    "book": "BetMGM",
+    "ev": -0.0513,
     "likely": false
    },
    "reb_o6.5": {
@@ -682,6 +682,34 @@
    "exp_reb": 3.55,
    "exp_ast": 3.34,
    "env": 1.0,
+   "thr_o0.5": {
+    "p_model": 0.5992,
+    "line": 0.5,
+    "prices": {
+     "theScore Bet": -150
+    },
+    "p_mkt": 0.5633,
+    "p": 0.5759,
+    "fair": -136,
+    "price": -150,
+    "book": "theScore Bet",
+    "ev": -0.0402,
+    "likely": false
+   },
+   "thr_u0.5": {
+    "p_model": 0.4008,
+    "line": 0.5,
+    "prices": {
+     "theScore Bet": 115
+    },
+    "p_mkt": 0.4367,
+    "p": 0.4241,
+    "fair": 136,
+    "price": 115,
+    "book": "theScore Bet",
+    "ev": -0.0881,
+    "likely": false
+   },
    "reb_o3.5": {
     "p_model": 0.4581,
     "line": 3.5,
@@ -717,95 +745,97 @@
    "min": 22.3,
    "exp_thr": 2.29,
    "exp_reb": 1.91,
-   "exp_ast": 1.53,
-   "env": 0.995,
+   "exp_ast": 1.52,
+   "env": 0.992,
    "thr_o1.5": {
-    "p_model": 0.6298,
+    "p_model": 0.6291,
     "line": 1.5,
     "prices": {
-     "DraftKings": -184,
-     "theScore Bet": -190,
+     "DraftKings": -180,
+     "FanDuel": -180,
+     "theScore Bet": -180,
      "BetMGM": -190,
-     "Hard Rock Bet": -185
+     "Hard Rock Bet": -175
     },
-    "p_mkt": 0.6102,
-    "p": 0.6171,
-    "fair": -161,
-    "price": -184,
-    "book": "DraftKings",
-    "ev": -0.0476,
+    "p_mkt": 0.6027,
+    "p": 0.6119,
+    "fair": -158,
+    "price": -175,
+    "book": "Hard Rock Bet",
+    "ev": -0.0384,
     "likely": false
    },
    "thr_u1.5": {
-    "p_model": 0.3702,
+    "p_model": 0.3709,
     "line": 1.5,
     "prices": {
-     "DraftKings": 139,
-     "theScore Bet": 140,
+     "DraftKings": 136,
+     "FanDuel": 140,
+     "theScore Bet": 135,
      "BetMGM": 140,
-     "Hard Rock Bet": 140
+     "Hard Rock Bet": 135
     },
-    "p_mkt": 0.3898,
-    "p": 0.3829,
-    "fair": 161,
+    "p_mkt": 0.3973,
+    "p": 0.3881,
+    "fair": 158,
     "price": 140,
-    "book": "theScore Bet",
-    "ev": -0.0809,
+    "book": "FanDuel",
+    "ev": -0.0687,
     "likely": false
    },
    "thr_o2.5": {
-    "p_model": 0.392,
+    "p_model": 0.3912,
     "line": 2.5,
     "prices": {
-     "betPARX": 130,
-     "BetRivers": 130
+     "betPARX": 118,
+     "BetRivers": 118
     },
-    "p_mkt": 0.4035,
-    "p": 0.3995,
-    "fair": 150,
-    "price": 130,
+    "p_mkt": 0.4259,
+    "p": 0.4138,
+    "fair": 142,
+    "price": 118,
     "book": "betPARX",
-    "ev": -0.0812,
+    "ev": -0.098,
     "likely": false
    },
    "thr_u2.5": {
-    "p_model": 0.608,
+    "p_model": 0.6088,
     "line": 2.5,
     "prices": {
-     "betPARX": -180,
-     "BetRivers": -180
+     "betPARX": -162,
+     "BetRivers": -162
     },
-    "p_mkt": 0.5965,
-    "p": 0.6005,
-    "fair": -150,
-    "price": -180,
+    "p_mkt": 0.5741,
+    "p": 0.5862,
+    "fair": -142,
+    "price": -162,
     "book": "betPARX",
-    "ev": -0.0659,
+    "ev": -0.0519,
     "likely": false
    },
    "reb_o1.5": {
-    "p_model": 0.5504,
+    "p_model": 0.5497,
     "line": 1.5,
-    "p": 0.5504,
+    "p": 0.5497,
     "fair": -122
    },
    "reb_u1.5": {
-    "p_model": 0.4496,
+    "p_model": 0.4503,
     "line": 1.5,
-    "p": 0.4496,
+    "p": 0.4503,
     "fair": 122
    },
    "ast_o1.5": {
-    "p_model": 0.4403,
+    "p_model": 0.4395,
     "line": 1.5,
-    "p": 0.4403,
-    "fair": 127
+    "p": 0.4395,
+    "fair": 128
    },
    "ast_u1.5": {
-    "p_model": 0.5597,
+    "p_model": 0.5605,
     "line": 1.5,
-    "p": 0.5597,
-    "fair": -127
+    "p": 0.5605,
+    "fair": -128
    }
   },
   {
@@ -824,40 +854,40 @@
     "p_model": 0.591,
     "line": 1.5,
     "prices": {
-     "DraftKings": -155,
-     "FanDuel": -154,
+     "DraftKings": -151,
+     "FanDuel": -162,
      "theScore Bet": -150,
-     "BetRivers": -141,
-     "betPARX": -141,
-     "BetMGM": -135,
-     "Hard Rock Bet": -140
+     "BetRivers": -157,
+     "betPARX": -157,
+     "BetMGM": -140,
+     "Hard Rock Bet": -150
     },
-    "p_mkt": 0.5506,
-    "p": 0.5647,
-    "fair": -130,
-    "price": -135,
+    "p_mkt": 0.5633,
+    "p": 0.573,
+    "fair": -134,
+    "price": -140,
     "book": "BetMGM",
-    "ev": -0.0169,
+    "ev": -0.0177,
     "likely": true
    },
    "thr_u1.5": {
     "p_model": 0.409,
     "line": 1.5,
     "prices": {
-     "DraftKings": 118,
-     "FanDuel": 116,
+     "DraftKings": 114,
+     "FanDuel": 122,
      "theScore Bet": 115,
-     "BetRivers": 105,
-     "betPARX": 105,
-     "BetMGM": 100,
-     "Hard Rock Bet": 110
+     "BetRivers": 116,
+     "betPARX": 116,
+     "BetMGM": 105,
+     "Hard Rock Bet": 115
     },
-    "p_mkt": 0.4494,
-    "p": 0.4353,
-    "fair": 130,
-    "price": 118,
-    "book": "DraftKings",
-    "ev": -0.0511,
+    "p_mkt": 0.4367,
+    "p": 0.427,
+    "fair": 134,
+    "price": 122,
+    "book": "FanDuel",
+    "ev": -0.052,
     "likely": false
    },
    "reb_o3.5": {
@@ -901,30 +931,30 @@
     "p_model": 0.56,
     "line": 0.5,
     "prices": {
-     "BetRivers": -117,
-     "betPARX": -117
+     "BetRivers": -120,
+     "betPARX": -120
     },
-    "p_mkt": 0.502,
-    "p": 0.5223,
-    "fair": -109,
-    "price": -117,
+    "p_mkt": 0.5069,
+    "p": 0.5255,
+    "fair": -111,
+    "price": -120,
     "book": "BetRivers",
-    "ev": -0.0313,
+    "ev": -0.0366,
     "likely": false
    },
    "thr_u0.5": {
     "p_model": 0.44,
     "line": 0.5,
     "prices": {
-     "BetRivers": -115,
-     "betPARX": -115
+     "BetRivers": -113,
+     "betPARX": -113
     },
-    "p_mkt": 0.498,
-    "p": 0.4777,
-    "fair": 109,
-    "price": -115,
+    "p_mkt": 0.4931,
+    "p": 0.4745,
+    "fair": 111,
+    "price": -113,
     "book": "BetRivers",
-    "ev": -0.1069,
+    "ev": -0.1056,
     "likely": false
    },
    "reb_o5.5": {
@@ -961,67 +991,71 @@
    "game_id": "401909450",
    "min": 26.9,
    "exp_thr": 1.76,
-   "exp_reb": 3.55,
+   "exp_reb": 3.54,
    "exp_ast": 1.35,
-   "env": 0.995,
+   "env": 0.992,
    "thr_o1.5": {
-    "p_model": 0.5028,
+    "p_model": 0.5021,
     "line": 1.5,
     "prices": {
-     "DraftKings": -104,
+     "DraftKings": -119,
+     "FanDuel": -130,
      "theScore Bet": -120,
      "betPARX": -118,
      "BetRivers": -118,
-     "Hard Rock Bet": -120
+     "BetMGM": -120,
+     "Hard Rock Bet": -125
     },
-    "p_mkt": 0.504,
-    "p": 0.5036,
-    "fair": -101,
-    "price": -104,
-    "book": "DraftKings",
-    "ev": -0.0122,
+    "p_mkt": 0.5101,
+    "p": 0.5073,
+    "fair": -103,
+    "price": -118,
+    "book": "betPARX",
+    "ev": -0.0628,
     "likely": false
    },
    "thr_u1.5": {
-    "p_model": 0.4972,
+    "p_model": 0.4979,
     "line": 1.5,
     "prices": {
-     "DraftKings": -126,
+     "DraftKings": -110,
+     "FanDuel": 102,
      "theScore Bet": -110,
      "betPARX": -114,
      "BetRivers": -114,
-     "Hard Rock Bet": -110
+     "BetMGM": -110,
+     "Hard Rock Bet": -105
     },
-    "p_mkt": 0.496,
-    "p": 0.4964,
-    "fair": 101,
-    "price": -110,
-    "book": "theScore Bet",
-    "ev": -0.0523,
+    "p_mkt": 0.4899,
+    "p": 0.4927,
+    "fair": 103,
+    "price": 102,
+    "book": "FanDuel",
+    "ev": -0.0047,
     "likely": false
    },
    "reb_o3.5": {
-    "p_model": 0.4579,
+    "p_model": 0.4569,
     "line": 3.5,
-    "p": 0.4579,
-    "fair": 118
+    "p": 0.4569,
+    "fair": 119
    },
    "reb_u3.5": {
-    "p_model": 0.5421,
+    "p_model": 0.5431,
     "line": 3.5,
-    "p": 0.5421,
-    "fair": -118
+    "p": 0.5431,
+    "fair": -119
    },
    "ast_o1.5": {
-    "p_model": 0.3836,
+    "p_model": 0.3829,
     "line": 1.5,
-    "p": 0.3836,
+    "p": 0.3829,
     "fair": 161
    },
    "ast_u1.5": {
-    "p_model": 0.6164,
+    "p_model": 0.6171,
     "line": 1.5,
-    "p": 0.6164,
+    "p": 0.6171,
     "fair": -161
    }
   },
@@ -1033,97 +1067,99 @@
    "pos": "G",
    "game_id": "401909450",
    "min": 23.2,
-   "exp_thr": 2.18,
+   "exp_thr": 2.17,
    "exp_reb": 3.18,
    "exp_ast": 2.03,
-   "env": 0.995,
-   "thr_o2.5": {
-    "p_model": 0.3648,
-    "line": 2.5,
+   "env": 0.992,
+   "thr_o1.5": {
+    "p_model": 0.6042,
+    "line": 1.5,
     "prices": {
-     "DraftKings": 132,
-     "theScore Bet": 140,
-     "betPARX": 140,
-     "BetRivers": 140,
-     "Hard Rock Bet": 140
-    },
-    "p_mkt": 0.3887,
-    "p": 0.3803,
-    "fair": 163,
-    "price": 140,
-    "book": "theScore Bet",
-    "ev": -0.0872,
-    "likely": false
-   },
-   "thr_u2.5": {
-    "p_model": 0.6352,
-    "line": 2.5,
-    "prices": {
-     "DraftKings": -174,
-     "theScore Bet": -190,
-     "betPARX": -195,
-     "BetRivers": -195,
+     "DraftKings": -192,
+     "BetMGM": -190,
      "Hard Rock Bet": -185
     },
     "p_mkt": 0.6113,
-    "p": 0.6197,
-    "fair": -163,
-    "price": -174,
-    "book": "DraftKings",
-    "ev": -0.0242,
-    "likely": true
-   },
-   "thr_o1.5": {
-    "p_model": 0.605,
-    "line": 1.5,
-    "prices": {
-     "BetMGM": -190
-    },
-    "p_mkt": 0.6113,
-    "p": 0.6091,
+    "p": 0.6088,
     "fair": -156,
-    "price": -190,
-    "book": "BetMGM",
-    "ev": -0.0703,
+    "price": -185,
+    "book": "Hard Rock Bet",
+    "ev": -0.0621,
     "likely": false
    },
    "thr_u1.5": {
-    "p_model": 0.395,
+    "p_model": 0.3958,
     "line": 1.5,
     "prices": {
-     "BetMGM": 140
+     "DraftKings": 145,
+     "BetMGM": 140,
+     "Hard Rock Bet": 140
     },
     "p_mkt": 0.3887,
-    "p": 0.3909,
+    "p": 0.3912,
     "fair": 156,
-    "price": 140,
-    "book": "BetMGM",
-    "ev": -0.0618,
+    "price": 145,
+    "book": "DraftKings",
+    "ev": -0.0416,
+    "likely": false
+   },
+   "thr_o2.5": {
+    "p_model": 0.364,
+    "line": 2.5,
+    "prices": {
+     "FanDuel": 154,
+     "theScore Bet": 145,
+     "betPARX": 138,
+     "BetRivers": 138
+    },
+    "p_mkt": 0.3862,
+    "p": 0.3784,
+    "fair": 164,
+    "price": 154,
+    "book": "FanDuel",
+    "ev": -0.0388,
+    "likely": false
+   },
+   "thr_u2.5": {
+    "p_model": 0.636,
+    "line": 2.5,
+    "prices": {
+     "FanDuel": -200,
+     "theScore Bet": -195,
+     "betPARX": -190,
+     "BetRivers": -190
+    },
+    "p_mkt": 0.6138,
+    "p": 0.6216,
+    "fair": -164,
+    "price": -190,
+    "book": "betPARX",
+    "ev": -0.0513,
     "likely": false
    },
    "reb_o3.5": {
-    "p_model": 0.388,
+    "p_model": 0.387,
     "line": 3.5,
-    "p": 0.388,
+    "p": 0.387,
     "fair": 158
    },
    "reb_u3.5": {
-    "p_model": 0.612,
+    "p_model": 0.613,
     "line": 3.5,
-    "p": 0.612,
+    "p": 0.613,
     "fair": -158
    },
    "ast_o2.5": {
-    "p_model": 0.3308,
+    "p_model": 0.33,
     "line": 2.5,
-    "p": 0.3308,
-    "fair": 202
+    "p": 0.33,
+    "fair": 203
    },
    "ast_u2.5": {
-    "p_model": 0.6692,
+    "p_model": 0.67,
     "line": 2.5,
-    "p": 0.6692,
-    "fair": -202
+    "p": 0.67,
+    "fair": -203
    }
   },
   {
@@ -1135,72 +1171,72 @@
    "game_id": "401909450",
    "min": 35.3,
    "exp_thr": 2.35,
-   "exp_reb": 3.8,
-   "exp_ast": 5.99,
-   "env": 0.995,
+   "exp_reb": 3.79,
+   "exp_ast": 5.98,
+   "env": 0.992,
    "thr_o2.5": {
-    "p_model": 0.4048,
+    "p_model": 0.4039,
     "line": 2.5,
     "prices": {
-     "DraftKings": 109,
-     "FanDuel": 102,
-     "theScore Bet": 115,
-     "betPARX": -109,
-     "BetRivers": -109,
-     "BetMGM": 100,
-     "Hard Rock Bet": 100
+     "DraftKings": 120,
+     "FanDuel": 128,
+     "theScore Bet": 135,
+     "betPARX": 102,
+     "BetRivers": 102,
+     "BetMGM": 120,
+     "Hard Rock Bet": 120
     },
-    "p_mkt": 0.4653,
-    "p": 0.4441,
-    "fair": 125,
-    "price": 115,
+    "p_mkt": 0.4248,
+    "p": 0.4175,
+    "fair": 140,
+    "price": 135,
     "book": "theScore Bet",
-    "ev": -0.0451,
+    "ev": -0.0189,
     "likely": false
    },
    "thr_u2.5": {
-    "p_model": 0.5952,
+    "p_model": 0.5961,
     "line": 2.5,
     "prices": {
-     "DraftKings": -144,
-     "FanDuel": -136,
-     "theScore Bet": -150,
-     "betPARX": -124,
-     "BetRivers": -124,
-     "BetMGM": -135,
-     "Hard Rock Bet": -130
+     "DraftKings": -159,
+     "FanDuel": -164,
+     "theScore Bet": -180,
+     "betPARX": -137,
+     "BetRivers": -137,
+     "BetMGM": -160,
+     "Hard Rock Bet": -160
     },
-    "p_mkt": 0.5347,
-    "p": 0.5559,
-    "fair": -125,
-    "price": -124,
+    "p_mkt": 0.5752,
+    "p": 0.5825,
+    "fair": -140,
+    "price": -137,
     "book": "betPARX",
-    "ev": 0.0042,
+    "ev": 0.0077,
     "likely": true
    },
    "reb_o3.5": {
-    "p_model": 0.5041,
+    "p_model": 0.5031,
     "line": 3.5,
-    "p": 0.5041,
-    "fair": -102
+    "p": 0.5031,
+    "fair": -101
    },
    "reb_u3.5": {
-    "p_model": 0.4959,
+    "p_model": 0.4969,
     "line": 3.5,
-    "p": 0.4959,
-    "fair": 102
+    "p": 0.4969,
+    "fair": 101
    },
    "ast_o5.5": {
-    "p_model": 0.5213,
+    "p_model": 0.5201,
     "line": 5.5,
-    "p": 0.5213,
-    "fair": -109
+    "p": 0.5201,
+    "fair": -108
    },
    "ast_u5.5": {
-    "p_model": 0.4787,
+    "p_model": 0.4799,
     "line": 5.5,
-    "p": 0.4787,
-    "fair": 109
+    "p": 0.4799,
+    "fair": 108
    }
   },
   {
@@ -1211,73 +1247,73 @@
    "pos": "W",
    "game_id": "401909450",
    "min": 30.9,
-   "exp_thr": 1.84,
-   "exp_reb": 7.93,
+   "exp_thr": 1.83,
+   "exp_reb": 7.92,
    "exp_ast": 2.62,
-   "env": 0.995,
+   "env": 0.992,
    "thr_o1.5": {
-    "p_model": 0.5223,
+    "p_model": 0.5216,
     "line": 1.5,
     "prices": {
-     "DraftKings": -135,
-     "FanDuel": -152,
-     "theScore Bet": -145,
-     "betPARX": -148,
-     "BetRivers": -148,
-     "BetMGM": -155,
+     "DraftKings": -162,
+     "FanDuel": -146,
+     "theScore Bet": -160,
+     "betPARX": -152,
+     "BetRivers": -152,
+     "BetMGM": -175,
      "Hard Rock Bet": -145
     },
-    "p_mkt": 0.5541,
-    "p": 0.543,
-    "fair": -119,
-    "price": -135,
-    "book": "DraftKings",
-    "ev": -0.0548,
+    "p_mkt": 0.5612,
+    "p": 0.5473,
+    "fair": -121,
+    "price": -145,
+    "book": "Hard Rock Bet",
+    "ev": -0.0752,
     "likely": false
    },
    "thr_u1.5": {
-    "p_model": 0.4777,
+    "p_model": 0.4784,
     "line": 1.5,
     "prices": {
-     "DraftKings": 103,
+     "DraftKings": 123,
      "FanDuel": 114,
-     "theScore Bet": 110,
-     "betPARX": 108,
-     "BetRivers": 108,
-     "BetMGM": 115,
-     "Hard Rock Bet": 115
+     "theScore Bet": 120,
+     "betPARX": 112,
+     "BetRivers": 112,
+     "BetMGM": 130,
+     "Hard Rock Bet": 110
     },
-    "p_mkt": 0.4459,
-    "p": 0.457,
-    "fair": 119,
-    "price": 115,
+    "p_mkt": 0.4388,
+    "p": 0.4527,
+    "fair": 121,
+    "price": 130,
     "book": "BetMGM",
-    "ev": -0.0174,
+    "ev": 0.0411,
     "likely": false
    },
    "reb_o7.5": {
-    "p_model": 0.5049,
+    "p_model": 0.5035,
     "line": 7.5,
-    "p": 0.5049,
-    "fair": -102
+    "p": 0.5035,
+    "fair": -101
    },
    "reb_u7.5": {
-    "p_model": 0.4951,
+    "p_model": 0.4965,
     "line": 7.5,
-    "p": 0.4951,
-    "fair": 102
+    "p": 0.4965,
+    "fair": 101
    },
    "ast_o2.5": {
-    "p_model": 0.4714,
+    "p_model": 0.4705,
     "line": 2.5,
-    "p": 0.4714,
-    "fair": 112
+    "p": 0.4705,
+    "fair": 113
    },
    "ast_u2.5": {
-    "p_model": 0.5286,
+    "p_model": 0.5295,
     "line": 2.5,
-    "p": 0.5286,
-    "fair": -112
+    "p": 0.5295,
+    "fair": -113
    }
   },
   {
@@ -1296,30 +1332,32 @@
     "p_model": 0.4879,
     "line": 1.5,
     "prices": {
-     "theScore Bet": 110,
-     "Hard Rock Bet": 120
+     "DraftKings": 123,
+     "theScore Bet": 125,
+     "Hard Rock Bet": 115
     },
-    "p_mkt": 0.4384,
-    "p": 0.4557,
-    "fair": 119,
-    "price": 120,
-    "book": "Hard Rock Bet",
-    "ev": 0.0026,
+    "p_mkt": 0.4198,
+    "p": 0.4436,
+    "fair": 125,
+    "price": 125,
+    "book": "theScore Bet",
+    "ev": -0.0018,
     "likely": false
    },
    "thr_u1.5": {
     "p_model": 0.5121,
     "line": 1.5,
     "prices": {
-     "theScore Bet": -145,
-     "Hard Rock Bet": -150
+     "DraftKings": -163,
+     "theScore Bet": -165,
+     "Hard Rock Bet": -155
     },
-    "p_mkt": 0.5616,
-    "p": 0.5443,
-    "fair": -119,
-    "price": -145,
-    "book": "theScore Bet",
-    "ev": -0.0804,
+    "p_mkt": 0.5802,
+    "p": 0.5564,
+    "fair": -125,
+    "price": -155,
+    "book": "Hard Rock Bet",
+    "ev": -0.0847,
     "likely": false
    },
    "reb_o2.5": {
@@ -1363,40 +1401,40 @@
     "p_model": 0.4372,
     "line": 2.5,
     "prices": {
-     "DraftKings": 122,
-     "FanDuel": 140,
-     "theScore Bet": 125,
-     "BetRivers": 140,
-     "betPARX": 140,
+     "DraftKings": 120,
+     "FanDuel": 124,
+     "theScore Bet": 120,
+     "BetRivers": 145,
+     "betPARX": 145,
      "BetMGM": 115,
-     "Hard Rock Bet": 135
+     "Hard Rock Bet": 125
     },
-    "p_mkt": 0.4007,
-    "p": 0.4135,
-    "fair": 142,
-    "price": 140,
-    "book": "FanDuel",
-    "ev": -0.0077,
+    "p_mkt": 0.4194,
+    "p": 0.4256,
+    "fair": 135,
+    "price": 145,
+    "book": "BetRivers",
+    "ev": 0.0428,
     "likely": false
    },
    "thr_u2.5": {
     "p_model": 0.5628,
     "line": 2.5,
     "prices": {
-     "DraftKings": -161,
-     "FanDuel": -188,
-     "theScore Bet": -165,
-     "BetRivers": -195,
-     "betPARX": -195,
+     "DraftKings": -158,
+     "FanDuel": -166,
+     "theScore Bet": -160,
+     "BetRivers": -200,
+     "betPARX": -200,
      "BetMGM": -155,
-     "Hard Rock Bet": -175
+     "Hard Rock Bet": -160
     },
-    "p_mkt": 0.5993,
-    "p": 0.5865,
-    "fair": -142,
+    "p_mkt": 0.5806,
+    "p": 0.5744,
+    "fair": -135,
     "price": -155,
     "book": "BetMGM",
-    "ev": -0.0351,
+    "ev": -0.0551,
     "likely": false
    },
    "reb_o5.5": {
@@ -1433,69 +1471,71 @@
    "game_id": "401909450",
    "min": 34.2,
    "exp_thr": 1.4,
-   "exp_reb": 9.95,
-   "exp_ast": 6.63,
-   "env": 0.995,
+   "exp_reb": 9.93,
+   "exp_ast": 6.62,
+   "env": 0.992,
    "thr_o1.5": {
-    "p_model": 0.3966,
+    "p_model": 0.3959,
     "line": 1.5,
     "prices": {
-     "DraftKings": 135,
-     "FanDuel": 120,
+     "DraftKings": 127,
+     "FanDuel": 124,
      "theScore Bet": 120,
-     "betPARX": 120,
-     "BetRivers": 120,
+     "betPARX": 115,
+     "BetRivers": 114,
+     "BetMGM": 110,
      "Hard Rock Bet": 125
     },
-    "p_mkt": 0.422,
-    "p": 0.4131,
-    "fair": 142,
-    "price": 135,
+    "p_mkt": 0.4248,
+    "p": 0.4147,
+    "fair": 141,
+    "price": 127,
     "book": "DraftKings",
-    "ev": -0.0292,
+    "ev": -0.0587,
     "likely": false
    },
    "thr_u1.5": {
-    "p_model": 0.6034,
+    "p_model": 0.6041,
     "line": 1.5,
     "prices": {
-     "DraftKings": -179,
-     "FanDuel": -160,
+     "DraftKings": -167,
+     "FanDuel": -158,
      "theScore Bet": -160,
-     "betPARX": -165,
-     "BetRivers": -165,
+     "betPARX": -155,
+     "BetRivers": -157,
+     "BetMGM": -150,
      "Hard Rock Bet": -160
     },
-    "p_mkt": 0.578,
-    "p": 0.5869,
-    "fair": -142,
-    "price": -160,
-    "book": "FanDuel",
-    "ev": -0.0463,
-    "likely": false
+    "p_mkt": 0.5752,
+    "p": 0.5853,
+    "fair": -141,
+    "price": -150,
+    "book": "BetMGM",
+    "ev": -0.0245,
+    "likely": true
    },
    "reb_o9.5": {
-    "p_model": 0.5005,
+    "p_model": 0.499,
     "line": 9.5,
-    "p": 0.5005,
-    "fair": -100
-   },
-   "reb_u9.5": {
-    "p_model": 0.4995,
-    "line": 9.5,
-    "p": 0.4995,
+    "p": 0.499,
     "fair": 100
    },
+   "reb_u9.5": {
+    "p_model": 0.501,
+    "line": 9.5,
+    "p": 0.501,
+    "fair": -100
+   },
    "ast_o6.5": {
-    "p_model": 0.4718,
+    "p_model": 0.4706,
     "line": 6.5,
-    "p": 0.4718,
+    "p": 0.4706,
     "fair": 112
    },
    "ast_u6.5": {
-    "p_model": 0.5282,
+    "p_model": 0.5294,
     "line": 6.5,
-    "p": 0.5282,
+    "p": 0.5294,
     "fair": -112
    }
   },
@@ -1515,40 +1555,66 @@
     "p_model": 0.6267,
     "line": 1.5,
     "prices": {
-     "DraftKings": -188,
-     "FanDuel": -172,
+     "DraftKings": -178,
      "theScore Bet": -180,
-     "BetRivers": -182,
-     "betPARX": -182,
-     "BetMGM": -185,
-     "Hard Rock Bet": -175
+     "BetMGM": -160,
+     "Hard Rock Bet": -190
     },
-    "p_mkt": 0.6006,
-    "p": 0.6097,
+    "p_mkt": 0.6012,
+    "p": 0.6101,
     "fair": -156,
-    "price": -172,
-    "book": "FanDuel",
-    "ev": -0.0358,
-    "likely": false
+    "price": -160,
+    "book": "BetMGM",
+    "ev": -0.0085,
+    "likely": true
    },
    "thr_u1.5": {
     "p_model": 0.3733,
     "line": 1.5,
     "prices": {
-     "DraftKings": 141,
-     "FanDuel": 128,
+     "DraftKings": 135,
      "theScore Bet": 135,
-     "BetRivers": 133,
-     "betPARX": 133,
-     "BetMGM": 135,
-     "Hard Rock Bet": 135
+     "BetMGM": 120,
+     "Hard Rock Bet": 145
     },
-    "p_mkt": 0.3994,
-    "p": 0.3903,
+    "p_mkt": 0.3988,
+    "p": 0.3899,
     "fair": 156,
-    "price": 141,
-    "book": "DraftKings",
-    "ev": -0.0595,
+    "price": 145,
+    "book": "Hard Rock Bet",
+    "ev": -0.0448,
+    "likely": false
+   },
+   "thr_o2.5": {
+    "p_model": 0.3885,
+    "line": 2.5,
+    "prices": {
+     "FanDuel": 154,
+     "BetRivers": 140,
+     "betPARX": 140
+    },
+    "p_mkt": 0.3866,
+    "p": 0.3873,
+    "fair": 158,
+    "price": 154,
+    "book": "FanDuel",
+    "ev": -0.0163,
+    "likely": false
+   },
+   "thr_u2.5": {
+    "p_model": 0.6115,
+    "line": 2.5,
+    "prices": {
+     "FanDuel": -210,
+     "BetRivers": -195,
+     "betPARX": -195
+    },
+    "p_mkt": 0.6134,
+    "p": 0.6127,
+    "fair": -158,
+    "price": -195,
+    "book": "BetRivers",
+    "ev": -0.073,
     "likely": false
    },
    "reb_o5.5": {
@@ -1585,63 +1651,63 @@
    "game_id": "401909450",
    "min": 33.4,
    "exp_thr": 0.51,
-   "exp_reb": 7.83,
-   "exp_ast": 5.98,
-   "env": 0.995,
+   "exp_reb": 7.82,
+   "exp_ast": 5.97,
+   "env": 0.992,
    "thr_o0.5": {
-    "p_model": 0.3928,
+    "p_model": 0.3923,
     "line": 0.5,
     "prices": {
-     "DraftKings": 122,
-     "theScore Bet": 120,
+     "DraftKings": 135,
+     "theScore Bet": 130,
      "Hard Rock Bet": 130
     },
-    "p_mkt": 0.422,
-    "p": 0.4118,
-    "fair": 143,
-    "price": 130,
-    "book": "Hard Rock Bet",
-    "ev": -0.0529,
+    "p_mkt": 0.4085,
+    "p": 0.4028,
+    "fair": 148,
+    "price": 135,
+    "book": "DraftKings",
+    "ev": -0.0533,
     "likely": false
    },
    "thr_u0.5": {
-    "p_model": 0.6072,
+    "p_model": 0.6077,
     "line": 0.5,
     "prices": {
-     "DraftKings": -161,
-     "theScore Bet": -160,
+     "DraftKings": -178,
+     "theScore Bet": -170,
      "Hard Rock Bet": -165
     },
-    "p_mkt": 0.578,
-    "p": 0.5882,
-    "fair": -143,
-    "price": -160,
-    "book": "theScore Bet",
-    "ev": -0.0441,
+    "p_mkt": 0.5915,
+    "p": 0.5972,
+    "fair": -148,
+    "price": -165,
+    "book": "Hard Rock Bet",
+    "ev": -0.0409,
     "likely": false
    },
    "reb_o7.5": {
-    "p_model": 0.4936,
+    "p_model": 0.4923,
     "line": 7.5,
-    "p": 0.4936,
+    "p": 0.4923,
     "fair": 103
    },
    "reb_u7.5": {
-    "p_model": 0.5064,
+    "p_model": 0.5077,
     "line": 7.5,
-    "p": 0.5064,
+    "p": 0.5077,
     "fair": -103
    },
    "ast_o5.5": {
-    "p_model": 0.5202,
+    "p_model": 0.519,
     "line": 5.5,
-    "p": 0.5202,
+    "p": 0.519,
     "fair": -108
    },
    "ast_u5.5": {
-    "p_model": 0.4798,
+    "p_model": 0.481,
     "line": 5.5,
-    "p": 0.4798,
+    "p": 0.481,
     "fair": 108
    }
   },
@@ -1654,32 +1720,32 @@
    "game_id": "401909450",
    "min": 21.2,
    "exp_thr": 0.24,
-   "exp_reb": 5.08,
+   "exp_reb": 5.07,
    "exp_ast": 1.03,
-   "env": 0.995,
+   "env": 0.992,
    "reb_o5.5": {
-    "p_model": 0.3942,
+    "p_model": 0.393,
     "line": 5.5,
-    "p": 0.3942,
+    "p": 0.393,
     "fair": 154
    },
    "reb_u5.5": {
-    "p_model": 0.6058,
+    "p_model": 0.607,
     "line": 5.5,
-    "p": 0.6058,
+    "p": 0.607,
     "fair": -154
    },
    "ast_o1.5": {
-    "p_model": 0.2746,
+    "p_model": 0.274,
     "line": 1.5,
-    "p": 0.2746,
-    "fair": 264
+    "p": 0.274,
+    "fair": 265
    },
    "ast_u1.5": {
-    "p_model": 0.7254,
+    "p_model": 0.726,
     "line": 1.5,
-    "p": 0.7254,
-    "fair": -264
+    "p": 0.726,
+    "fair": -265
    }
   },
   {
@@ -1735,67 +1801,41 @@
     "p_model": 0.3314,
     "line": 1.5,
     "prices": {
-     "DraftKings": 171,
-     "FanDuel": 178,
-     "theScore Bet": 175,
-     "BetMGM": 165,
+     "DraftKings": 166,
+     "FanDuel": 168,
+     "theScore Bet": 165,
+     "BetRivers": 170,
+     "betPARX": 170,
+     "BetMGM": 145,
      "Hard Rock Bet": 175
     },
-    "p_mkt": 0.3429,
-    "p": 0.3389,
-    "fair": 195,
-    "price": 178,
-    "book": "FanDuel",
-    "ev": -0.0579,
+    "p_mkt": 0.3487,
+    "p": 0.3426,
+    "fair": 192,
+    "price": 175,
+    "book": "Hard Rock Bet",
+    "ev": -0.0577,
     "likely": false
    },
    "thr_u1.5": {
     "p_model": 0.6686,
     "line": 1.5,
     "prices": {
-     "DraftKings": -229,
-     "FanDuel": -245,
-     "theScore Bet": -240,
-     "BetMGM": -220,
+     "DraftKings": -222,
+     "FanDuel": -230,
+     "theScore Bet": -225,
+     "BetRivers": -240,
+     "betPARX": -240,
+     "BetMGM": -200,
      "Hard Rock Bet": -230
     },
-    "p_mkt": 0.6571,
-    "p": 0.6611,
-    "fair": -195,
-    "price": -220,
+    "p_mkt": 0.6513,
+    "p": 0.6574,
+    "fair": -192,
+    "price": -200,
     "book": "BetMGM",
-    "ev": -0.0384,
-    "likely": false
-   },
-   "thr_o0.5": {
-    "p_model": 0.6726,
-    "line": 0.5,
-    "prices": {
-     "BetRivers": -265,
-     "betPARX": -265
-    },
-    "p_mkt": 0.6742,
-    "p": 0.6736,
-    "fair": -206,
-    "price": -265,
-    "book": "BetRivers",
-    "ev": -0.0722,
-    "likely": false
-   },
-   "thr_u0.5": {
-    "p_model": 0.3274,
-    "line": 0.5,
-    "prices": {
-     "BetRivers": 185,
-     "betPARX": 185
-    },
-    "p_mkt": 0.3258,
-    "p": 0.3264,
-    "fair": 206,
-    "price": 185,
-    "book": "BetRivers",
-    "ev": -0.0699,
-    "likely": false
+    "ev": -0.014,
+    "likely": true
    },
    "reb_o4.5": {
     "p_model": 0.469,
@@ -1838,40 +1878,40 @@
     "p_model": 0.3955,
     "line": 1.5,
     "prices": {
-     "DraftKings": -123,
+     "DraftKings": -116,
      "FanDuel": -114,
      "theScore Bet": -120,
      "BetRivers": -118,
      "betPARX": -118,
-     "BetMGM": -125,
-     "Hard Rock Bet": -120
+     "BetMGM": -120,
+     "Hard Rock Bet": -115
     },
-    "p_mkt": 0.5101,
-    "p": 0.47,
-    "fair": 113,
+    "p_mkt": 0.504,
+    "p": 0.466,
+    "fair": 115,
     "price": -114,
     "book": "FanDuel",
-    "ev": -0.1177,
+    "ev": -0.1252,
     "likely": false
    },
    "thr_u1.5": {
     "p_model": 0.6045,
     "line": 1.5,
     "prices": {
-     "DraftKings": -107,
+     "DraftKings": -113,
      "FanDuel": -114,
-     "theScore Bet": -110,
+     "theScore Bet": -115,
      "BetRivers": -114,
      "betPARX": -114,
-     "BetMGM": -105,
-     "Hard Rock Bet": -110
+     "BetMGM": -111,
+     "Hard Rock Bet": -115
     },
-    "p_mkt": 0.4899,
-    "p": 0.53,
-    "fair": -113,
-    "price": -105,
+    "p_mkt": 0.496,
+    "p": 0.534,
+    "fair": -115,
+    "price": -111,
     "book": "BetMGM",
-    "ev": 0.0348,
+    "ev": 0.015,
     "likely": false
    },
    "reb_o6.5": {
@@ -1915,34 +1955,32 @@
     "p_model": 0.609,
     "line": 1.5,
     "prices": {
-     "DraftKings": -174,
+     "DraftKings": -184,
      "BetRivers": -180,
-     "betPARX": -180,
-     "Hard Rock Bet": -190
+     "betPARX": -180
     },
-    "p_mkt": 0.5986,
-    "p": 0.6022,
+    "p_mkt": 0.5965,
+    "p": 0.6009,
     "fair": -151,
-    "price": -174,
-    "book": "DraftKings",
-    "ev": -0.0516,
+    "price": -180,
+    "book": "BetRivers",
+    "ev": -0.0653,
     "likely": false
    },
    "thr_u1.5": {
     "p_model": 0.391,
     "line": 1.5,
     "prices": {
-     "DraftKings": 132,
-     "BetRivers": 132,
-     "betPARX": 132,
-     "Hard Rock Bet": 145
+     "DraftKings": 139,
+     "BetRivers": 130,
+     "betPARX": 130
     },
-    "p_mkt": 0.4014,
-    "p": 0.3978,
+    "p_mkt": 0.4035,
+    "p": 0.3991,
     "fair": 151,
-    "price": 145,
-    "book": "Hard Rock Bet",
-    "ev": -0.0255,
+    "price": 139,
+    "book": "DraftKings",
+    "ev": -0.0461,
     "likely": false
    },
    "thr_o2.5": {
@@ -1951,14 +1989,15 @@
     "prices": {
      "FanDuel": 144,
      "theScore Bet": 145,
-     "BetMGM": 145
+     "BetMGM": 135,
+     "Hard Rock Bet": 145
     },
-    "p_mkt": 0.3818,
-    "p": 0.3774,
-    "fair": 165,
+    "p_mkt": 0.3846,
+    "p": 0.3792,
+    "fair": 164,
     "price": 145,
     "book": "theScore Bet",
-    "ev": -0.0754,
+    "ev": -0.0709,
     "likely": false
    },
    "thr_u2.5": {
@@ -1967,14 +2006,15 @@
     "prices": {
      "FanDuel": -194,
      "theScore Bet": -195,
-     "BetMGM": -200
+     "BetMGM": -185,
+     "Hard Rock Bet": -185
     },
-    "p_mkt": 0.6182,
-    "p": 0.6226,
-    "fair": -165,
-    "price": -194,
-    "book": "FanDuel",
-    "ev": -0.0565,
+    "p_mkt": 0.6154,
+    "p": 0.6208,
+    "fair": -164,
+    "price": -185,
+    "book": "BetMGM",
+    "ev": -0.0436,
     "likely": false
    },
    "reb_o12.5": {
@@ -2011,72 +2051,72 @@
    "game_id": "401909450",
    "min": 34.0,
    "exp_thr": 1.64,
-   "exp_reb": 5.72,
-   "exp_ast": 4.66,
-   "env": 0.995,
+   "exp_reb": 5.71,
+   "exp_ast": 4.65,
+   "env": 0.992,
    "thr_o1.5": {
-    "p_model": 0.4684,
+    "p_model": 0.4677,
     "line": 1.5,
     "prices": {
-     "DraftKings": -119,
-     "FanDuel": -114,
+     "DraftKings": -114,
+     "FanDuel": -125,
      "theScore Bet": -120,
-     "betPARX": -124,
-     "BetRivers": -124,
-     "BetMGM": -125,
-     "Hard Rock Bet": -115
+     "betPARX": -122,
+     "BetRivers": -122,
+     "BetMGM": -135,
+     "Hard Rock Bet": -120
     },
-    "p_mkt": 0.5101,
-    "p": 0.4955,
-    "fair": 102,
+    "p_mkt": 0.512,
+    "p": 0.4965,
+    "fair": 101,
     "price": -114,
-    "book": "FanDuel",
-    "ev": -0.0698,
+    "book": "DraftKings",
+    "ev": -0.068,
     "likely": false
    },
    "thr_u1.5": {
-    "p_model": 0.5316,
+    "p_model": 0.5323,
     "line": 1.5,
     "prices": {
-     "DraftKings": -110,
-     "FanDuel": -118,
+     "DraftKings": -115,
+     "FanDuel": -102,
      "theScore Bet": -110,
-     "betPARX": -109,
-     "BetRivers": -109,
-     "BetMGM": -105,
-     "Hard Rock Bet": -115
+     "betPARX": -110,
+     "BetRivers": -110,
+     "BetMGM": 100,
+     "Hard Rock Bet": -110
     },
-    "p_mkt": 0.4899,
-    "p": 0.5045,
-    "fair": -102,
-    "price": -105,
+    "p_mkt": 0.488,
+    "p": 0.5035,
+    "fair": -101,
+    "price": 100,
     "book": "BetMGM",
-    "ev": -0.015,
+    "ev": 0.007,
     "likely": false
    },
    "reb_o5.5": {
-    "p_model": 0.4846,
+    "p_model": 0.4834,
     "line": 5.5,
-    "p": 0.4846,
-    "fair": 106
+    "p": 0.4834,
+    "fair": 107
    },
    "reb_u5.5": {
-    "p_model": 0.5154,
+    "p_model": 0.5166,
     "line": 5.5,
-    "p": 0.5154,
-    "fair": -106
+    "p": 0.5166,
+    "fair": -107
    },
    "ast_o4.5": {
-    "p_model": 0.4777,
+    "p_model": 0.4766,
     "line": 4.5,
-    "p": 0.4777,
-    "fair": 109
+    "p": 0.4766,
+    "fair": 110
    },
    "ast_u4.5": {
-    "p_model": 0.5223,
+    "p_model": 0.5234,
     "line": 4.5,
-    "p": 0.5223,
-    "fair": -109
+    "p": 0.5234,
+    "fair": -110
    }
   },
   {
@@ -2089,67 +2129,69 @@
    "min": 23.6,
    "exp_thr": 0.72,
    "exp_reb": 3.24,
-   "exp_ast": 3.78,
-   "env": 0.995,
+   "exp_ast": 3.77,
+   "env": 0.992,
    "thr_o0.5": {
-    "p_model": 0.4999,
+    "p_model": 0.4994,
     "line": 0.5,
     "prices": {
-     "DraftKings": -110,
-     "theScore Bet": -110,
-     "betPARX": -118,
-     "BetRivers": -118,
-     "Hard Rock Bet": -110
+     "DraftKings": -108,
+     "theScore Bet": 100,
+     "betPARX": -113,
+     "BetRivers": -113,
+     "BetMGM": 100,
+     "Hard Rock Bet": -105
     },
-    "p_mkt": 0.4899,
-    "p": 0.4934,
-    "fair": 103,
-    "price": -110,
-    "book": "DraftKings",
-    "ev": -0.0581,
+    "p_mkt": 0.4832,
+    "p": 0.4889,
+    "fair": 105,
+    "price": 100,
+    "book": "theScore Bet",
+    "ev": -0.0223,
     "likely": false
    },
    "thr_u0.5": {
-    "p_model": 0.5001,
+    "p_model": 0.5006,
     "line": 0.5,
     "prices": {
-     "DraftKings": -120,
-     "theScore Bet": -120,
-     "betPARX": -114,
-     "BetRivers": -114,
-     "Hard Rock Bet": -120
+     "DraftKings": -121,
+     "theScore Bet": -130,
+     "betPARX": -120,
+     "BetRivers": -120,
+     "BetMGM": -135,
+     "Hard Rock Bet": -125
     },
-    "p_mkt": 0.5101,
-    "p": 0.5066,
-    "fair": -103,
-    "price": -114,
+    "p_mkt": 0.5168,
+    "p": 0.5111,
+    "fair": -105,
+    "price": -120,
     "book": "betPARX",
-    "ev": -0.049,
+    "ev": -0.0629,
     "likely": false
    },
    "reb_o3.5": {
-    "p_model": 0.4003,
+    "p_model": 0.3994,
     "line": 3.5,
-    "p": 0.4003,
+    "p": 0.3994,
     "fair": 150
    },
    "reb_u3.5": {
-    "p_model": 0.5997,
+    "p_model": 0.6006,
     "line": 3.5,
-    "p": 0.5997,
+    "p": 0.6006,
     "fair": -150
    },
    "ast_o3.5": {
-    "p_model": 0.5003,
+    "p_model": 0.4993,
     "line": 3.5,
-    "p": 0.5003,
-    "fair": -100
+    "p": 0.4993,
+    "fair": 100
    },
    "ast_u3.5": {
-    "p_model": 0.4997,
+    "p_model": 0.5007,
     "line": 3.5,
-    "p": 0.4997,
-    "fair": 100
+    "p": 0.5007,
+    "fair": -100
    }
   },
   {
@@ -2168,66 +2210,66 @@
     "p_model": 0.6546,
     "line": 0.5,
     "prices": {
-     "DraftKings": -220,
-     "theScore Bet": -225,
-     "BetRivers": -225,
-     "betPARX": -225,
-     "Hard Rock Bet": -225
+     "DraftKings": -209,
+     "theScore Bet": -215,
+     "BetRivers": -220,
+     "betPARX": -220,
+     "BetMGM": -235,
+     "Hard Rock Bet": -220
     },
-    "p_mkt": 0.6456,
-    "p": 0.6487,
-    "fair": -185,
-    "price": -220,
+    "p_mkt": 0.6382,
+    "p": 0.6439,
+    "fair": -181,
+    "price": -209,
     "book": "DraftKings",
-    "ev": -0.0564,
+    "ev": -0.048,
     "likely": false
    },
    "thr_u0.5": {
     "p_model": 0.3454,
     "line": 0.5,
     "prices": {
-     "DraftKings": 165,
-     "theScore Bet": 165,
-     "BetRivers": 160,
-     "betPARX": 160,
-     "Hard Rock Bet": 170
+     "DraftKings": 157,
+     "theScore Bet": 160,
+     "BetRivers": 155,
+     "betPARX": 155,
+     "BetMGM": 175,
+     "Hard Rock Bet": 160
     },
-    "p_mkt": 0.3544,
-    "p": 0.3513,
-    "fair": 185,
-    "price": 170,
-    "book": "Hard Rock Bet",
-    "ev": -0.0516,
+    "p_mkt": 0.3618,
+    "p": 0.3561,
+    "fair": 181,
+    "price": 175,
+    "book": "BetMGM",
+    "ev": -0.0208,
     "likely": false
    },
    "thr_o1.5": {
     "p_model": 0.3107,
     "line": 1.5,
     "prices": {
-     "FanDuel": 182,
-     "BetMGM": 175
+     "FanDuel": 188
     },
-    "p_mkt": 0.3366,
-    "p": 0.3275,
-    "fair": 205,
-    "price": 182,
+    "p_mkt": 0.3247,
+    "p": 0.3198,
+    "fair": 213,
+    "price": 188,
     "book": "FanDuel",
-    "ev": -0.0764,
+    "ev": -0.079,
     "likely": false
    },
    "thr_u1.5": {
     "p_model": 0.6893,
     "line": 1.5,
     "prices": {
-     "FanDuel": -250,
-     "BetMGM": -235
+     "FanDuel": -260
     },
-    "p_mkt": 0.6634,
-    "p": 0.6725,
-    "fair": -205,
-    "price": -235,
-    "book": "BetMGM",
-    "ev": -0.0414,
+    "p_mkt": 0.6753,
+    "p": 0.6802,
+    "fair": -213,
+    "price": -260,
+    "book": "FanDuel",
+    "ev": -0.0582,
     "likely": false
    },
    "reb_o4.5": {
@@ -2256,7 +2298,7 @@
    }
   }
  ],
- "odds_status": "Odds from 2 games (double-doubles and threes). 434 odds credits left this month. Game lines for 2 games.",
+ "odds_status": "Odds from 2 games (double-doubles and threes). 428 odds credits left this month. Game lines for 2 games.",
  "unmatched": [],
  "markets": [
   "ast_o1.5",
