@@ -260438,5 +260438,37 @@
   "logged": "2026-12-03T15:48+00:00",
   "status": "pending",
   "units": null
+ },
+ {
+  "date": "2026-12-03",
+  "game_id": "401910089",
+  "player_id": 4431736,
+  "name": "Toumani Camara",
+  "team": "POR",
+  "opp": "UTA",
+  "market": "thr_u2.5",
+  "kind": "bet",
+  "p": 0.526,
+  "p_model": 0.5577,
+  "p_mkt": 0.509,
+  "fair": -111,
+  "price": 102,
+  "book": "BetRivers",
+  "prices": {
+   "FanDuel": -122,
+   "DraftKings": -119,
+   "BetRivers": 102,
+   "betPARX": 102,
+   "theScore Bet": -120,
+   "Hard Rock Bet": -115,
+   "BetMGM": -120
+  },
+  "ev": 0.0626,
+  "min": 31.9,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-04T01:01+00:00",
+  "status": "pending",
+  "units": null
  }
 ]
