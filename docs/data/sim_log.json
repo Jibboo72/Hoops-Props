@@ -280655,5 +280655,62 @@
   "logged": "2026-12-08T10:51+00:00",
   "status": "pending",
   "units": null
+ },
+ {
+  "date": "2026-12-08",
+  "game_id": "401937080",
+  "player_id": 4433083,
+  "name": "Cam Spencer",
+  "team": "MEM",
+  "opp": "SAS",
+  "market": "thr_u2.5",
+  "kind": "likely",
+  "p": 0.6189,
+  "p_model": 0.6749,
+  "p_mkt": 0.5888,
+  "fair": -162,
+  "price": -160,
+  "book": "BetMGM",
+  "prices": {
+   "DraftKings": -170,
+   "BetRivers": -175,
+   "betPARX": -175,
+   "theScore Bet": -165,
+   "Hard Rock Bet": -165,
+   "BetMGM": -160
+  },
+  "ev": 0.0058,
+  "min": 25.2,
+  "flag": false,
+  "likely": true,
+  "logged": "2026-12-09T00:00+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-08",
+  "game_id": "401937080",
+  "player_id": 4903027,
+  "name": "Cedric Coward",
+  "team": "MEM",
+  "opp": "SAS",
+  "market": "thr_u2.5",
+  "kind": "likely",
+  "p": 0.6486,
+  "p_model": 0.7179,
+  "p_mkt": 0.6113,
+  "fair": -185,
+  "price": -190,
+  "book": "BetMGM",
+  "prices": {
+   "BetMGM": -190
+  },
+  "ev": -0.01,
+  "min": 28.2,
+  "flag": false,
+  "likely": true,
+  "logged": "2026-12-09T00:00+00:00",
+  "status": "pending",
+  "units": null
  }
 ]
