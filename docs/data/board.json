@@ -1,462 +1,7204 @@
 {
- "date": "2026-12-13",
- "generated": "2026-12-14T04:20+00:00",
+ "date": "2026-12-14",
+ "generated": "2026-12-14T13:55+00:00",
  "games": [
   {
-   "id": "401910098",
-   "start": "2026-12-13T20:00Z",
-   "away": "BOS",
-   "home": "BKN"
-  },
-  {
-   "id": "401910099",
-   "start": "2026-12-13T20:30Z",
+   "id": "401910104",
+   "start": "2026-12-15T00:00Z",
    "away": "TOR",
-   "home": "OKC"
+   "home": "CHA",
+   "total": 210.5,
+   "spread_home": 1.5
   },
   {
-   "id": "401910100",
-   "start": "2026-12-13T22:00Z",
-   "away": "DET",
-   "home": "IND"
+   "id": "401910105",
+   "start": "2026-12-15T00:00Z",
+   "away": "BKN",
+   "home": "DET",
+   "total": 212.5,
+   "spread_home": -8.5
   },
   {
-   "id": "401910101",
-   "start": "2026-12-13T23:00Z",
-   "away": "HOU",
-   "home": "CHI"
+   "id": "401910106",
+   "start": "2026-12-15T00:00Z",
+   "away": "PHI",
+   "home": "ORL",
+   "total": 210.5,
+   "spread_home": 1.5
   },
   {
-   "id": "401910102",
-   "start": "2026-12-14T00:00Z",
-   "away": "LAC",
-   "home": "SAS"
+   "id": "401910107",
+   "start": "2026-12-15T00:30Z",
+   "away": "WAS",
+   "home": "BOS",
+   "total": 213.5,
+   "spread_home": -10.5
   },
   {
-   "id": "401910103",
-   "start": "2026-12-14T02:00Z",
+   "id": "401910108",
+   "start": "2026-12-15T01:00Z",
+   "away": "MIA",
+   "home": "CHI",
+   "total": 234.5,
+   "spread_home": 7.5
+  },
+  {
+   "id": "401910109",
+   "start": "2026-12-15T01:00Z",
+   "away": "MIL",
+   "home": "DAL",
+   "total": 231.5,
+   "spread_home": -7.5
+  },
+  {
+   "id": "401910110",
+   "start": "2026-12-15T01:00Z",
+   "away": "GSW",
+   "home": "MEM",
+   "total": 223.5,
+   "spread_home": 1.5
+  },
+  {
+   "id": "401910111",
+   "start": "2026-12-15T01:30Z",
+   "away": "NYK",
+   "home": "HOU",
+   "total": 212.5,
+   "spread_home": -4.5
+  },
+  {
+   "id": "401910112",
+   "start": "2026-12-15T02:00Z",
+   "away": "ATL",
+   "home": "PHX",
+   "total": 222.5,
+   "spread_home": -1.5
+  },
+  {
+   "id": "401910113",
+   "start": "2026-12-15T02:00Z",
+   "away": "MIN",
+   "home": "UTA",
+   "total": 224.5,
+   "spread_home": 4.5
+  },
+  {
+   "id": "401910114",
+   "start": "2026-12-15T03:00Z",
    "away": "NOP",
-   "home": "SAC",
-   "total": 229.0,
-   "spread_home": 11.5
+   "home": "LAL",
+   "total": 227.5,
+   "spread_home": -6.5
   }
  ],
  "players": [
   {
-   "id": 3064440,
-   "name": "Zach LaVine",
-   "team": "SAC",
-   "opp": "NOP",
-   "pos": "G",
-   "game_id": "401910103",
-   "min": 32.6,
-   "exp_thr": 2.41,
-   "exp_reb": 3.59,
-   "exp_ast": 2.64,
-   "env": 0.99,
-   "thr_o3.5": {
-    "p_model": 0.2371,
-    "line": 3.5,
-    "prices": {
-     "FanDuel": 410,
-     "Hard Rock Bet": 525
-    },
-    "p_mkt": 0.1658,
-    "p": 0.1908,
-    "fair": 424,
-    "price": 525,
-    "book": "Hard Rock Bet",
-    "ev": 0.1922,
-    "likely": false
+   "id": 1966,
+   "name": "LeBron James",
+   "team": "PHI",
+   "opp": "ORL",
+   "pos": "W",
+   "game_id": "401910106",
+   "min": 33.0,
+   "exp_thr": 1.42,
+   "exp_reb": 6.18,
+   "exp_ast": 6.21,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.403,
+    "line": 1.5,
+    "p": 0.403,
+    "fair": 148
    },
-   "thr_u3.5": {
-    "p_model": 0.7629,
-    "line": 3.5,
-    "prices": {
-     "FanDuel": -700,
-     "Hard Rock Bet": -1100
-    },
-    "p_mkt": 0.8342,
-    "p": 0.8092,
-    "fair": -424,
-    "price": -700,
-    "book": "FanDuel",
-    "ev": -0.0751,
-    "likely": false
+   "thr_u1.5": {
+    "p_model": 0.597,
+    "line": 1.5,
+    "p": 0.597,
+    "fair": -148
    },
-   "reb_o3.5": {
-    "p_model": 0.4665,
-    "line": 3.5,
-    "p": 0.4665,
-    "fair": 114
-   },
-   "reb_u3.5": {
-    "p_model": 0.5335,
-    "line": 3.5,
-    "p": 0.5335,
-    "fair": -114
-   },
-   "ast_o2.5": {
-    "p_model": 0.4756,
+   "thr_o2.5": {
+    "p_model": 0.1817,
     "line": 2.5,
-    "p": 0.4756,
-    "fair": 110
+    "p": 0.1817,
+    "fair": 450
    },
-   "ast_u2.5": {
-    "p_model": 0.5244,
+   "thr_u2.5": {
+    "p_model": 0.8183,
     "line": 2.5,
-    "p": 0.5244,
-    "fair": -110
+    "p": 0.8183,
+    "fair": -450
+   },
+   "reb_o6.5": {
+    "p_model": 0.4147,
+    "line": 6.5,
+    "p": 0.4147,
+    "fair": 141
+   },
+   "reb_u6.5": {
+    "p_model": 0.5853,
+    "line": 6.5,
+    "p": 0.5853,
+    "fair": -141
+   },
+   "ast_o6.5": {
+    "p_model": 0.4186,
+    "line": 6.5,
+    "p": 0.4186,
+    "fair": 139
+   },
+   "ast_u6.5": {
+    "p_model": 0.5814,
+    "line": 6.5,
+    "p": 0.5814,
+    "fair": -139
    }
   },
   {
-   "id": 4065732,
-   "name": "De'Andre Hunter",
-   "team": "SAC",
-   "opp": "NOP",
+   "id": 3202,
+   "name": "Kevin Durant",
+   "team": "HOU",
+   "opp": "NYK",
    "pos": "W",
-   "game_id": "401910103",
-   "min": 32.1,
-   "exp_thr": 1.82,
-   "exp_reb": 4.54,
-   "exp_ast": 2.18,
-   "env": 0.99,
-   "thr_o3.5": {
-    "p_model": 0.1303,
-    "line": 3.5,
-    "prices": {
-     "FanDuel": 680
-    },
-    "p_mkt": 0.1199,
-    "p": 0.1235,
-    "fair": 709,
-    "price": 680,
-    "book": "FanDuel",
-    "ev": -0.0364,
-    "likely": false
+   "game_id": "401910111",
+   "min": 34.6,
+   "exp_thr": 2.04,
+   "exp_reb": 4.98,
+   "exp_ast": 4.24,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.5732,
+    "line": 1.5,
+    "p": 0.5732,
+    "fair": -134
    },
-   "thr_u3.5": {
-    "p_model": 0.8697,
-    "line": 3.5,
-    "prices": {
-     "FanDuel": -1600
-    },
-    "p_mkt": 0.8801,
-    "p": 0.8765,
-    "fair": -709,
-    "price": -1600,
-    "book": "FanDuel",
-    "ev": -0.0688,
-    "likely": false
+   "thr_u1.5": {
+    "p_model": 0.4268,
+    "line": 1.5,
+    "p": 0.4268,
+    "fair": 134
+   },
+   "thr_o2.5": {
+    "p_model": 0.3317,
+    "line": 2.5,
+    "p": 0.3317,
+    "fair": 201
+   },
+   "thr_u2.5": {
+    "p_model": 0.6683,
+    "line": 2.5,
+    "p": 0.6683,
+    "fair": -201
    },
    "reb_o4.5": {
-    "p_model": 0.4588,
+    "p_model": 0.5268,
     "line": 4.5,
-    "p": 0.4588,
-    "fair": 118
+    "p": 0.5268,
+    "fair": -111
    },
    "reb_u4.5": {
-    "p_model": 0.5412,
+    "p_model": 0.4732,
     "line": 4.5,
-    "p": 0.5412,
-    "fair": -118
+    "p": 0.4732,
+    "fair": 111
+   },
+   "ast_o4.5": {
+    "p_model": 0.4102,
+    "line": 4.5,
+    "p": 0.4102,
+    "fair": 144
+   },
+   "ast_u4.5": {
+    "p_model": 0.5898,
+    "line": 4.5,
+    "p": 0.5898,
+    "fair": -144
+   }
+  },
+  {
+   "id": 3975,
+   "name": "Stephen Curry",
+   "team": "GSW",
+   "opp": "MEM",
+   "pos": "G",
+   "game_id": "401910110",
+   "min": 27.4,
+   "exp_thr": 3.74,
+   "exp_reb": 3.3,
+   "exp_ast": 3.81,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.8351,
+    "line": 1.5,
+    "p": 0.8351,
+    "fair": -506
+   },
+   "thr_u1.5": {
+    "p_model": 0.1649,
+    "line": 1.5,
+    "p": 0.1649,
+    "fair": 506
+   },
+   "thr_o2.5": {
+    "p_model": 0.6653,
+    "line": 2.5,
+    "p": 0.6653,
+    "fair": -199
+   },
+   "thr_u2.5": {
+    "p_model": 0.3347,
+    "line": 2.5,
+    "p": 0.3347,
+    "fair": 199
+   },
+   "reb_o3.5": {
+    "p_model": 0.4109,
+    "line": 3.5,
+    "p": 0.4109,
+    "fair": 143
+   },
+   "reb_u3.5": {
+    "p_model": 0.5891,
+    "line": 3.5,
+    "p": 0.5891,
+    "fair": -143
+   },
+   "ast_o3.5": {
+    "p_model": 0.5062,
+    "line": 3.5,
+    "p": 0.5062,
+    "fair": -103
+   },
+   "ast_u3.5": {
+    "p_model": 0.4938,
+    "line": 3.5,
+    "p": 0.4938,
+    "fair": 103
+   }
+  },
+  {
+   "id": 6583,
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "opp": "BOS",
+   "pos": "W",
+   "game_id": "401910107",
+   "min": 34.0,
+   "exp_thr": 0.56,
+   "exp_reb": 10.82,
+   "exp_ast": 2.88,
+   "env": 0.998,
+   "thr_o1.5": {
+    "p_model": 0.1133,
+    "line": 1.5,
+    "p": 0.1133,
+    "fair": 783
+   },
+   "thr_u1.5": {
+    "p_model": 0.8867,
+    "line": 1.5,
+    "p": 0.8867,
+    "fair": -783
+   },
+   "thr_o2.5": {
+    "p_model": 0.0237,
+    "line": 2.5,
+    "p": 0.0237,
+    "fair": 4119
+   },
+   "thr_u2.5": {
+    "p_model": 0.9763,
+    "line": 2.5,
+    "p": 0.9763,
+    "fair": -4119
+   },
+   "reb_o10.5": {
+    "p_model": 0.4868,
+    "line": 10.5,
+    "p": 0.4868,
+    "fair": 105
+   },
+   "reb_u10.5": {
+    "p_model": 0.5132,
+    "line": 10.5,
+    "p": 0.5132,
+    "fair": -105
    },
    "ast_o2.5": {
-    "p_model": 0.3685,
+    "p_model": 0.5273,
     "line": 2.5,
-    "p": 0.3685,
-    "fair": 171
+    "p": 0.5273,
+    "fair": -112
    },
    "ast_u2.5": {
-    "p_model": 0.6315,
+    "p_model": 0.4727,
     "line": 2.5,
-    "p": 0.6315,
-    "fair": -171
+    "p": 0.4727,
+    "fair": 112
+   }
+  },
+  {
+   "id": 6589,
+   "name": "Draymond Green",
+   "team": "GSW",
+   "opp": "MEM",
+   "pos": "W",
+   "game_id": "401910110",
+   "min": 26.3,
+   "exp_thr": 0.95,
+   "exp_reb": 5.01,
+   "exp_ast": 5.59,
+   "env": 0.995,
+   "status": "Day-To-Day",
+   "thr_o1.5": {
+    "p_model": 0.2458,
+    "line": 1.5,
+    "p": 0.2458,
+    "fair": 307
+   },
+   "thr_u1.5": {
+    "p_model": 0.7542,
+    "line": 1.5,
+    "p": 0.7542,
+    "fair": -307
+   },
+   "thr_o2.5": {
+    "p_model": 0.0808,
+    "line": 2.5,
+    "p": 0.0808,
+    "fair": 1138
+   },
+   "thr_u2.5": {
+    "p_model": 0.9192,
+    "line": 2.5,
+    "p": 0.9192,
+    "fair": -1138
+   },
+   "reb_o5.5": {
+    "p_model": 0.3831,
+    "line": 5.5,
+    "p": 0.3831,
+    "fair": 161
+   },
+   "reb_u5.5": {
+    "p_model": 0.6169,
+    "line": 5.5,
+    "p": 0.6169,
+    "fair": -161
+   },
+   "ast_o5.5": {
+    "p_model": 0.4663,
+    "line": 5.5,
+    "p": 0.4663,
+    "fair": 114
+   },
+   "ast_u5.5": {
+    "p_model": 0.5337,
+    "line": 5.5,
+    "p": 0.5337,
+    "fair": -114
+   }
+  },
+  {
+   "id": 2581018,
+   "name": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "opp": "ORL",
+   "pos": "G",
+   "game_id": "401910106",
+   "min": 24.2,
+   "exp_thr": 1.2,
+   "exp_reb": 2.43,
+   "exp_ast": 1.67,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.3326,
+    "line": 1.5,
+    "p": 0.3326,
+    "fair": 201
+   },
+   "thr_u1.5": {
+    "p_model": 0.6674,
+    "line": 1.5,
+    "p": 0.6674,
+    "fair": -201
+   },
+   "thr_o2.5": {
+    "p_model": 0.1322,
+    "line": 2.5,
+    "p": 0.1322,
+    "fair": 656
+   },
+   "thr_u2.5": {
+    "p_model": 0.8678,
+    "line": 2.5,
+    "p": 0.8678,
+    "fair": -656
+   },
+   "reb_o2.5": {
+    "p_model": 0.4279,
+    "line": 2.5,
+    "p": 0.4279,
+    "fair": 134
+   },
+   "reb_u2.5": {
+    "p_model": 0.5721,
+    "line": 2.5,
+    "p": 0.5721,
+    "fair": -134
+   },
+   "ast_o1.5": {
+    "p_model": 0.4847,
+    "line": 1.5,
+    "p": 0.4847,
+    "fair": 106
+   },
+   "ast_u1.5": {
+    "p_model": 0.5153,
+    "line": 1.5,
+    "p": 0.5153,
+    "fair": -106
+   }
+  },
+  {
+   "id": 2990992,
+   "name": "Marcus Smart",
+   "team": "HOU",
+   "opp": "NYK",
+   "pos": "G",
+   "game_id": "401910111",
+   "min": 24.7,
+   "exp_thr": 1.35,
+   "exp_reb": 2.73,
+   "exp_ast": 2.9,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.3824,
+    "line": 1.5,
+    "p": 0.3824,
+    "fair": 162
+   },
+   "thr_u1.5": {
+    "p_model": 0.6176,
+    "line": 1.5,
+    "p": 0.6176,
+    "fair": -162
+   },
+   "thr_o2.5": {
+    "p_model": 0.1665,
+    "line": 2.5,
+    "p": 0.1665,
+    "fair": 501
+   },
+   "thr_u2.5": {
+    "p_model": 0.8335,
+    "line": 2.5,
+    "p": 0.8335,
+    "fair": -501
+   },
+   "reb_o2.5": {
+    "p_model": 0.4953,
+    "line": 2.5,
+    "p": 0.4953,
+    "fair": 102
+   },
+   "reb_u2.5": {
+    "p_model": 0.5047,
+    "line": 2.5,
+    "p": 0.5047,
+    "fair": -102
+   },
+   "ast_o2.5": {
+    "p_model": 0.5315,
+    "line": 2.5,
+    "p": 0.5315,
+    "fair": -113
+   },
+   "ast_u2.5": {
+    "p_model": 0.4685,
+    "line": 2.5,
+    "p": 0.4685,
+    "fair": 113
+   }
+  },
+  {
+   "id": 3032976,
+   "name": "Rudy Gobert",
+   "team": "MIN",
+   "opp": "UTA",
+   "pos": "B",
+   "game_id": "401910113",
+   "min": 30.9,
+   "exp_thr": 0.07,
+   "exp_reb": 10.67,
+   "exp_ast": 2.09,
+   "env": 0.994,
+   "thr_o1.5": {
+    "p_model": 0.0024,
+    "line": 1.5,
+    "p": 0.0024,
+    "fair": 9900
+   },
+   "thr_u1.5": {
+    "p_model": 0.9976,
+    "line": 1.5,
+    "p": 0.9976,
+    "fair": -9900
+   },
+   "thr_o2.5": {
+    "p_model": 0.0001,
+    "line": 2.5,
+    "p": 0.0001,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9999,
+    "line": 2.5,
+    "p": 0.9999,
+    "fair": -9900
+   },
+   "reb_o10.5": {
+    "p_model": 0.4739,
+    "line": 10.5,
+    "p": 0.4739,
+    "fair": 111
+   },
+   "reb_u10.5": {
+    "p_model": 0.5261,
+    "line": 10.5,
+    "p": 0.5261,
+    "fair": -111
+   },
+   "ast_o2.5": {
+    "p_model": 0.3465,
+    "line": 2.5,
+    "p": 0.3465,
+    "fair": 189
+   },
+   "ast_u2.5": {
+    "p_model": 0.6535,
+    "line": 2.5,
+    "p": 0.6535,
+    "fair": -189
+   }
+  },
+  {
+   "id": 3032977,
+   "name": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "opp": "CHI",
+   "pos": "W",
+   "game_id": "401910108",
+   "min": 31.0,
+   "exp_thr": 0.53,
+   "exp_reb": 10.88,
+   "exp_ast": 5.2,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.1027,
+    "line": 1.5,
+    "p": 0.1027,
+    "fair": 874
+   },
+   "thr_u1.5": {
+    "p_model": 0.8973,
+    "line": 1.5,
+    "p": 0.8973,
+    "fair": -874
+   },
+   "thr_o2.5": {
+    "p_model": 0.0203,
+    "line": 2.5,
+    "p": 0.0203,
+    "fair": 4826
+   },
+   "thr_u2.5": {
+    "p_model": 0.9797,
+    "line": 2.5,
+    "p": 0.9797,
+    "fair": -4826
+   },
+   "reb_o10.5": {
+    "p_model": 0.4919,
+    "line": 10.5,
+    "p": 0.4919,
+    "fair": 103
+   },
+   "reb_u10.5": {
+    "p_model": 0.5081,
+    "line": 10.5,
+    "p": 0.5081,
+    "fair": -103
+   },
+   "ast_o5.5": {
+    "p_model": 0.4115,
+    "line": 5.5,
+    "p": 0.4115,
+    "fair": 143
+   },
+   "ast_u5.5": {
+    "p_model": 0.5885,
+    "line": 5.5,
+    "p": 0.5885,
+    "fair": -143
+   }
+  },
+  {
+   "id": 3059318,
+   "name": "Joel Embiid",
+   "team": "PHI",
+   "opp": "ORL",
+   "pos": "B",
+   "game_id": "401910106",
+   "min": 31.8,
+   "exp_thr": 0.89,
+   "exp_reb": 8.18,
+   "exp_ast": 4.3,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.2256,
+    "line": 1.5,
+    "p": 0.2256,
+    "fair": 343
+   },
+   "thr_u1.5": {
+    "p_model": 0.7744,
+    "line": 1.5,
+    "p": 0.7744,
+    "fair": -343
+   },
+   "thr_o2.5": {
+    "p_model": 0.0704,
+    "line": 2.5,
+    "p": 0.0704,
+    "fair": 1320
+   },
+   "thr_u2.5": {
+    "p_model": 0.9296,
+    "line": 2.5,
+    "p": 0.9296,
+    "fair": -1320
+   },
+   "reb_o8.5": {
+    "p_model": 0.4242,
+    "line": 8.5,
+    "p": 0.4242,
+    "fair": 136
+   },
+   "reb_u8.5": {
+    "p_model": 0.5758,
+    "line": 8.5,
+    "p": 0.5758,
+    "fair": -136
+   },
+   "ast_o4.5": {
+    "p_model": 0.4191,
+    "line": 4.5,
+    "p": 0.4191,
+    "fair": 139
+   },
+   "ast_u4.5": {
+    "p_model": 0.5809,
+    "line": 4.5,
+    "p": 0.5809,
+    "fair": -139
+   }
+  },
+  {
+   "id": 3062679,
+   "name": "Josh Hart",
+   "team": "NYK",
+   "opp": "HOU",
+   "pos": "G",
+   "game_id": "401910111",
+   "min": 31.2,
+   "exp_thr": 1.48,
+   "exp_reb": 6.39,
+   "exp_ast": 4.31,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.4227,
+    "line": 1.5,
+    "p": 0.4227,
+    "fair": 137
+   },
+   "thr_u1.5": {
+    "p_model": 0.5773,
+    "line": 1.5,
+    "p": 0.5773,
+    "fair": -137
+   },
+   "thr_o2.5": {
+    "p_model": 0.1968,
+    "line": 2.5,
+    "p": 0.1968,
+    "fair": 408
+   },
+   "thr_u2.5": {
+    "p_model": 0.8032,
+    "line": 2.5,
+    "p": 0.8032,
+    "fair": -408
+   },
+   "reb_o6.5": {
+    "p_model": 0.4419,
+    "line": 6.5,
+    "p": 0.4419,
+    "fair": 126
+   },
+   "reb_u6.5": {
+    "p_model": 0.5581,
+    "line": 6.5,
+    "p": 0.5581,
+    "fair": -126
+   },
+   "ast_o4.5": {
+    "p_model": 0.4217,
+    "line": 4.5,
+    "p": 0.4217,
+    "fair": 137
+   },
+   "ast_u4.5": {
+    "p_model": 0.5783,
+    "line": 4.5,
+    "p": 0.5783,
+    "fair": -137
+   }
+  },
+  {
+   "id": 3064482,
+   "name": "Bobby Portis",
+   "team": "MIA",
+   "opp": "CHI",
+   "pos": "W",
+   "game_id": "401910108",
+   "min": 19.7,
+   "exp_thr": 1.56,
+   "exp_reb": 5.65,
+   "exp_ast": 1.16,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.4451,
+    "line": 1.5,
+    "p": 0.4451,
+    "fair": 125
+   },
+   "thr_u1.5": {
+    "p_model": 0.5549,
+    "line": 1.5,
+    "p": 0.5549,
+    "fair": -125
+   },
+   "thr_o2.5": {
+    "p_model": 0.2147,
+    "line": 2.5,
+    "p": 0.2147,
+    "fair": 366
+   },
+   "thr_u2.5": {
+    "p_model": 0.7853,
+    "line": 2.5,
+    "p": 0.7853,
+    "fair": -366
+   },
+   "reb_o5.5": {
+    "p_model": 0.4752,
+    "line": 5.5,
+    "p": 0.4752,
+    "fair": 110
+   },
+   "reb_u5.5": {
+    "p_model": 0.5248,
+    "line": 5.5,
+    "p": 0.5248,
+    "fair": -110
+   },
+   "ast_o1.5": {
+    "p_model": 0.3188,
+    "line": 1.5,
+    "p": 0.3188,
+    "fair": 214
+   },
+   "ast_u1.5": {
+    "p_model": 0.6812,
+    "line": 1.5,
+    "p": 0.6812,
+    "fair": -214
+   }
+  },
+  {
+   "id": 3064514,
+   "name": "Julius Randle",
+   "team": "BKN",
+   "opp": "DET",
+   "pos": "W",
+   "game_id": "401910105",
+   "min": 34.1,
+   "exp_thr": 1.53,
+   "exp_reb": 6.21,
+   "exp_ast": 4.54,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.438,
+    "line": 1.5,
+    "p": 0.438,
+    "fair": 128
+   },
+   "thr_u1.5": {
+    "p_model": 0.562,
+    "line": 1.5,
+    "p": 0.562,
+    "fair": -128
+   },
+   "thr_o2.5": {
+    "p_model": 0.209,
+    "line": 2.5,
+    "p": 0.209,
+    "fair": 378
+   },
+   "thr_u2.5": {
+    "p_model": 0.791,
+    "line": 2.5,
+    "p": 0.791,
+    "fair": -378
+   },
+   "reb_o6.5": {
+    "p_model": 0.4189,
+    "line": 6.5,
+    "p": 0.4189,
+    "fair": 139
+   },
+   "reb_u6.5": {
+    "p_model": 0.5811,
+    "line": 6.5,
+    "p": 0.5811,
+    "fair": -139
+   },
+   "ast_o4.5": {
+    "p_model": 0.4584,
+    "line": 4.5,
+    "p": 0.4584,
+    "fair": 118
+   },
+   "ast_u4.5": {
+    "p_model": 0.5416,
+    "line": 4.5,
+    "p": 0.5416,
+    "fair": -118
+   }
+  },
+  {
+   "id": 3078576,
+   "name": "Derrick White",
+   "team": "BOS",
+   "opp": "WAS",
+   "pos": "G",
+   "game_id": "401910107",
+   "min": 32.3,
+   "exp_thr": 2.31,
+   "exp_reb": 3.69,
+   "exp_ast": 5.05,
+   "env": 0.998,
+   "thr_o1.5": {
+    "p_model": 0.6322,
+    "line": 1.5,
+    "p": 0.6322,
+    "fair": -172
+   },
+   "thr_u1.5": {
+    "p_model": 0.3678,
+    "line": 1.5,
+    "p": 0.3678,
+    "fair": 172
+   },
+   "thr_o2.5": {
+    "p_model": 0.3946,
+    "line": 2.5,
+    "p": 0.3946,
+    "fair": 153
+   },
+   "thr_u2.5": {
+    "p_model": 0.6054,
+    "line": 2.5,
+    "p": 0.6054,
+    "fair": -153
+   },
+   "reb_o3.5": {
+    "p_model": 0.4853,
+    "line": 3.5,
+    "p": 0.4853,
+    "fair": 106
+   },
+   "reb_u3.5": {
+    "p_model": 0.5147,
+    "line": 3.5,
+    "p": 0.5147,
+    "fair": -106
+   },
+   "ast_o5.5": {
+    "p_model": 0.3902,
+    "line": 5.5,
+    "p": 0.3902,
+    "fair": 156
+   },
+   "ast_u5.5": {
+    "p_model": 0.6098,
+    "line": 5.5,
+    "p": 0.6098,
+    "fair": -156
+   }
+  },
+  {
+   "id": 3102530,
+   "name": "Jusuf Nurkic",
+   "team": "UTA",
+   "opp": "MIN",
+   "pos": "B",
+   "game_id": "401910113",
+   "min": 23.8,
+   "exp_thr": 0.53,
+   "exp_reb": 9.4,
+   "exp_ast": 5.99,
+   "env": 0.994,
+   "thr_o1.5": {
+    "p_model": 0.1044,
+    "line": 1.5,
+    "p": 0.1044,
+    "fair": 858
+   },
+   "thr_u1.5": {
+    "p_model": 0.8956,
+    "line": 1.5,
+    "p": 0.8956,
+    "fair": -858
+   },
+   "thr_o2.5": {
+    "p_model": 0.0208,
+    "line": 2.5,
+    "p": 0.0208,
+    "fair": 4708
+   },
+   "thr_u2.5": {
+    "p_model": 0.9792,
+    "line": 2.5,
+    "p": 0.9792,
+    "fair": -4708
+   },
+   "reb_o9.5": {
+    "p_model": 0.4488,
+    "line": 9.5,
+    "p": 0.4488,
+    "fair": 123
+   },
+   "reb_u9.5": {
+    "p_model": 0.5512,
+    "line": 9.5,
+    "p": 0.5512,
+    "fair": -123
+   },
+   "ast_o5.5": {
+    "p_model": 0.5209,
+    "line": 5.5,
+    "p": 0.5209,
+    "fair": -109
+   },
+   "ast_u5.5": {
+    "p_model": 0.4791,
+    "line": 5.5,
+    "p": 0.4791,
+    "fair": 109
+   }
+  },
+  {
+   "id": 3134907,
+   "name": "Kyle Kuzma",
+   "team": "MIL",
+   "opp": "DAL",
+   "pos": "W",
+   "game_id": "401910109",
+   "min": 26.5,
+   "exp_thr": 1.71,
+   "exp_reb": 4.76,
+   "exp_ast": 2.36,
+   "env": 1.002,
+   "status": "Day-To-Day",
+   "thr_o1.5": {
+    "p_model": 0.4897,
+    "line": 1.5,
+    "p": 0.4897,
+    "fair": 104
+   },
+   "thr_u1.5": {
+    "p_model": 0.5103,
+    "line": 1.5,
+    "p": 0.5103,
+    "fair": -104
+   },
+   "thr_o2.5": {
+    "p_model": 0.2526,
+    "line": 2.5,
+    "p": 0.2526,
+    "fair": 296
+   },
+   "thr_u2.5": {
+    "p_model": 0.7474,
+    "line": 2.5,
+    "p": 0.7474,
+    "fair": -296
+   },
+   "reb_o4.5": {
+    "p_model": 0.493,
+    "line": 4.5,
+    "p": 0.493,
+    "fair": 103
+   },
+   "reb_u4.5": {
+    "p_model": 0.507,
+    "line": 4.5,
+    "p": 0.507,
+    "fair": -103
+   },
+   "ast_o2.5": {
+    "p_model": 0.4119,
+    "line": 2.5,
+    "p": 0.4119,
+    "fair": 143
+   },
+   "ast_u2.5": {
+    "p_model": 0.5881,
+    "line": 2.5,
+    "p": 0.5881,
+    "fair": -143
+   }
+  },
+  {
+   "id": 3134908,
+   "name": "Jakob Poeltl",
+   "team": "TOR",
+   "opp": "CHA",
+   "pos": "B",
+   "game_id": "401910104",
+   "min": 26.8,
+   "exp_thr": 0.03,
+   "exp_reb": 7.63,
+   "exp_ast": 1.92,
+   "env": 0.987,
+   "thr_o1.5": {
+    "p_model": 0.0005,
+    "line": 1.5,
+    "p": 0.0005,
+    "fair": 9900
+   },
+   "thr_u1.5": {
+    "p_model": 0.9995,
+    "line": 1.5,
+    "p": 0.9995,
+    "fair": -9900
+   },
+   "thr_o2.5": {
+    "p_model": 0.0,
+    "line": 2.5,
+    "p": 0.0,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 1.0,
+    "line": 2.5,
+    "p": 1.0,
+    "fair": -9900
+   },
+   "reb_o7.5": {
+    "p_model": 0.472,
+    "line": 7.5,
+    "p": 0.472,
+    "fair": 112
+   },
+   "reb_u7.5": {
+    "p_model": 0.528,
+    "line": 7.5,
+    "p": 0.528,
+    "fair": -112
+   },
+   "ast_o1.5": {
+    "p_model": 0.5531,
+    "line": 1.5,
+    "p": 0.5531,
+    "fair": -124
+   },
+   "ast_u1.5": {
+    "p_model": 0.4469,
+    "line": 1.5,
+    "p": 0.4469,
+    "fair": 124
+   }
+  },
+  {
+   "id": 3135045,
+   "name": "Grayson Allen",
+   "team": "CHA",
+   "opp": "TOR",
+   "pos": "G",
+   "game_id": "401910104",
+   "min": 28.7,
+   "exp_thr": 2.32,
+   "exp_reb": 3.28,
+   "exp_ast": 3.24,
+   "env": 0.987,
+   "thr_o1.5": {
+    "p_model": 0.6353,
+    "line": 1.5,
+    "p": 0.6353,
+    "fair": -174
+   },
+   "thr_u1.5": {
+    "p_model": 0.3647,
+    "line": 1.5,
+    "p": 0.3647,
+    "fair": 174
+   },
+   "thr_o2.5": {
+    "p_model": 0.398,
+    "line": 2.5,
+    "p": 0.398,
+    "fair": 151
+   },
+   "thr_u2.5": {
+    "p_model": 0.602,
+    "line": 2.5,
+    "p": 0.602,
+    "fair": -151
+   },
+   "reb_o3.5": {
+    "p_model": 0.4078,
+    "line": 3.5,
+    "p": 0.4078,
+    "fair": 145
+   },
+   "reb_u3.5": {
+    "p_model": 0.5922,
+    "line": 3.5,
+    "p": 0.5922,
+    "fair": -145
+   },
+   "ast_o3.5": {
+    "p_model": 0.3985,
+    "line": 3.5,
+    "p": 0.3985,
+    "fair": 151
+   },
+   "ast_u3.5": {
+    "p_model": 0.6015,
+    "line": 3.5,
+    "p": 0.6015,
+    "fair": -151
+   }
+  },
+  {
+   "id": 3136193,
+   "name": "Devin Booker",
+   "team": "PHX",
+   "opp": "ATL",
+   "pos": "G",
+   "game_id": "401910112",
+   "min": 35.0,
+   "exp_thr": 1.94,
+   "exp_reb": 3.24,
+   "exp_ast": 5.51,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.5502,
+    "line": 1.5,
+    "p": 0.5502,
+    "fair": -122
+   },
+   "thr_u1.5": {
+    "p_model": 0.4498,
+    "line": 1.5,
+    "p": 0.4498,
+    "fair": 122
+   },
+   "thr_o2.5": {
+    "p_model": 0.3088,
+    "line": 2.5,
+    "p": 0.3088,
+    "fair": 224
+   },
+   "thr_u2.5": {
+    "p_model": 0.6912,
+    "line": 2.5,
+    "p": 0.6912,
+    "fair": -224
+   },
+   "reb_o3.5": {
+    "p_model": 0.3986,
+    "line": 3.5,
+    "p": 0.3986,
+    "fair": 151
+   },
+   "reb_u3.5": {
+    "p_model": 0.6014,
+    "line": 3.5,
+    "p": 0.6014,
+    "fair": -151
+   },
+   "ast_o5.5": {
+    "p_model": 0.4557,
+    "line": 5.5,
+    "p": 0.4557,
+    "fair": 119
+   },
+   "ast_u5.5": {
+    "p_model": 0.5443,
+    "line": 5.5,
+    "p": 0.5443,
+    "fair": -119
+   }
+  },
+  {
+   "id": 3136195,
+   "name": "Karl-Anthony Towns",
+   "team": "NYK",
+   "opp": "HOU",
+   "pos": "B",
+   "game_id": "401910111",
+   "min": 32.4,
+   "exp_thr": 1.68,
+   "exp_reb": 12.05,
+   "exp_ast": 3.69,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.4816,
+    "line": 1.5,
+    "p": 0.4816,
+    "fair": 108
+   },
+   "thr_u1.5": {
+    "p_model": 0.5184,
+    "line": 1.5,
+    "p": 0.5184,
+    "fair": -108
+   },
+   "thr_o2.5": {
+    "p_model": 0.2454,
+    "line": 2.5,
+    "p": 0.2454,
+    "fair": 307
+   },
+   "thr_u2.5": {
+    "p_model": 0.7546,
+    "line": 2.5,
+    "p": 0.7546,
+    "fair": -307
+   },
+   "reb_o12.5": {
+    "p_model": 0.4233,
+    "line": 12.5,
+    "p": 0.4233,
+    "fair": 136
+   },
+   "reb_u12.5": {
+    "p_model": 0.5767,
+    "line": 12.5,
+    "p": 0.5767,
+    "fair": -136
+   },
+   "ast_o3.5": {
+    "p_model": 0.484,
+    "line": 3.5,
+    "p": 0.484,
+    "fair": 107
+   },
+   "ast_u3.5": {
+    "p_model": 0.516,
+    "line": 3.5,
+    "p": 0.516,
+    "fair": -107
+   }
+  },
+  {
+   "id": 3138160,
+   "name": "Caleb Martin",
+   "team": "DAL",
+   "opp": "MIL",
+   "pos": "W",
+   "game_id": "401910109",
+   "min": 19.3,
+   "exp_thr": 1.18,
+   "exp_reb": 3.37,
+   "exp_ast": 2.35,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.3265,
+    "line": 1.5,
+    "p": 0.3265,
+    "fair": 206
+   },
+   "thr_u1.5": {
+    "p_model": 0.6735,
+    "line": 1.5,
+    "p": 0.6735,
+    "fair": -206
+   },
+   "thr_o2.5": {
+    "p_model": 0.1282,
+    "line": 2.5,
+    "p": 0.1282,
+    "fair": 680
+   },
+   "thr_u2.5": {
+    "p_model": 0.8718,
+    "line": 2.5,
+    "p": 0.8718,
+    "fair": -680
+   },
+   "reb_o3.5": {
+    "p_model": 0.4245,
+    "line": 3.5,
+    "p": 0.4245,
+    "fair": 136
+   },
+   "reb_u3.5": {
+    "p_model": 0.5755,
+    "line": 3.5,
+    "p": 0.5755,
+    "fair": -136
+   },
+   "ast_o2.5": {
+    "p_model": 0.4082,
+    "line": 2.5,
+    "p": 0.4082,
+    "fair": 145
+   },
+   "ast_u2.5": {
+    "p_model": 0.5918,
+    "line": 2.5,
+    "p": 0.5918,
+    "fair": -145
+   }
+  },
+  {
+   "id": 3147657,
+   "name": "Mikal Bridges",
+   "team": "NYK",
+   "opp": "HOU",
+   "pos": "G",
+   "game_id": "401910111",
+   "min": 31.9,
+   "exp_thr": 1.84,
+   "exp_reb": 3.72,
+   "exp_ast": 3.22,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.5224,
+    "line": 1.5,
+    "p": 0.5224,
+    "fair": -109
+   },
+   "thr_u1.5": {
+    "p_model": 0.4776,
+    "line": 1.5,
+    "p": 0.4776,
+    "fair": 109
+   },
+   "thr_o2.5": {
+    "p_model": 0.2822,
+    "line": 2.5,
+    "p": 0.2822,
+    "fair": 254
+   },
+   "thr_u2.5": {
+    "p_model": 0.7178,
+    "line": 2.5,
+    "p": 0.7178,
+    "fair": -254
+   },
+   "reb_o3.5": {
+    "p_model": 0.4897,
+    "line": 3.5,
+    "p": 0.4897,
+    "fair": 104
+   },
+   "reb_u3.5": {
+    "p_model": 0.5103,
+    "line": 3.5,
+    "p": 0.5103,
+    "fair": -104
+   },
+   "ast_o3.5": {
+    "p_model": 0.3963,
+    "line": 3.5,
+    "p": 0.3963,
+    "fair": 152
+   },
+   "ast_u3.5": {
+    "p_model": 0.6037,
+    "line": 3.5,
+    "p": 0.6037,
+    "fair": -152
+   }
+  },
+  {
+   "id": 3155526,
+   "name": "Dillon Brooks",
+   "team": "PHX",
+   "opp": "ATL",
+   "pos": "W",
+   "game_id": "401910112",
+   "min": 30.7,
+   "exp_thr": 1.9,
+   "exp_reb": 3.83,
+   "exp_ast": 2.13,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.5395,
+    "line": 1.5,
+    "p": 0.5395,
+    "fair": -117
+   },
+   "thr_u1.5": {
+    "p_model": 0.4605,
+    "line": 1.5,
+    "p": 0.4605,
+    "fair": 117
+   },
+   "thr_o2.5": {
+    "p_model": 0.2984,
+    "line": 2.5,
+    "p": 0.2984,
+    "fair": 235
+   },
+   "thr_u2.5": {
+    "p_model": 0.7016,
+    "line": 2.5,
+    "p": 0.7016,
+    "fair": -235
+   },
+   "reb_o3.5": {
+    "p_model": 0.5095,
+    "line": 3.5,
+    "p": 0.5095,
+    "fair": -104
+   },
+   "reb_u3.5": {
+    "p_model": 0.4905,
+    "line": 3.5,
+    "p": 0.4905,
+    "fair": 104
+   },
+   "ast_o2.5": {
+    "p_model": 0.354,
+    "line": 2.5,
+    "p": 0.354,
+    "fair": 182
+   },
+   "ast_u2.5": {
+    "p_model": 0.646,
+    "line": 2.5,
+    "p": 0.646,
+    "fair": -182
+   }
+  },
+  {
+   "id": 3157465,
+   "name": "Duncan Robinson",
+   "team": "DET",
+   "opp": "BKN",
+   "pos": "W",
+   "game_id": "401910105",
+   "min": 28.5,
+   "exp_thr": 3.32,
+   "exp_reb": 2.23,
+   "exp_ast": 2.03,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.7916,
+    "line": 1.5,
+    "p": 0.7916,
+    "fair": -380
+   },
+   "thr_u1.5": {
+    "p_model": 0.2084,
+    "line": 1.5,
+    "p": 0.2084,
+    "fair": 380
+   },
+   "thr_o2.5": {
+    "p_model": 0.5988,
+    "line": 2.5,
+    "p": 0.5988,
+    "fair": -149
+   },
+   "thr_u2.5": {
+    "p_model": 0.4012,
+    "line": 2.5,
+    "p": 0.4012,
+    "fair": 149
+   },
+   "reb_o2.5": {
+    "p_model": 0.3791,
+    "line": 2.5,
+    "p": 0.3791,
+    "fair": 164
+   },
+   "reb_u2.5": {
+    "p_model": 0.6209,
+    "line": 2.5,
+    "p": 0.6209,
+    "fair": -164
+   },
+   "ast_o2.5": {
+    "p_model": 0.3313,
+    "line": 2.5,
+    "p": 0.3313,
+    "fair": 202
+   },
+   "ast_u2.5": {
+    "p_model": 0.6687,
+    "line": 2.5,
+    "p": 0.6687,
+    "fair": -202
+   }
+  },
+  {
+   "id": 3907497,
+   "name": "Dejounte Murray",
+   "team": "PHX",
+   "opp": "ATL",
+   "pos": "G",
+   "game_id": "401910112",
+   "min": 26.6,
+   "exp_thr": 0.93,
+   "exp_reb": 4.48,
+   "exp_ast": 4.44,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.238,
+    "line": 1.5,
+    "p": 0.238,
+    "fair": 320
+   },
+   "thr_u1.5": {
+    "p_model": 0.762,
+    "line": 1.5,
+    "p": 0.762,
+    "fair": -320
+   },
+   "thr_o2.5": {
+    "p_model": 0.0767,
+    "line": 2.5,
+    "p": 0.0767,
+    "fair": 1204
+   },
+   "thr_u2.5": {
+    "p_model": 0.9233,
+    "line": 2.5,
+    "p": 0.9233,
+    "fair": -1204
+   },
+   "reb_o4.5": {
+    "p_model": 0.4499,
+    "line": 4.5,
+    "p": 0.4499,
+    "fair": 122
+   },
+   "reb_u4.5": {
+    "p_model": 0.5501,
+    "line": 4.5,
+    "p": 0.5501,
+    "fair": -122
+   },
+   "ast_o4.5": {
+    "p_model": 0.4434,
+    "line": 4.5,
+    "p": 0.4434,
+    "fair": 126
+   },
+   "ast_u4.5": {
+    "p_model": 0.5566,
+    "line": 4.5,
+    "p": 0.5566,
+    "fair": -126
+   }
+  },
+  {
+   "id": 3908845,
+   "name": "John Collins",
+   "team": "DET",
+   "opp": "BKN",
+   "pos": "W",
+   "game_id": "401910105",
+   "min": 26.8,
+   "exp_thr": 1.81,
+   "exp_reb": 5.11,
+   "exp_ast": 0.89,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.5159,
+    "line": 1.5,
+    "p": 0.5159,
+    "fair": -107
+   },
+   "thr_u1.5": {
+    "p_model": 0.4841,
+    "line": 1.5,
+    "p": 0.4841,
+    "fair": 107
+   },
+   "thr_o2.5": {
+    "p_model": 0.2762,
+    "line": 2.5,
+    "p": 0.2762,
+    "fair": 262
+   },
+   "thr_u2.5": {
+    "p_model": 0.7238,
+    "line": 2.5,
+    "p": 0.7238,
+    "fair": -262
+   },
+   "reb_o5.5": {
+    "p_model": 0.3988,
+    "line": 5.5,
+    "p": 0.3988,
+    "fair": 151
+   },
+   "reb_u5.5": {
+    "p_model": 0.6012,
+    "line": 5.5,
+    "p": 0.6012,
+    "fair": -151
+   },
+   "ast_o0.5": {
+    "p_model": 0.5766,
+    "line": 0.5,
+    "p": 0.5766,
+    "fair": -136
+   },
+   "ast_u0.5": {
+    "p_model": 0.4234,
+    "line": 0.5,
+    "p": 0.4234,
+    "fair": 136
+   }
+  },
+  {
+   "id": 3934672,
+   "name": "Jalen Brunson",
+   "team": "NYK",
+   "opp": "HOU",
+   "pos": "G",
+   "game_id": "401910111",
+   "min": 35.6,
+   "exp_thr": 2.25,
+   "exp_reb": 3.03,
+   "exp_ast": 6.08,
+   "env": 0.979,
+   "status": "Day-To-Day",
+   "thr_o1.5": {
+    "p_model": 0.6203,
+    "line": 1.5,
+    "p": 0.6203,
+    "fair": -163
+   },
+   "thr_u1.5": {
+    "p_model": 0.3797,
+    "line": 1.5,
+    "p": 0.3797,
+    "fair": 163
+   },
+   "thr_o2.5": {
+    "p_model": 0.3814,
+    "line": 2.5,
+    "p": 0.3814,
+    "fair": 162
+   },
+   "thr_u2.5": {
+    "p_model": 0.6186,
+    "line": 2.5,
+    "p": 0.6186,
+    "fair": -162
+   },
+   "reb_o3.5": {
+    "p_model": 0.3582,
+    "line": 3.5,
+    "p": 0.3582,
+    "fair": 179
+   },
+   "reb_u3.5": {
+    "p_model": 0.6418,
+    "line": 3.5,
+    "p": 0.6418,
+    "fair": -179
+   },
+   "ast_o6.5": {
+    "p_model": 0.4014,
+    "line": 6.5,
+    "p": 0.4014,
+    "fair": 149
+   },
+   "ast_u6.5": {
+    "p_model": 0.5986,
+    "line": 6.5,
+    "p": 0.5986,
+    "fair": -149
+   }
+  },
+  {
+   "id": 3934719,
+   "name": "OG Anunoby",
+   "team": "NYK",
+   "opp": "HOU",
+   "pos": "W",
+   "game_id": "401910111",
+   "min": 33.4,
+   "exp_thr": 2.16,
+   "exp_reb": 5.34,
+   "exp_ast": 2.11,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.6,
+    "line": 1.5,
+    "p": 0.6,
+    "fair": -150
+   },
+   "thr_u1.5": {
+    "p_model": 0.4,
+    "line": 1.5,
+    "p": 0.4,
+    "fair": 150
+   },
+   "thr_o2.5": {
+    "p_model": 0.3596,
+    "line": 2.5,
+    "p": 0.3596,
+    "fair": 178
+   },
+   "thr_u2.5": {
+    "p_model": 0.6404,
+    "line": 2.5,
+    "p": 0.6404,
+    "fair": -178
+   },
+   "reb_o5.5": {
+    "p_model": 0.4316,
+    "line": 5.5,
+    "p": 0.4316,
+    "fair": 132
+   },
+   "reb_u5.5": {
+    "p_model": 0.5684,
+    "line": 5.5,
+    "p": 0.5684,
+    "fair": -132
+   },
+   "ast_o2.5": {
+    "p_model": 0.3496,
+    "line": 2.5,
+    "p": 0.3496,
+    "fair": 186
+   },
+   "ast_u2.5": {
+    "p_model": 0.6504,
+    "line": 2.5,
+    "p": 0.6504,
+    "fair": -186
+   }
+  },
+  {
+   "id": 4066261,
+   "name": "Bam Adebayo",
+   "team": "MIA",
+   "opp": "CHI",
+   "pos": "B",
+   "game_id": "401910108",
+   "min": 32.4,
+   "exp_thr": 1.02,
+   "exp_reb": 9.06,
+   "exp_ast": 3.66,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.271,
+    "line": 1.5,
+    "p": 0.271,
+    "fair": 269
+   },
+   "thr_u1.5": {
+    "p_model": 0.729,
+    "line": 1.5,
+    "p": 0.729,
+    "fair": -269
+   },
+   "thr_o2.5": {
+    "p_model": 0.0946,
+    "line": 2.5,
+    "p": 0.0946,
+    "fair": 957
+   },
+   "thr_u2.5": {
+    "p_model": 0.9054,
+    "line": 2.5,
+    "p": 0.9054,
+    "fair": -957
+   },
+   "reb_o9.5": {
+    "p_model": 0.4147,
+    "line": 9.5,
+    "p": 0.4147,
+    "fair": 141
+   },
+   "reb_u9.5": {
+    "p_model": 0.5853,
+    "line": 9.5,
+    "p": 0.5853,
+    "fair": -141
+   },
+   "ast_o3.5": {
+    "p_model": 0.479,
+    "line": 3.5,
+    "p": 0.479,
+    "fair": 109
+   },
+   "ast_u3.5": {
+    "p_model": 0.521,
+    "line": 3.5,
+    "p": 0.521,
+    "fair": -109
+   }
+  },
+  {
+   "id": 4066320,
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "opp": "PHI",
+   "pos": "G",
+   "game_id": "401910106",
+   "min": 34.4,
+   "exp_thr": 3.43,
+   "exp_reb": 3.84,
+   "exp_ast": 3.24,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.8039,
+    "line": 1.5,
+    "p": 0.8039,
+    "fair": -410
+   },
+   "thr_u1.5": {
+    "p_model": 0.1961,
+    "line": 1.5,
+    "p": 0.1961,
+    "fair": 410
+   },
+   "thr_o2.5": {
+    "p_model": 0.6171,
+    "line": 2.5,
+    "p": 0.6171,
+    "fair": -161
+   },
+   "thr_u2.5": {
+    "p_model": 0.3829,
+    "line": 2.5,
+    "p": 0.3829,
+    "fair": 161
+   },
+   "reb_o3.5": {
+    "p_model": 0.5117,
+    "line": 3.5,
+    "p": 0.5117,
+    "fair": -105
+   },
+   "reb_u3.5": {
+    "p_model": 0.4883,
+    "line": 3.5,
+    "p": 0.4883,
+    "fair": 105
+   },
+   "ast_o3.5": {
+    "p_model": 0.4002,
+    "line": 3.5,
+    "p": 0.4002,
+    "fair": 150
+   },
+   "ast_u3.5": {
+    "p_model": 0.5998,
+    "line": 3.5,
+    "p": 0.5998,
+    "fair": -150
+   }
+  },
+  {
+   "id": 4066336,
+   "name": "Lauri Markkanen",
+   "team": "UTA",
+   "opp": "MIN",
+   "pos": "W",
+   "game_id": "401910113",
+   "min": 32.2,
+   "exp_thr": 2.8,
+   "exp_reb": 6.69,
+   "exp_ast": 2.09,
+   "env": 0.994,
+   "thr_o1.5": {
+    "p_model": 0.7211,
+    "line": 1.5,
+    "p": 0.7211,
+    "fair": -259
+   },
+   "thr_u1.5": {
+    "p_model": 0.2789,
+    "line": 1.5,
+    "p": 0.2789,
+    "fair": 259
+   },
+   "thr_o2.5": {
+    "p_model": 0.5017,
+    "line": 2.5,
+    "p": 0.5017,
+    "fair": -101
+   },
+   "thr_u2.5": {
+    "p_model": 0.4983,
+    "line": 2.5,
+    "p": 0.4983,
+    "fair": 101
+   },
+   "reb_o6.5": {
+    "p_model": 0.479,
+    "line": 6.5,
+    "p": 0.479,
+    "fair": 109
+   },
+   "reb_u6.5": {
+    "p_model": 0.521,
+    "line": 6.5,
+    "p": 0.521,
+    "fair": -109
+   },
+   "ast_o2.5": {
+    "p_model": 0.3448,
+    "line": 2.5,
+    "p": 0.3448,
+    "fair": 190
+   },
+   "ast_u2.5": {
+    "p_model": 0.6552,
+    "line": 2.5,
+    "p": 0.6552,
+    "fair": -190
+   }
+  },
+  {
+   "id": 4066372,
+   "name": "Kevin Huerter",
+   "team": "DET",
+   "opp": "BKN",
+   "pos": "G",
+   "game_id": "401910105",
+   "min": 26.1,
+   "exp_thr": 1.44,
+   "exp_reb": 3.38,
+   "exp_ast": 2.87,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.4096,
+    "line": 1.5,
+    "p": 0.4096,
+    "fair": 144
+   },
+   "thr_u1.5": {
+    "p_model": 0.5904,
+    "line": 1.5,
+    "p": 0.5904,
+    "fair": -144
+   },
+   "thr_o2.5": {
+    "p_model": 0.1867,
+    "line": 2.5,
+    "p": 0.1867,
+    "fair": 436
+   },
+   "thr_u2.5": {
+    "p_model": 0.8133,
+    "line": 2.5,
+    "p": 0.8133,
+    "fair": -436
+   },
+   "reb_o3.5": {
+    "p_model": 0.4265,
+    "line": 3.5,
+    "p": 0.4265,
+    "fair": 134
+   },
+   "reb_u3.5": {
+    "p_model": 0.5735,
+    "line": 3.5,
+    "p": 0.5735,
+    "fair": -134
+   },
+   "ast_o2.5": {
+    "p_model": 0.5246,
+    "line": 2.5,
+    "p": 0.5246,
+    "fair": -110
+   },
+   "ast_u2.5": {
+    "p_model": 0.4754,
+    "line": 2.5,
+    "p": 0.4754,
+    "fair": 110
+   }
+  },
+  {
+   "id": 4066383,
+   "name": "Miles Bridges",
+   "team": "PHX",
+   "opp": "ATL",
+   "pos": "W",
+   "game_id": "401910112",
+   "min": 29.3,
+   "exp_thr": 1.56,
+   "exp_reb": 6.44,
+   "exp_ast": 3.1,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.4451,
+    "line": 1.5,
+    "p": 0.4451,
+    "fair": 125
+   },
+   "thr_u1.5": {
+    "p_model": 0.5549,
+    "line": 1.5,
+    "p": 0.5549,
+    "fair": -125
+   },
+   "thr_o2.5": {
+    "p_model": 0.2147,
+    "line": 2.5,
+    "p": 0.2147,
+    "fair": 366
+   },
+   "thr_u2.5": {
+    "p_model": 0.7853,
+    "line": 2.5,
+    "p": 0.7853,
+    "fair": -366
+   },
+   "reb_o6.5": {
+    "p_model": 0.4483,
+    "line": 6.5,
+    "p": 0.4483,
+    "fair": 123
+   },
+   "reb_u6.5": {
+    "p_model": 0.5517,
+    "line": 6.5,
+    "p": 0.5517,
+    "fair": -123
+   },
+   "ast_o3.5": {
+    "p_model": 0.3724,
+    "line": 3.5,
+    "p": 0.3724,
+    "fair": 169
+   },
+   "ast_u3.5": {
+    "p_model": 0.6276,
+    "line": 3.5,
+    "p": 0.6276,
+    "fair": -169
+   }
+  },
+  {
+   "id": 4066457,
+   "name": "Austin Reaves",
+   "team": "LAL",
+   "opp": "NOP",
+   "pos": "G",
+   "game_id": "401910114",
+   "min": 36.1,
+   "exp_thr": 2.53,
+   "exp_reb": 4.37,
+   "exp_ast": 5.1,
+   "env": 0.976,
+   "thr_o1.5": {
+    "p_model": 0.6748,
+    "line": 1.5,
+    "p": 0.6748,
+    "fair": -208
+   },
+   "thr_u1.5": {
+    "p_model": 0.3252,
+    "line": 1.5,
+    "p": 0.3252,
+    "fair": 208
+   },
+   "thr_o2.5": {
+    "p_model": 0.444,
+    "line": 2.5,
+    "p": 0.444,
+    "fair": 125
+   },
+   "thr_u2.5": {
+    "p_model": 0.556,
+    "line": 2.5,
+    "p": 0.556,
+    "fair": -125
+   },
+   "reb_o4.5": {
+    "p_model": 0.4311,
+    "line": 4.5,
+    "p": 0.4311,
+    "fair": 132
+   },
+   "reb_u4.5": {
+    "p_model": 0.5689,
+    "line": 4.5,
+    "p": 0.5689,
+    "fair": -132
+   },
+   "ast_o5.5": {
+    "p_model": 0.3973,
+    "line": 5.5,
+    "p": 0.3973,
+    "fair": 152
+   },
+   "ast_u5.5": {
+    "p_model": 0.6027,
+    "line": 5.5,
+    "p": 0.6027,
+    "fair": -152
+   }
+  },
+  {
+   "id": 4277847,
+   "name": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "PHI",
+   "pos": "B",
+   "game_id": "401910106",
+   "min": 31.4,
+   "exp_thr": 0.74,
+   "exp_reb": 8.44,
+   "exp_ast": 1.64,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.1745,
+    "line": 1.5,
+    "p": 0.1745,
+    "fair": 473
+   },
+   "thr_u1.5": {
+    "p_model": 0.8255,
+    "line": 1.5,
+    "p": 0.8255,
+    "fair": -473
+   },
+   "thr_o2.5": {
+    "p_model": 0.0468,
+    "line": 2.5,
+    "p": 0.0468,
+    "fair": 2037
+   },
+   "thr_u2.5": {
+    "p_model": 0.9532,
+    "line": 2.5,
+    "p": 0.9532,
+    "fair": -2037
+   },
+   "reb_o8.5": {
+    "p_model": 0.4515,
+    "line": 8.5,
+    "p": 0.4515,
+    "fair": 121
+   },
+   "reb_u8.5": {
+    "p_model": 0.5485,
+    "line": 8.5,
+    "p": 0.5485,
+    "fair": -121
+   },
+   "ast_o1.5": {
+    "p_model": 0.4748,
+    "line": 1.5,
+    "p": 0.4748,
+    "fair": 111
+   },
+   "ast_u1.5": {
+    "p_model": 0.5252,
+    "line": 1.5,
+    "p": 0.5252,
+    "fair": -111
+   }
+  },
+  {
+   "id": 4277905,
+   "name": "Trae Young",
+   "team": "WAS",
+   "opp": "BOS",
+   "pos": "G",
+   "game_id": "401910107",
+   "min": 31.3,
+   "exp_thr": 2.45,
+   "exp_reb": 2.61,
+   "exp_ast": 7.88,
+   "env": 0.998,
+   "thr_o1.5": {
+    "p_model": 0.6616,
+    "line": 1.5,
+    "p": 0.6616,
+    "fair": -196
+   },
+   "thr_u1.5": {
+    "p_model": 0.3384,
+    "line": 1.5,
+    "p": 0.3384,
+    "fair": 196
+   },
+   "thr_o2.5": {
+    "p_model": 0.4283,
+    "line": 2.5,
+    "p": 0.4283,
+    "fair": 133
+   },
+   "thr_u2.5": {
+    "p_model": 0.5717,
+    "line": 2.5,
+    "p": 0.5717,
+    "fair": -133
+   },
+   "reb_o2.5": {
+    "p_model": 0.4698,
+    "line": 2.5,
+    "p": 0.4698,
+    "fair": 113
+   },
+   "reb_u2.5": {
+    "p_model": 0.5302,
+    "line": 2.5,
+    "p": 0.5302,
+    "fair": -113
+   },
+   "ast_o7.5": {
+    "p_model": 0.4991,
+    "line": 7.5,
+    "p": 0.4991,
+    "fair": 100
+   },
+   "ast_u7.5": {
+    "p_model": 0.5009,
+    "line": 7.5,
+    "p": 0.5009,
+    "fair": -100
+   }
+  },
+  {
+   "id": 4278039,
+   "name": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "opp": "PHX",
+   "pos": "G",
+   "game_id": "401910112",
+   "min": 32.5,
+   "exp_thr": 3.01,
+   "exp_reb": 3.35,
+   "exp_ast": 2.98,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.7518,
+    "line": 1.5,
+    "p": 0.7518,
+    "fair": -303
+   },
+   "thr_u1.5": {
+    "p_model": 0.2482,
+    "line": 1.5,
+    "p": 0.2482,
+    "fair": 303
+   },
+   "thr_o2.5": {
+    "p_model": 0.5425,
+    "line": 2.5,
+    "p": 0.5425,
+    "fair": -119
+   },
+   "thr_u2.5": {
+    "p_model": 0.4575,
+    "line": 2.5,
+    "p": 0.4575,
+    "fair": 119
+   },
+   "reb_o3.5": {
+    "p_model": 0.4205,
+    "line": 3.5,
+    "p": 0.4205,
+    "fair": 138
+   },
+   "reb_u3.5": {
+    "p_model": 0.5795,
+    "line": 3.5,
+    "p": 0.5795,
+    "fair": -138
+   },
+   "ast_o2.5": {
+    "p_model": 0.5482,
+    "line": 2.5,
+    "p": 0.5482,
+    "fair": -121
+   },
+   "ast_u2.5": {
+    "p_model": 0.4518,
+    "line": 2.5,
+    "p": 0.4518,
+    "fair": 121
+   }
+  },
+  {
+   "id": 4278049,
+   "name": "Daniel Gafford",
+   "team": "DAL",
+   "opp": "MIL",
+   "pos": "W",
+   "game_id": "401910109",
+   "min": 24.1,
+   "exp_thr": 0.25,
+   "exp_reb": 6.79,
+   "exp_ast": 1.93,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.0292,
+    "line": 1.5,
+    "p": 0.0292,
+    "fair": 3325
+   },
+   "thr_u1.5": {
+    "p_model": 0.9708,
+    "line": 1.5,
+    "p": 0.9708,
+    "fair": -3325
+   },
+   "thr_o2.5": {
+    "p_model": 0.0029,
+    "line": 2.5,
+    "p": 0.0029,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9971,
+    "line": 2.5,
+    "p": 0.9971,
+    "fair": -9900
+   },
+   "reb_o6.5": {
+    "p_model": 0.4919,
+    "line": 6.5,
+    "p": 0.4919,
+    "fair": 103
+   },
+   "reb_u6.5": {
+    "p_model": 0.5081,
+    "line": 6.5,
+    "p": 0.5081,
+    "fair": -103
+   },
+   "ast_o1.5": {
+    "p_model": 0.5542,
+    "line": 1.5,
+    "p": 0.5542,
+    "fair": -124
+   },
+   "ast_u1.5": {
+    "p_model": 0.4458,
+    "line": 1.5,
+    "p": 0.4458,
+    "fair": 124
+   }
+  },
+  {
+   "id": 4278053,
+   "name": "Davion Mitchell",
+   "team": "MIA",
+   "opp": "CHI",
+   "pos": "G",
+   "game_id": "401910108",
+   "min": 33.1,
+   "exp_thr": 1.66,
+   "exp_reb": 2.45,
+   "exp_ast": 7.9,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.4748,
+    "line": 1.5,
+    "p": 0.4748,
+    "fair": 111
+   },
+   "thr_u1.5": {
+    "p_model": 0.5252,
+    "line": 1.5,
+    "p": 0.5252,
+    "fair": -111
+   },
+   "thr_o2.5": {
+    "p_model": 0.2396,
+    "line": 2.5,
+    "p": 0.2396,
+    "fair": 317
+   },
+   "thr_u2.5": {
+    "p_model": 0.7604,
+    "line": 2.5,
+    "p": 0.7604,
+    "fair": -317
+   },
+   "reb_o2.5": {
+    "p_model": 0.4329,
+    "line": 2.5,
+    "p": 0.4329,
+    "fair": 131
+   },
+   "reb_u2.5": {
+    "p_model": 0.5671,
+    "line": 2.5,
+    "p": 0.5671,
+    "fair": -131
+   },
+   "ast_o7.5": {
+    "p_model": 0.5014,
+    "line": 7.5,
+    "p": 0.5014,
+    "fair": -101
+   },
+   "ast_u7.5": {
+    "p_model": 0.4986,
+    "line": 7.5,
+    "p": 0.4986,
+    "fair": 101
+   }
+  },
+  {
+   "id": 4278078,
+   "name": "P.J. Washington",
+   "team": "DAL",
+   "opp": "MIL",
+   "pos": "W",
+   "game_id": "401910109",
+   "min": 31.0,
+   "exp_thr": 2.42,
+   "exp_reb": 7.14,
+   "exp_ast": 1.39,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.6559,
+    "line": 1.5,
+    "p": 0.6559,
+    "fair": -191
+   },
+   "thr_u1.5": {
+    "p_model": 0.3441,
+    "line": 1.5,
+    "p": 0.3441,
+    "fair": 191
+   },
+   "thr_o2.5": {
+    "p_model": 0.4216,
+    "line": 2.5,
+    "p": 0.4216,
+    "fair": 137
+   },
+   "thr_u2.5": {
+    "p_model": 0.5784,
+    "line": 2.5,
+    "p": 0.5784,
+    "fair": -137
+   },
+   "reb_o7.5": {
+    "p_model": 0.4149,
+    "line": 7.5,
+    "p": 0.4149,
+    "fair": 141
+   },
+   "reb_u7.5": {
+    "p_model": 0.5851,
+    "line": 7.5,
+    "p": 0.5851,
+    "fair": -141
+   },
+   "ast_o1.5": {
+    "p_model": 0.3982,
+    "line": 1.5,
+    "p": 0.3982,
+    "fair": 151
+   },
+   "ast_u1.5": {
+    "p_model": 0.6018,
+    "line": 1.5,
+    "p": 0.6018,
+    "fair": -151
    }
   },
   {
    "id": 4278104,
    "name": "Michael Porter Jr.",
    "team": "NOP",
-   "opp": "SAC",
+   "opp": "LAL",
    "pos": "W",
-   "game_id": "401910103",
-   "min": 34.7,
-   "exp_thr": 3.3,
-   "exp_reb": 7.63,
-   "exp_ast": 2.31,
-   "env": 0.99,
+   "game_id": "401910114",
+   "min": 34.5,
+   "exp_thr": 3.28,
+   "exp_reb": 7.32,
+   "exp_ast": 2.21,
+   "env": 0.976,
+   "thr_o1.5": {
+    "p_model": 0.7873,
+    "line": 1.5,
+    "p": 0.7873,
+    "fair": -370
+   },
+   "thr_u1.5": {
+    "p_model": 0.2127,
+    "line": 1.5,
+    "p": 0.2127,
+    "fair": 370
+   },
    "thr_o2.5": {
-    "p_model": 0.5957,
+    "p_model": 0.5925,
     "line": 2.5,
-    "prices": {
-     "FanDuel": 320
-    },
-    "p_mkt": 0.2222,
-    "p": 0.3529,
-    "fair": 183,
-    "price": 320,
-    "book": "FanDuel",
-    "ev": 0.4823,
-    "likely": false
+    "p": 0.5925,
+    "fair": -145
    },
    "thr_u2.5": {
-    "p_model": 0.4043,
+    "p_model": 0.4075,
     "line": 2.5,
-    "prices": {
-     "FanDuel": -500
-    },
-    "p_mkt": 0.7778,
-    "p": 0.6471,
-    "fair": -183,
-    "price": -500,
-    "book": "FanDuel",
-    "ev": -0.2235,
-    "likely": false
+    "p": 0.4075,
+    "fair": 145
    },
    "reb_o7.5": {
-    "p_model": 0.4715,
+    "p_model": 0.436,
     "line": 7.5,
-    "p": 0.4715,
-    "fair": 112
+    "p": 0.436,
+    "fair": 129
    },
    "reb_u7.5": {
-    "p_model": 0.5285,
+    "p_model": 0.564,
     "line": 7.5,
-    "p": 0.5285,
-    "fair": -112
+    "p": 0.564,
+    "fair": -129
    },
    "ast_o2.5": {
-    "p_model": 0.4,
+    "p_model": 0.375,
     "line": 2.5,
-    "p": 0.4,
-    "fair": 150
+    "p": 0.375,
+    "fair": 167
    },
    "ast_u2.5": {
-    "p_model": 0.6,
+    "p_model": 0.625,
     "line": 2.5,
-    "p": 0.6,
-    "fair": -150
+    "p": 0.625,
+    "fair": -167
    }
   },
   {
-   "id": 4431679,
-   "name": "Precious Achiuwa",
-   "team": "SAC",
+   "id": 4278402,
+   "name": "Jordan Goodwin",
+   "team": "PHX",
+   "opp": "ATL",
+   "pos": "G",
+   "game_id": "401910112",
+   "min": 21.5,
+   "exp_thr": 1.47,
+   "exp_reb": 4.69,
+   "exp_ast": 2.51,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.4195,
+    "line": 1.5,
+    "p": 0.4195,
+    "fair": 138
+   },
+   "thr_u1.5": {
+    "p_model": 0.5805,
+    "line": 1.5,
+    "p": 0.5805,
+    "fair": -138
+   },
+   "thr_o2.5": {
+    "p_model": 0.1943,
+    "line": 2.5,
+    "p": 0.1943,
+    "fair": 415
+   },
+   "thr_u2.5": {
+    "p_model": 0.8057,
+    "line": 2.5,
+    "p": 0.8057,
+    "fair": -415
+   },
+   "reb_o4.5": {
+    "p_model": 0.4817,
+    "line": 4.5,
+    "p": 0.4817,
+    "fair": 108
+   },
+   "reb_u4.5": {
+    "p_model": 0.5183,
+    "line": 4.5,
+    "p": 0.5183,
+    "fair": -108
+   },
+   "ast_o2.5": {
+    "p_model": 0.4463,
+    "line": 2.5,
+    "p": 0.4463,
+    "fair": 124
+   },
+   "ast_u2.5": {
+    "p_model": 0.5537,
+    "line": 2.5,
+    "p": 0.5537,
+    "fair": -124
+   }
+  },
+  {
+   "id": 4278580,
+   "name": "Sandro Mamukelashvili",
+   "team": "LAL",
    "opp": "NOP",
    "pos": "W",
-   "game_id": "401910103",
-   "min": 23.1,
-   "exp_thr": 0.33,
-   "exp_reb": 5.87,
-   "exp_ast": 1.33,
-   "env": 0.99,
-   "reb_o5.5": {
-    "p_model": 0.5049,
-    "line": 5.5,
-    "p": 0.5049,
-    "fair": -102
+   "game_id": "401910114",
+   "min": 20.6,
+   "exp_thr": 1.48,
+   "exp_reb": 4.25,
+   "exp_ast": 1.51,
+   "env": 0.976,
+   "thr_o1.5": {
+    "p_model": 0.4213,
+    "line": 1.5,
+    "p": 0.4213,
+    "fair": 137
    },
-   "reb_u5.5": {
-    "p_model": 0.4951,
-    "line": 5.5,
-    "p": 0.4951,
-    "fair": 102
+   "thr_u1.5": {
+    "p_model": 0.5787,
+    "line": 1.5,
+    "p": 0.5787,
+    "fair": -137
+   },
+   "thr_o2.5": {
+    "p_model": 0.1957,
+    "line": 2.5,
+    "p": 0.1957,
+    "fair": 411
+   },
+   "thr_u2.5": {
+    "p_model": 0.8043,
+    "line": 2.5,
+    "p": 0.8043,
+    "fair": -411
+   },
+   "reb_o4.5": {
+    "p_model": 0.4121,
+    "line": 4.5,
+    "p": 0.4121,
+    "fair": 143
+   },
+   "reb_u4.5": {
+    "p_model": 0.5879,
+    "line": 4.5,
+    "p": 0.5879,
+    "fair": -143
    },
    "ast_o1.5": {
-    "p_model": 0.3777,
+    "p_model": 0.4347,
     "line": 1.5,
-    "p": 0.3777,
-    "fair": 165
+    "p": 0.4347,
+    "fair": 130
    },
    "ast_u1.5": {
-    "p_model": 0.6223,
+    "p_model": 0.5653,
     "line": 1.5,
-    "p": 0.6223,
-    "fair": -165
+    "p": 0.5653,
+    "fair": -130
+   }
+  },
+  {
+   "id": 4278585,
+   "name": "Collin Gillespie",
+   "team": "PHX",
+   "opp": "ATL",
+   "pos": "G",
+   "game_id": "401910112",
+   "min": 26.6,
+   "exp_thr": 2.22,
+   "exp_reb": 3.72,
+   "exp_ast": 4.33,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.6131,
+    "line": 1.5,
+    "p": 0.6131,
+    "fair": -158
+   },
+   "thr_u1.5": {
+    "p_model": 0.3869,
+    "line": 1.5,
+    "p": 0.3869,
+    "fair": 158
+   },
+   "thr_o2.5": {
+    "p_model": 0.3736,
+    "line": 2.5,
+    "p": 0.3736,
+    "fair": 168
+   },
+   "thr_u2.5": {
+    "p_model": 0.6264,
+    "line": 2.5,
+    "p": 0.6264,
+    "fair": -168
+   },
+   "reb_o3.5": {
+    "p_model": 0.489,
+    "line": 3.5,
+    "p": 0.489,
+    "fair": 104
+   },
+   "reb_u3.5": {
+    "p_model": 0.511,
+    "line": 3.5,
+    "p": 0.511,
+    "fair": -104
+   },
+   "ast_o4.5": {
+    "p_model": 0.4241,
+    "line": 4.5,
+    "p": 0.4241,
+    "fair": 136
+   },
+   "ast_u4.5": {
+    "p_model": 0.5759,
+    "line": 4.5,
+    "p": 0.5759,
+    "fair": -136
+   }
+  },
+  {
+   "id": 4278594,
+   "name": "Naji Marshall",
+   "team": "DAL",
+   "opp": "MIL",
+   "pos": "W",
+   "game_id": "401910109",
+   "min": 23.7,
+   "exp_thr": 0.98,
+   "exp_reb": 3.36,
+   "exp_ast": 2.98,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.2563,
+    "line": 1.5,
+    "p": 0.2563,
+    "fair": 290
+   },
+   "thr_u1.5": {
+    "p_model": 0.7437,
+    "line": 1.5,
+    "p": 0.7437,
+    "fair": -290
+   },
+   "thr_o2.5": {
+    "p_model": 0.0865,
+    "line": 2.5,
+    "p": 0.0865,
+    "fair": 1056
+   },
+   "thr_u2.5": {
+    "p_model": 0.9135,
+    "line": 2.5,
+    "p": 0.9135,
+    "fair": -1056
+   },
+   "reb_o3.5": {
+    "p_model": 0.4226,
+    "line": 3.5,
+    "p": 0.4226,
+    "fair": 137
+   },
+   "reb_u3.5": {
+    "p_model": 0.5774,
+    "line": 3.5,
+    "p": 0.5774,
+    "fair": -137
+   },
+   "ast_o2.5": {
+    "p_model": 0.5482,
+    "line": 2.5,
+    "p": 0.5482,
+    "fair": -121
+   },
+   "ast_u2.5": {
+    "p_model": 0.4518,
+    "line": 2.5,
+    "p": 0.4518,
+    "fair": 121
+   }
+  },
+  {
+   "id": 4348700,
+   "name": "Goga Bitadze",
+   "team": "ORL",
+   "opp": "PHI",
+   "pos": "B",
+   "game_id": "401910106",
+   "min": 18.9,
+   "exp_thr": 0.09,
+   "exp_reb": 5.98,
+   "exp_ast": 1.08,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.004,
+    "line": 1.5,
+    "p": 0.004,
+    "fair": 9900
+   },
+   "thr_u1.5": {
+    "p_model": 0.996,
+    "line": 1.5,
+    "p": 0.996,
+    "fair": -9900
+   },
+   "thr_o2.5": {
+    "p_model": 0.0001,
+    "line": 2.5,
+    "p": 0.0001,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9999,
+    "line": 2.5,
+    "p": 0.9999,
+    "fair": -9900
+   },
+   "reb_o5.5": {
+    "p_model": 0.5191,
+    "line": 5.5,
+    "p": 0.5191,
+    "fair": -108
+   },
+   "reb_u5.5": {
+    "p_model": 0.4809,
+    "line": 5.5,
+    "p": 0.4809,
+    "fair": 108
+   },
+   "ast_o1.5": {
+    "p_model": 0.293,
+    "line": 1.5,
+    "p": 0.293,
+    "fair": 241
+   },
+   "ast_u1.5": {
+    "p_model": 0.707,
+    "line": 1.5,
+    "p": 0.707,
+    "fair": -241
+   }
+  },
+  {
+   "id": 4395628,
+   "name": "Zion Williamson",
+   "team": "NOP",
+   "opp": "LAL",
+   "pos": "W",
+   "game_id": "401910114",
+   "min": 33.1,
+   "exp_thr": 0.47,
+   "exp_reb": 5.63,
+   "exp_ast": 3.28,
+   "env": 0.976,
+   "thr_o1.5": {
+    "p_model": 0.0858,
+    "line": 1.5,
+    "p": 0.0858,
+    "fair": 1066
+   },
+   "thr_u1.5": {
+    "p_model": 0.9142,
+    "line": 1.5,
+    "p": 0.9142,
+    "fair": -1066
+   },
+   "thr_o2.5": {
+    "p_model": 0.0154,
+    "line": 2.5,
+    "p": 0.0154,
+    "fair": 6394
+   },
+   "thr_u2.5": {
+    "p_model": 0.9846,
+    "line": 2.5,
+    "p": 0.9846,
+    "fair": -6394
+   },
+   "reb_o5.5": {
+    "p_model": 0.4729,
+    "line": 5.5,
+    "p": 0.4729,
+    "fair": 111
+   },
+   "reb_u5.5": {
+    "p_model": 0.5271,
+    "line": 5.5,
+    "p": 0.5271,
+    "fair": -111
+   },
+   "ast_o3.5": {
+    "p_model": 0.4081,
+    "line": 3.5,
+    "p": 0.4081,
+    "fair": 145
+   },
+   "ast_u3.5": {
+    "p_model": 0.5919,
+    "line": 3.5,
+    "p": 0.5919,
+    "fair": -145
+   }
+  },
+  {
+   "id": 4395651,
+   "name": "Coby White",
+   "team": "CHA",
+   "opp": "TOR",
+   "pos": "G",
+   "game_id": "401910104",
+   "min": 27.1,
+   "exp_thr": 2.47,
+   "exp_reb": 3.03,
+   "exp_ast": 4.46,
+   "env": 0.987,
+   "thr_o1.5": {
+    "p_model": 0.6647,
+    "line": 1.5,
+    "p": 0.6647,
+    "fair": -198
+   },
+   "thr_u1.5": {
+    "p_model": 0.3353,
+    "line": 1.5,
+    "p": 0.3353,
+    "fair": 198
+   },
+   "thr_o2.5": {
+    "p_model": 0.4319,
+    "line": 2.5,
+    "p": 0.4319,
+    "fair": 132
+   },
+   "thr_u2.5": {
+    "p_model": 0.5681,
+    "line": 2.5,
+    "p": 0.5681,
+    "fair": -132
+   },
+   "reb_o3.5": {
+    "p_model": 0.3584,
+    "line": 3.5,
+    "p": 0.3584,
+    "fair": 179
+   },
+   "reb_u3.5": {
+    "p_model": 0.6416,
+    "line": 3.5,
+    "p": 0.6416,
+    "fair": -179
+   },
+   "ast_o4.5": {
+    "p_model": 0.4462,
+    "line": 4.5,
+    "p": 0.4462,
+    "fair": 124
+   },
+   "ast_u4.5": {
+    "p_model": 0.5538,
+    "line": 4.5,
+    "p": 0.5538,
+    "fair": -124
+   }
+  },
+  {
+   "id": 4395702,
+   "name": "Isaiah Joe",
+   "team": "DET",
+   "opp": "BKN",
+   "pos": "G",
+   "game_id": "401910105",
+   "min": 25.9,
+   "exp_thr": 2.99,
+   "exp_reb": 2.67,
+   "exp_ast": 2.54,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.7503,
+    "line": 1.5,
+    "p": 0.7503,
+    "fair": -300
+   },
+   "thr_u1.5": {
+    "p_model": 0.2497,
+    "line": 1.5,
+    "p": 0.2497,
+    "fair": 300
+   },
+   "thr_o2.5": {
+    "p_model": 0.5404,
+    "line": 2.5,
+    "p": 0.5404,
+    "fair": -118
+   },
+   "thr_u2.5": {
+    "p_model": 0.4596,
+    "line": 2.5,
+    "p": 0.4596,
+    "fair": 118
+   },
+   "reb_o2.5": {
+    "p_model": 0.4834,
+    "line": 2.5,
+    "p": 0.4834,
+    "fair": 107
+   },
+   "reb_u2.5": {
+    "p_model": 0.5166,
+    "line": 2.5,
+    "p": 0.5166,
+    "fair": -107
+   },
+   "ast_o2.5": {
+    "p_model": 0.4532,
+    "line": 2.5,
+    "p": 0.4532,
+    "fair": 121
+   },
+   "ast_u2.5": {
+    "p_model": 0.5468,
+    "line": 2.5,
+    "p": 0.5468,
+    "fair": -121
+   }
+  },
+  {
+   "id": 4395724,
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "opp": "CHA",
+   "pos": "G",
+   "game_id": "401910104",
+   "min": 32.6,
+   "exp_thr": 2.46,
+   "exp_reb": 3.8,
+   "exp_ast": 7.13,
+   "env": 0.987,
+   "thr_o1.5": {
+    "p_model": 0.6636,
+    "line": 1.5,
+    "p": 0.6636,
+    "fair": -197
+   },
+   "thr_u1.5": {
+    "p_model": 0.3364,
+    "line": 1.5,
+    "p": 0.3364,
+    "fair": 197
+   },
+   "thr_o2.5": {
+    "p_model": 0.4306,
+    "line": 2.5,
+    "p": 0.4306,
+    "fair": 132
+   },
+   "thr_u2.5": {
+    "p_model": 0.5694,
+    "line": 2.5,
+    "p": 0.5694,
+    "fair": -132
+   },
+   "reb_o3.5": {
+    "p_model": 0.5045,
+    "line": 3.5,
+    "p": 0.5045,
+    "fair": -102
+   },
+   "reb_u3.5": {
+    "p_model": 0.4955,
+    "line": 3.5,
+    "p": 0.4955,
+    "fair": 102
+   },
+   "ast_o7.5": {
+    "p_model": 0.414,
+    "line": 7.5,
+    "p": 0.414,
+    "fair": 142
+   },
+   "ast_u7.5": {
+    "p_model": 0.586,
+    "line": 7.5,
+    "p": 0.586,
+    "fair": -142
+   }
+  },
+  {
+   "id": 4395725,
+   "name": "Tyler Herro",
+   "team": "MIL",
+   "opp": "DAL",
+   "pos": "G",
+   "game_id": "401910109",
+   "min": 32.2,
+   "exp_thr": 2.82,
+   "exp_reb": 4.35,
+   "exp_ast": 4.66,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.7243,
+    "line": 1.5,
+    "p": 0.7243,
+    "fair": -263
+   },
+   "thr_u1.5": {
+    "p_model": 0.2757,
+    "line": 1.5,
+    "p": 0.2757,
+    "fair": 263
+   },
+   "thr_o2.5": {
+    "p_model": 0.5058,
+    "line": 2.5,
+    "p": 0.5058,
+    "fair": -102
+   },
+   "thr_u2.5": {
+    "p_model": 0.4942,
+    "line": 2.5,
+    "p": 0.4942,
+    "fair": 102
+   },
+   "reb_o4.5": {
+    "p_model": 0.4282,
+    "line": 4.5,
+    "p": 0.4282,
+    "fair": 134
+   },
+   "reb_u4.5": {
+    "p_model": 0.5718,
+    "line": 4.5,
+    "p": 0.5718,
+    "fair": -134
+   },
+   "ast_o4.5": {
+    "p_model": 0.4776,
+    "line": 4.5,
+    "p": 0.4776,
+    "fair": 109
+   },
+   "ast_u4.5": {
+    "p_model": 0.5224,
+    "line": 4.5,
+    "p": 0.5224,
+    "fair": -109
+   }
+  },
+  {
+   "id": 4396971,
+   "name": "Naz Reid",
+   "team": "CHA",
+   "opp": "TOR",
+   "pos": "B",
+   "game_id": "401910104",
+   "min": 31.0,
+   "exp_thr": 2.03,
+   "exp_reb": 7.59,
+   "exp_ast": 2.2,
+   "env": 0.987,
+   "thr_o1.5": {
+    "p_model": 0.5719,
+    "line": 1.5,
+    "p": 0.5719,
+    "fair": -134
+   },
+   "thr_u1.5": {
+    "p_model": 0.4281,
+    "line": 1.5,
+    "p": 0.4281,
+    "fair": 134
+   },
+   "thr_o2.5": {
+    "p_model": 0.3304,
+    "line": 2.5,
+    "p": 0.3304,
+    "fair": 203
+   },
+   "thr_u2.5": {
+    "p_model": 0.6696,
+    "line": 2.5,
+    "p": 0.6696,
+    "fair": -203
+   },
+   "reb_o7.5": {
+    "p_model": 0.4668,
+    "line": 7.5,
+    "p": 0.4668,
+    "fair": 114
+   },
+   "reb_u7.5": {
+    "p_model": 0.5332,
+    "line": 7.5,
+    "p": 0.5332,
+    "fair": -114
+   },
+   "ast_o2.5": {
+    "p_model": 0.3717,
+    "line": 2.5,
+    "p": 0.3717,
+    "fair": 169
+   },
+   "ast_u2.5": {
+    "p_model": 0.6283,
+    "line": 2.5,
+    "p": 0.6283,
+    "fair": -169
+   }
+  },
+  {
+   "id": 4397002,
+   "name": "Ayo Dosunmu",
+   "team": "MIN",
+   "opp": "UTA",
+   "pos": "G",
+   "game_id": "401910113",
+   "min": 31.7,
+   "exp_thr": 1.99,
+   "exp_reb": 3.8,
+   "exp_ast": 3.61,
+   "env": 0.994,
+   "thr_o1.5": {
+    "p_model": 0.5619,
+    "line": 1.5,
+    "p": 0.5619,
+    "fair": -128
+   },
+   "thr_u1.5": {
+    "p_model": 0.4381,
+    "line": 1.5,
+    "p": 0.4381,
+    "fair": 128
+   },
+   "thr_o2.5": {
+    "p_model": 0.3203,
+    "line": 2.5,
+    "p": 0.3203,
+    "fair": 212
+   },
+   "thr_u2.5": {
+    "p_model": 0.6797,
+    "line": 2.5,
+    "p": 0.6797,
+    "fair": -212
+   },
+   "reb_o3.5": {
+    "p_model": 0.5034,
+    "line": 3.5,
+    "p": 0.5034,
+    "fair": -101
+   },
+   "reb_u3.5": {
+    "p_model": 0.4966,
+    "line": 3.5,
+    "p": 0.4966,
+    "fair": 101
+   },
+   "ast_o3.5": {
+    "p_model": 0.4692,
+    "line": 3.5,
+    "p": 0.4692,
+    "fair": 113
+   },
+   "ast_u3.5": {
+    "p_model": 0.5308,
+    "line": 3.5,
+    "p": 0.5308,
+    "fair": -113
+   }
+  },
+  {
+   "id": 4397014,
+   "name": "Quentin Grimes",
+   "team": "LAL",
+   "opp": "NOP",
+   "pos": "G",
+   "game_id": "401910114",
+   "min": 28.6,
+   "exp_thr": 1.75,
+   "exp_reb": 2.91,
+   "exp_ast": 3.03,
+   "env": 0.976,
+   "thr_o1.5": {
+    "p_model": 0.5,
+    "line": 1.5,
+    "p": 0.5,
+    "fair": -100
+   },
+   "thr_u1.5": {
+    "p_model": 0.5,
+    "line": 1.5,
+    "p": 0.5,
+    "fair": -100
+   },
+   "thr_o2.5": {
+    "p_model": 0.2617,
+    "line": 2.5,
+    "p": 0.2617,
+    "fair": 282
+   },
+   "thr_u2.5": {
+    "p_model": 0.7383,
+    "line": 2.5,
+    "p": 0.7383,
+    "fair": -282
+   },
+   "reb_o2.5": {
+    "p_model": 0.5338,
+    "line": 2.5,
+    "p": 0.5338,
+    "fair": -115
+   },
+   "reb_u2.5": {
+    "p_model": 0.4662,
+    "line": 2.5,
+    "p": 0.4662,
+    "fair": 115
+   },
+   "ast_o3.5": {
+    "p_model": 0.3571,
+    "line": 3.5,
+    "p": 0.3571,
+    "fair": 180
+   },
+   "ast_u3.5": {
+    "p_model": 0.6429,
+    "line": 3.5,
+    "p": 0.6429,
+    "fair": -180
+   }
+  },
+  {
+   "id": 4397183,
+   "name": "Aaron Wiggins",
+   "team": "ATL",
+   "opp": "PHX",
+   "pos": "G",
+   "game_id": "401910112",
+   "min": 26.0,
+   "exp_thr": 2.28,
+   "exp_reb": 3.46,
+   "exp_ast": 2.03,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.6268,
+    "line": 1.5,
+    "p": 0.6268,
+    "fair": -168
+   },
+   "thr_u1.5": {
+    "p_model": 0.3732,
+    "line": 1.5,
+    "p": 0.3732,
+    "fair": 168
+   },
+   "thr_o2.5": {
+    "p_model": 0.3886,
+    "line": 2.5,
+    "p": 0.3886,
+    "fair": 157
+   },
+   "thr_u2.5": {
+    "p_model": 0.6114,
+    "line": 2.5,
+    "p": 0.6114,
+    "fair": -157
+   },
+   "reb_o3.5": {
+    "p_model": 0.4418,
+    "line": 3.5,
+    "p": 0.4418,
+    "fair": 126
+   },
+   "reb_u3.5": {
+    "p_model": 0.5582,
+    "line": 3.5,
+    "p": 0.5582,
+    "fair": -126
+   },
+   "ast_o2.5": {
+    "p_model": 0.3294,
+    "line": 2.5,
+    "p": 0.3294,
+    "fair": 204
+   },
+   "ast_u2.5": {
+    "p_model": 0.6706,
+    "line": 2.5,
+    "p": 0.6706,
+    "fair": -204
+   }
+  },
+  {
+   "id": 4397189,
+   "name": "Jalen Smith",
+   "team": "CHI",
+   "opp": "MIA",
+   "pos": "W",
+   "game_id": "401910108",
+   "min": 23.7,
+   "exp_thr": 2.04,
+   "exp_reb": 7.23,
+   "exp_ast": 2.18,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.5736,
+    "line": 1.5,
+    "p": 0.5736,
+    "fair": -135
+   },
+   "thr_u1.5": {
+    "p_model": 0.4264,
+    "line": 1.5,
+    "p": 0.4264,
+    "fair": 135
+   },
+   "thr_o2.5": {
+    "p_model": 0.3321,
+    "line": 2.5,
+    "p": 0.3321,
+    "fair": 201
+   },
+   "thr_u2.5": {
+    "p_model": 0.6679,
+    "line": 2.5,
+    "p": 0.6679,
+    "fair": -201
+   },
+   "reb_o7.5": {
+    "p_model": 0.4256,
+    "line": 7.5,
+    "p": 0.4256,
+    "fair": 135
+   },
+   "reb_u7.5": {
+    "p_model": 0.5744,
+    "line": 7.5,
+    "p": 0.5744,
+    "fair": -135
+   },
+   "ast_o2.5": {
+    "p_model": 0.3666,
+    "line": 2.5,
+    "p": 0.3666,
+    "fair": 173
+   },
+   "ast_u2.5": {
+    "p_model": 0.6334,
+    "line": 2.5,
+    "p": 0.6334,
+    "fair": -173
+   }
+  },
+  {
+   "id": 4397688,
+   "name": "Trey Murphy III",
+   "team": "BKN",
+   "opp": "DET",
+   "pos": "W",
+   "game_id": "401910105",
+   "min": 34.0,
+   "exp_thr": 2.54,
+   "exp_reb": 4.73,
+   "exp_ast": 3.02,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.6783,
+    "line": 1.5,
+    "p": 0.6783,
+    "fair": -211
+   },
+   "thr_u1.5": {
+    "p_model": 0.3217,
+    "line": 1.5,
+    "p": 0.3217,
+    "fair": 211
+   },
+   "thr_o2.5": {
+    "p_model": 0.4482,
+    "line": 2.5,
+    "p": 0.4482,
+    "fair": 123
+   },
+   "thr_u2.5": {
+    "p_model": 0.5518,
+    "line": 2.5,
+    "p": 0.5518,
+    "fair": -123
+   },
+   "reb_o4.5": {
+    "p_model": 0.488,
+    "line": 4.5,
+    "p": 0.488,
+    "fair": 105
+   },
+   "reb_u4.5": {
+    "p_model": 0.512,
+    "line": 4.5,
+    "p": 0.512,
+    "fair": -105
+   },
+   "ast_o3.5": {
+    "p_model": 0.3557,
+    "line": 3.5,
+    "p": 0.3557,
+    "fair": 181
+   },
+   "ast_u3.5": {
+    "p_model": 0.6443,
+    "line": 3.5,
+    "p": 0.6443,
+    "fair": -181
+   }
+  },
+  {
+   "id": 4397886,
+   "name": "Charles Bassey",
+   "team": "GSW",
+   "opp": "MEM",
+   "pos": "B",
+   "game_id": "401910110",
+   "min": 17.1,
+   "exp_thr": 0.08,
+   "exp_reb": 6.37,
+   "exp_ast": 1.02,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.0033,
+    "line": 1.5,
+    "p": 0.0033,
+    "fair": 9900
+   },
+   "thr_u1.5": {
+    "p_model": 0.9967,
+    "line": 1.5,
+    "p": 0.9967,
+    "fair": -9900
+   },
+   "thr_o2.5": {
+    "p_model": 0.0001,
+    "line": 2.5,
+    "p": 0.0001,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9999,
+    "line": 2.5,
+    "p": 0.9999,
+    "fair": -9900
+   },
+   "reb_o6.5": {
+    "p_model": 0.4399,
+    "line": 6.5,
+    "p": 0.4399,
+    "fair": 127
+   },
+   "reb_u6.5": {
+    "p_model": 0.5601,
+    "line": 6.5,
+    "p": 0.5601,
+    "fair": -127
+   },
+   "ast_o1.5": {
+    "p_model": 0.271,
+    "line": 1.5,
+    "p": 0.271,
+    "fair": 269
+   },
+   "ast_u1.5": {
+    "p_model": 0.729,
+    "line": 1.5,
+    "p": 0.729,
+    "fair": -269
+   }
+  },
+  {
+   "id": 4431671,
+   "name": "Jaden McDaniels",
+   "team": "MIN",
+   "opp": "UTA",
+   "pos": "W",
+   "game_id": "401910113",
+   "min": 33.0,
+   "exp_thr": 1.51,
+   "exp_reb": 5.57,
+   "exp_ast": 3.64,
+   "env": 0.994,
+   "thr_o1.5": {
+    "p_model": 0.43,
+    "line": 1.5,
+    "p": 0.43,
+    "fair": 133
+   },
+   "thr_u1.5": {
+    "p_model": 0.57,
+    "line": 1.5,
+    "p": 0.57,
+    "fair": -133
+   },
+   "thr_o2.5": {
+    "p_model": 0.2025,
+    "line": 2.5,
+    "p": 0.2025,
+    "fair": 394
+   },
+   "thr_u2.5": {
+    "p_model": 0.7975,
+    "line": 2.5,
+    "p": 0.7975,
+    "fair": -394
+   },
+   "reb_o5.5": {
+    "p_model": 0.4641,
+    "line": 5.5,
+    "p": 0.4641,
+    "fair": 115
+   },
+   "reb_u5.5": {
+    "p_model": 0.5359,
+    "line": 5.5,
+    "p": 0.5359,
+    "fair": -115
+   },
+   "ast_o3.5": {
+    "p_model": 0.4749,
+    "line": 3.5,
+    "p": 0.4749,
+    "fair": 111
+   },
+   "ast_u3.5": {
+    "p_model": 0.5251,
+    "line": 3.5,
+    "p": 0.5251,
+    "fair": -111
+   }
+  },
+  {
+   "id": 4431678,
+   "name": "Tyrese Maxey",
+   "team": "PHI",
+   "opp": "ORL",
+   "pos": "G",
+   "game_id": "401910106",
+   "min": 36.1,
+   "exp_thr": 2.28,
+   "exp_reb": 3.6,
+   "exp_ast": 5.34,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.6274,
+    "line": 1.5,
+    "p": 0.6274,
+    "fair": -168
+   },
+   "thr_u1.5": {
+    "p_model": 0.3726,
+    "line": 1.5,
+    "p": 0.3726,
+    "fair": 168
+   },
+   "thr_o2.5": {
+    "p_model": 0.3892,
+    "line": 2.5,
+    "p": 0.3892,
+    "fair": 157
+   },
+   "thr_u2.5": {
+    "p_model": 0.6108,
+    "line": 2.5,
+    "p": 0.6108,
+    "fair": -157
+   },
+   "reb_o3.5": {
+    "p_model": 0.4675,
+    "line": 3.5,
+    "p": 0.4675,
+    "fair": 114
+   },
+   "reb_u3.5": {
+    "p_model": 0.5325,
+    "line": 3.5,
+    "p": 0.5325,
+    "fair": -114
+   },
+   "ast_o5.5": {
+    "p_model": 0.4319,
+    "line": 5.5,
+    "p": 0.4319,
+    "fair": 132
+   },
+   "ast_u5.5": {
+    "p_model": 0.5681,
+    "line": 5.5,
+    "p": 0.5681,
+    "fair": -132
+   }
+  },
+  {
+   "id": 4431680,
+   "name": "Onyeka Okongwu",
+   "team": "ATL",
+   "opp": "PHX",
+   "pos": "W",
+   "game_id": "401910112",
+   "min": 31.0,
+   "exp_thr": 2.0,
+   "exp_reb": 7.51,
+   "exp_ast": 2.75,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.5631,
+    "line": 1.5,
+    "p": 0.5631,
+    "fair": -129
+   },
+   "thr_u1.5": {
+    "p_model": 0.4369,
+    "line": 1.5,
+    "p": 0.4369,
+    "fair": 129
+   },
+   "thr_o2.5": {
+    "p_model": 0.3215,
+    "line": 2.5,
+    "p": 0.3215,
+    "fair": 211
+   },
+   "thr_u2.5": {
+    "p_model": 0.6785,
+    "line": 2.5,
+    "p": 0.6785,
+    "fair": -211
+   },
+   "reb_o7.5": {
+    "p_model": 0.4574,
+    "line": 7.5,
+    "p": 0.4574,
+    "fair": 119
+   },
+   "reb_u7.5": {
+    "p_model": 0.5426,
+    "line": 7.5,
+    "p": 0.5426,
+    "fair": -119
+   },
+   "ast_o2.5": {
+    "p_model": 0.5006,
+    "line": 2.5,
+    "p": 0.5006,
+    "fair": -100
+   },
+   "ast_u2.5": {
+    "p_model": 0.4994,
+    "line": 2.5,
+    "p": 0.4994,
+    "fair": 100
+   }
+  },
+  {
+   "id": 4432165,
+   "name": "Jalen Suggs",
+   "team": "ORL",
+   "opp": "PHI",
+   "pos": "G",
+   "game_id": "401910106",
+   "min": 27.3,
+   "exp_thr": 1.9,
+   "exp_reb": 4.47,
+   "exp_ast": 4.52,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.5389,
+    "line": 1.5,
+    "p": 0.5389,
+    "fair": -117
+   },
+   "thr_u1.5": {
+    "p_model": 0.4611,
+    "line": 1.5,
+    "p": 0.4611,
+    "fair": 117
+   },
+   "thr_o2.5": {
+    "p_model": 0.2978,
+    "line": 2.5,
+    "p": 0.2978,
+    "fair": 236
+   },
+   "thr_u2.5": {
+    "p_model": 0.7022,
+    "line": 2.5,
+    "p": 0.7022,
+    "fair": -236
+   },
+   "reb_o4.5": {
+    "p_model": 0.4471,
+    "line": 4.5,
+    "p": 0.4471,
+    "fair": 124
+   },
+   "reb_u4.5": {
+    "p_model": 0.5529,
+    "line": 4.5,
+    "p": 0.5529,
+    "fair": -124
+   },
+   "ast_o4.5": {
+    "p_model": 0.456,
+    "line": 4.5,
+    "p": 0.456,
+    "fair": 119
+   },
+   "ast_u4.5": {
+    "p_model": 0.544,
+    "line": 4.5,
+    "p": 0.544,
+    "fair": -119
+   }
+  },
+  {
+   "id": 4432194,
+   "name": "Day'Ron Sharpe",
+   "team": "BKN",
+   "opp": "DET",
+   "pos": "B",
+   "game_id": "401910105",
+   "min": 24.6,
+   "exp_thr": 0.23,
+   "exp_reb": 7.55,
+   "exp_ast": 3.4,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.0253,
+    "line": 1.5,
+    "p": 0.0253,
+    "fair": 3853
+   },
+   "thr_u1.5": {
+    "p_model": 0.9747,
+    "line": 1.5,
+    "p": 0.9747,
+    "fair": -3853
+   },
+   "thr_o2.5": {
+    "p_model": 0.0023,
+    "line": 2.5,
+    "p": 0.0023,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9977,
+    "line": 2.5,
+    "p": 0.9977,
+    "fair": -9900
+   },
+   "reb_o7.5": {
+    "p_model": 0.462,
+    "line": 7.5,
+    "p": 0.462,
+    "fair": 116
+   },
+   "reb_u7.5": {
+    "p_model": 0.538,
+    "line": 7.5,
+    "p": 0.538,
+    "fair": -116
+   },
+   "ast_o3.5": {
+    "p_model": 0.4309,
+    "line": 3.5,
+    "p": 0.4309,
+    "fair": 132
+   },
+   "ast_u3.5": {
+    "p_model": 0.5691,
+    "line": 3.5,
+    "p": 0.5691,
+    "fair": -132
+   }
+  },
+  {
+   "id": 4432639,
+   "name": "Jabari Smith Jr.",
+   "team": "HOU",
+   "opp": "NYK",
+   "pos": "W",
+   "game_id": "401910111",
+   "min": 33.1,
+   "exp_thr": 2.11,
+   "exp_reb": 6.48,
+   "exp_ast": 1.79,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.589,
+    "line": 1.5,
+    "p": 0.589,
+    "fair": -143
+   },
+   "thr_u1.5": {
+    "p_model": 0.411,
+    "line": 1.5,
+    "p": 0.411,
+    "fair": 143
+   },
+   "thr_o2.5": {
+    "p_model": 0.348,
+    "line": 2.5,
+    "p": 0.348,
+    "fair": 187
+   },
+   "thr_u2.5": {
+    "p_model": 0.652,
+    "line": 2.5,
+    "p": 0.652,
+    "fair": -187
+   },
+   "reb_o6.5": {
+    "p_model": 0.4538,
+    "line": 6.5,
+    "p": 0.4538,
+    "fair": 120
+   },
+   "reb_u6.5": {
+    "p_model": 0.5462,
+    "line": 6.5,
+    "p": 0.5462,
+    "fair": -120
+   },
+   "ast_o1.5": {
+    "p_model": 0.5168,
+    "line": 1.5,
+    "p": 0.5168,
+    "fair": -107
+   },
+   "ast_u1.5": {
+    "p_model": 0.4832,
+    "line": 1.5,
+    "p": 0.4832,
+    "fair": 107
+   }
+  },
+  {
+   "id": 4432810,
+   "name": "Isaiah Stewart",
+   "team": "MEM",
+   "opp": "GSW",
+   "pos": "B",
+   "game_id": "401910110",
+   "min": 20.4,
+   "exp_thr": 0.78,
+   "exp_reb": 4.76,
+   "exp_ast": 0.85,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.1876,
+    "line": 1.5,
+    "p": 0.1876,
+    "fair": 433
+   },
+   "thr_u1.5": {
+    "p_model": 0.8124,
+    "line": 1.5,
+    "p": 0.8124,
+    "fair": -433
+   },
+   "thr_o2.5": {
+    "p_model": 0.0524,
+    "line": 2.5,
+    "p": 0.0524,
+    "fair": 1808
+   },
+   "thr_u2.5": {
+    "p_model": 0.9476,
+    "line": 2.5,
+    "p": 0.9476,
+    "fair": -1808
+   },
+   "reb_o4.5": {
+    "p_model": 0.4939,
+    "line": 4.5,
+    "p": 0.4939,
+    "fair": 102
+   },
+   "reb_u4.5": {
+    "p_model": 0.5061,
+    "line": 4.5,
+    "p": 0.5061,
+    "fair": -102
+   },
+   "ast_o0.5": {
+    "p_model": 0.5618,
+    "line": 0.5,
+    "p": 0.5618,
+    "fair": -128
+   },
+   "ast_u0.5": {
+    "p_model": 0.4382,
+    "line": 0.5,
+    "p": 0.4382,
+    "fair": 128
+   }
+  },
+  {
+   "id": 4432822,
+   "name": "Isaac Okoro",
+   "team": "CHI",
+   "opp": "MIA",
+   "pos": "W",
+   "game_id": "401910108",
+   "min": 25.6,
+   "exp_thr": 1.1,
+   "exp_reb": 3.09,
+   "exp_ast": 1.9,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.299,
+    "line": 1.5,
+    "p": 0.299,
+    "fair": 234
+   },
+   "thr_u1.5": {
+    "p_model": 0.701,
+    "line": 1.5,
+    "p": 0.701,
+    "fair": -234
+   },
+   "thr_o2.5": {
+    "p_model": 0.111,
+    "line": 2.5,
+    "p": 0.111,
+    "fair": 801
+   },
+   "thr_u2.5": {
+    "p_model": 0.889,
+    "line": 2.5,
+    "p": 0.889,
+    "fair": -801
+   },
+   "reb_o3.5": {
+    "p_model": 0.3697,
+    "line": 3.5,
+    "p": 0.3697,
+    "fair": 170
+   },
+   "reb_u3.5": {
+    "p_model": 0.6303,
+    "line": 3.5,
+    "p": 0.6303,
+    "fair": -170
+   },
+   "ast_o1.5": {
+    "p_model": 0.5468,
+    "line": 1.5,
+    "p": 0.5468,
+    "fair": -121
+   },
+   "ast_u1.5": {
+    "p_model": 0.4532,
+    "line": 1.5,
+    "p": 0.4532,
+    "fair": 121
+   }
+  },
+  {
+   "id": 4432848,
+   "name": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "opp": "DAL",
+   "pos": "W",
+   "game_id": "401910109",
+   "min": 28.2,
+   "exp_thr": 1.54,
+   "exp_reb": 5.09,
+   "exp_ast": 3.49,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.4383,
+    "line": 1.5,
+    "p": 0.4383,
+    "fair": 128
+   },
+   "thr_u1.5": {
+    "p_model": 0.5617,
+    "line": 1.5,
+    "p": 0.5617,
+    "fair": -128
+   },
+   "thr_o2.5": {
+    "p_model": 0.2092,
+    "line": 2.5,
+    "p": 0.2092,
+    "fair": 378
+   },
+   "thr_u2.5": {
+    "p_model": 0.7908,
+    "line": 2.5,
+    "p": 0.7908,
+    "fair": -378
+   },
+   "reb_o5.5": {
+    "p_model": 0.3949,
+    "line": 5.5,
+    "p": 0.3949,
+    "fair": 153
+   },
+   "reb_u5.5": {
+    "p_model": 0.6051,
+    "line": 5.5,
+    "p": 0.6051,
+    "fair": -153
+   },
+   "ast_o3.5": {
+    "p_model": 0.4473,
+    "line": 3.5,
+    "p": 0.4473,
+    "fair": 124
+   },
+   "ast_u3.5": {
+    "p_model": 0.5527,
+    "line": 3.5,
+    "p": 0.5527,
+    "fair": -124
+   }
+  },
+  {
+   "id": 4433083,
+   "name": "Cam Spencer",
+   "team": "MEM",
+   "opp": "GSW",
+   "pos": "G",
+   "game_id": "401910110",
+   "min": 26.2,
+   "exp_thr": 2.1,
+   "exp_reb": 3.25,
+   "exp_ast": 6.06,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.5873,
+    "line": 1.5,
+    "p": 0.5873,
+    "fair": -142
+   },
+   "thr_u1.5": {
+    "p_model": 0.4127,
+    "line": 1.5,
+    "p": 0.4127,
+    "fair": 142
+   },
+   "thr_o2.5": {
+    "p_model": 0.3462,
+    "line": 2.5,
+    "p": 0.3462,
+    "fair": 189
+   },
+   "thr_u2.5": {
+    "p_model": 0.6538,
+    "line": 2.5,
+    "p": 0.6538,
+    "fair": -189
+   },
+   "reb_o3.5": {
+    "p_model": 0.4017,
+    "line": 3.5,
+    "p": 0.4017,
+    "fair": 149
+   },
+   "reb_u3.5": {
+    "p_model": 0.5983,
+    "line": 3.5,
+    "p": 0.5983,
+    "fair": -149
+   },
+   "ast_o6.5": {
+    "p_model": 0.399,
+    "line": 6.5,
+    "p": 0.399,
+    "fair": 151
+   },
+   "ast_u6.5": {
+    "p_model": 0.601,
+    "line": 6.5,
+    "p": 0.601,
+    "fair": -151
+   }
+  },
+  {
+   "id": 4433134,
+   "name": "Scottie Barnes",
+   "team": "TOR",
+   "opp": "CHA",
+   "pos": "W",
+   "game_id": "401910104",
+   "min": 35.4,
+   "exp_thr": 0.99,
+   "exp_reb": 7.13,
+   "exp_ast": 5.68,
+   "env": 0.987,
+   "thr_o1.5": {
+    "p_model": 0.2592,
+    "line": 1.5,
+    "p": 0.2592,
+    "fair": 286
+   },
+   "thr_u1.5": {
+    "p_model": 0.7408,
+    "line": 1.5,
+    "p": 0.7408,
+    "fair": -286
+   },
+   "thr_o2.5": {
+    "p_model": 0.088,
+    "line": 2.5,
+    "p": 0.088,
+    "fair": 1036
+   },
+   "thr_u2.5": {
+    "p_model": 0.912,
+    "line": 2.5,
+    "p": 0.912,
+    "fair": -1036
+   },
+   "reb_o7.5": {
+    "p_model": 0.414,
+    "line": 7.5,
+    "p": 0.414,
+    "fair": 142
+   },
+   "reb_u7.5": {
+    "p_model": 0.586,
+    "line": 7.5,
+    "p": 0.586,
+    "fair": -142
+   },
+   "ast_o5.5": {
+    "p_model": 0.4796,
+    "line": 5.5,
+    "p": 0.4796,
+    "fair": 109
+   },
+   "ast_u5.5": {
+    "p_model": 0.5204,
+    "line": 5.5,
+    "p": 0.5204,
+    "fair": -109
+   }
+  },
+  {
+   "id": 4433136,
+   "name": "Walker Kessler",
+   "team": "LAL",
+   "opp": "NOP",
+   "pos": "B",
+   "game_id": "401910114",
+   "min": 32.0,
+   "exp_thr": 0.29,
+   "exp_reb": 10.81,
+   "exp_ast": 2.46,
+   "env": 0.976,
+   "thr_o1.5": {
+    "p_model": 0.0371,
+    "line": 1.5,
+    "p": 0.0371,
+    "fair": 2595
+   },
+   "thr_u1.5": {
+    "p_model": 0.9629,
+    "line": 1.5,
+    "p": 0.9629,
+    "fair": -2595
+   },
+   "thr_o2.5": {
+    "p_model": 0.0042,
+    "line": 2.5,
+    "p": 0.0042,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9958,
+    "line": 2.5,
+    "p": 0.9958,
+    "fair": -9900
+   },
+   "reb_o10.5": {
+    "p_model": 0.486,
+    "line": 10.5,
+    "p": 0.486,
+    "fair": 106
+   },
+   "reb_u10.5": {
+    "p_model": 0.514,
+    "line": 10.5,
+    "p": 0.514,
+    "fair": -106
+   },
+   "ast_o2.5": {
+    "p_model": 0.4343,
+    "line": 2.5,
+    "p": 0.4343,
+    "fair": 130
+   },
+   "ast_u2.5": {
+    "p_model": 0.5657,
+    "line": 2.5,
+    "p": 0.5657,
+    "fair": -130
+   }
+  },
+  {
+   "id": 4433192,
+   "name": "Tari Eason",
+   "team": "HOU",
+   "opp": "NYK",
+   "pos": "W",
+   "game_id": "401910111",
+   "min": 23.4,
+   "exp_thr": 1.06,
+   "exp_reb": 5.73,
+   "exp_ast": 1.46,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.2836,
+    "line": 1.5,
+    "p": 0.2836,
+    "fair": 253
+   },
+   "thr_u1.5": {
+    "p_model": 0.7164,
+    "line": 1.5,
+    "p": 0.7164,
+    "fair": -253
+   },
+   "thr_o2.5": {
+    "p_model": 0.1019,
+    "line": 2.5,
+    "p": 0.1019,
+    "fair": 881
+   },
+   "thr_u2.5": {
+    "p_model": 0.8981,
+    "line": 2.5,
+    "p": 0.8981,
+    "fair": -881
+   },
+   "reb_o5.5": {
+    "p_model": 0.4858,
+    "line": 5.5,
+    "p": 0.4858,
+    "fair": 106
+   },
+   "reb_u5.5": {
+    "p_model": 0.5142,
+    "line": 5.5,
+    "p": 0.5142,
+    "fair": -106
+   },
+   "ast_o1.5": {
+    "p_model": 0.4198,
+    "line": 1.5,
+    "p": 0.4198,
+    "fair": 138
+   },
+   "ast_u1.5": {
+    "p_model": 0.5802,
+    "line": 1.5,
+    "p": 0.5802,
+    "fair": -138
+   }
+  },
+  {
+   "id": 4433247,
+   "name": "Jonathan Kuminga",
+   "team": "MIN",
+   "opp": "UTA",
+   "pos": "W",
+   "game_id": "401910113",
+   "min": 30.1,
+   "exp_thr": 1.37,
+   "exp_reb": 5.83,
+   "exp_ast": 2.68,
+   "env": 0.994,
+   "thr_o1.5": {
+    "p_model": 0.3875,
+    "line": 1.5,
+    "p": 0.3875,
+    "fair": 158
+   },
+   "thr_u1.5": {
+    "p_model": 0.6125,
+    "line": 1.5,
+    "p": 0.6125,
+    "fair": -158
+   },
+   "thr_o2.5": {
+    "p_model": 0.1702,
+    "line": 2.5,
+    "p": 0.1702,
+    "fair": 488
+   },
+   "thr_u2.5": {
+    "p_model": 0.8298,
+    "line": 2.5,
+    "p": 0.8298,
+    "fair": -488
+   },
+   "reb_o5.5": {
+    "p_model": 0.4992,
+    "line": 5.5,
+    "p": 0.4992,
+    "fair": 100
+   },
+   "reb_u5.5": {
+    "p_model": 0.5008,
+    "line": 5.5,
+    "p": 0.5008,
+    "fair": -100
+   },
+   "ast_o2.5": {
+    "p_model": 0.4857,
+    "line": 2.5,
+    "p": 0.4857,
+    "fair": 106
+   },
+   "ast_u2.5": {
+    "p_model": 0.5143,
+    "line": 2.5,
+    "p": 0.5143,
+    "fair": -106
+   }
+  },
+  {
+   "id": 4433249,
+   "name": "Moussa Diabate",
+   "team": "CHA",
+   "opp": "TOR",
+   "pos": "W",
+   "game_id": "401910104",
+   "min": 29.6,
+   "exp_thr": 0.02,
+   "exp_reb": 9.17,
+   "exp_ast": 2.29,
+   "env": 0.987,
+   "thr_o1.5": {
+    "p_model": 0.0003,
+    "line": 1.5,
+    "p": 0.0003,
+    "fair": 9900
+   },
+   "thr_u1.5": {
+    "p_model": 0.9997,
+    "line": 1.5,
+    "p": 0.9997,
+    "fair": -9900
+   },
+   "thr_o2.5": {
+    "p_model": 0.0,
+    "line": 2.5,
+    "p": 0.0,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 1.0,
+    "line": 2.5,
+    "p": 1.0,
+    "fair": -9900
+   },
+   "reb_o9.5": {
+    "p_model": 0.4258,
+    "line": 9.5,
+    "p": 0.4258,
+    "fair": 135
+   },
+   "reb_u9.5": {
+    "p_model": 0.5742,
+    "line": 9.5,
+    "p": 0.5742,
+    "fair": -135
+   },
+   "ast_o2.5": {
+    "p_model": 0.3931,
+    "line": 2.5,
+    "p": 0.3931,
+    "fair": 154
+   },
+   "ast_u2.5": {
+    "p_model": 0.6069,
+    "line": 2.5,
+    "p": 0.6069,
+    "fair": -154
+   }
+  },
+  {
+   "id": 4433287,
+   "name": "Brandon Miller",
+   "team": "CHA",
+   "opp": "TOR",
+   "pos": "W",
+   "game_id": "401910104",
+   "min": 31.6,
+   "exp_thr": 2.89,
+   "exp_reb": 4.56,
+   "exp_ast": 2.92,
+   "env": 0.987,
+   "thr_o1.5": {
+    "p_model": 0.735,
+    "line": 1.5,
+    "p": 0.735,
+    "fair": -277
+   },
+   "thr_u1.5": {
+    "p_model": 0.265,
+    "line": 1.5,
+    "p": 0.265,
+    "fair": 277
+   },
+   "thr_o2.5": {
+    "p_model": 0.52,
+    "line": 2.5,
+    "p": 0.52,
+    "fair": -108
+   },
+   "thr_u2.5": {
+    "p_model": 0.48,
+    "line": 2.5,
+    "p": 0.48,
+    "fair": 108
+   },
+   "reb_o4.5": {
+    "p_model": 0.462,
+    "line": 4.5,
+    "p": 0.462,
+    "fair": 116
+   },
+   "reb_u4.5": {
+    "p_model": 0.538,
+    "line": 4.5,
+    "p": 0.538,
+    "fair": -116
+   },
+   "ast_o2.5": {
+    "p_model": 0.5362,
+    "line": 2.5,
+    "p": 0.5362,
+    "fair": -116
+   },
+   "ast_u2.5": {
+    "p_model": 0.4638,
+    "line": 2.5,
+    "p": 0.4638,
+    "fair": 116
+   }
+  },
+  {
+   "id": 4433627,
+   "name": "Keyonte George",
+   "team": "UTA",
+   "opp": "MIN",
+   "pos": "G",
+   "game_id": "401910113",
+   "min": 34.7,
+   "exp_thr": 1.98,
+   "exp_reb": 4.02,
+   "exp_ast": 6.78,
+   "env": 0.994,
+   "thr_o1.5": {
+    "p_model": 0.5586,
+    "line": 1.5,
+    "p": 0.5586,
+    "fair": -127
+   },
+   "thr_u1.5": {
+    "p_model": 0.4414,
+    "line": 1.5,
+    "p": 0.4414,
+    "fair": 127
+   },
+   "thr_o2.5": {
+    "p_model": 0.3171,
+    "line": 2.5,
+    "p": 0.3171,
+    "fair": 215
+   },
+   "thr_u2.5": {
+    "p_model": 0.6829,
+    "line": 2.5,
+    "p": 0.6829,
+    "fair": -215
+   },
+   "reb_o4.5": {
+    "p_model": 0.3724,
+    "line": 4.5,
+    "p": 0.3724,
+    "fair": 169
+   },
+   "reb_u4.5": {
+    "p_model": 0.6276,
+    "line": 4.5,
+    "p": 0.6276,
+    "fair": -169
+   },
+   "ast_o6.5": {
+    "p_model": 0.4902,
+    "line": 6.5,
+    "p": 0.4902,
+    "fair": 104
+   },
+   "ast_u6.5": {
+    "p_model": 0.5098,
+    "line": 6.5,
+    "p": 0.5098,
+    "fair": -104
    }
   },
   {
    "id": 4437244,
    "name": "Jalen Green",
    "team": "NOP",
-   "opp": "SAC",
+   "opp": "LAL",
    "pos": "G",
-   "game_id": "401910103",
-   "min": 26.7,
-   "exp_thr": 1.5,
-   "exp_reb": 3.49,
-   "exp_ast": 2.8,
-   "env": 0.99,
-   "thr_o0.5": {
-    "p_model": 0.7476,
-    "line": 0.5,
-    "prices": {
-     "FanDuel": 580
-    },
-    "p_mkt": 0.1374,
-    "p": 0.351,
-    "fair": 185,
-    "price": 580,
-    "book": "FanDuel",
-    "ev": 1.3866,
-    "likely": false
+   "game_id": "401910114",
+   "min": 27.1,
+   "exp_thr": 1.53,
+   "exp_reb": 3.44,
+   "exp_ast": 2.84,
+   "env": 0.976,
+   "thr_o1.5": {
+    "p_model": 0.4369,
+    "line": 1.5,
+    "p": 0.4369,
+    "fair": 129
    },
-   "thr_u0.5": {
-    "p_model": 0.2524,
-    "line": 0.5,
-    "prices": {
-     "FanDuel": -1200
-    },
-    "p_mkt": 0.8626,
-    "p": 0.649,
-    "fair": -185,
-    "price": -1200,
-    "book": "FanDuel",
-    "ev": -0.2969,
-    "likely": false
+   "thr_u1.5": {
+    "p_model": 0.5631,
+    "line": 1.5,
+    "p": 0.5631,
+    "fair": -129
+   },
+   "thr_o2.5": {
+    "p_model": 0.208,
+    "line": 2.5,
+    "p": 0.208,
+    "fair": 381
+   },
+   "thr_u2.5": {
+    "p_model": 0.792,
+    "line": 2.5,
+    "p": 0.792,
+    "fair": -381
    },
    "reb_o3.5": {
-    "p_model": 0.4467,
+    "p_model": 0.4378,
     "line": 3.5,
-    "p": 0.4467,
-    "fair": 124
+    "p": 0.4378,
+    "fair": 128
    },
    "reb_u3.5": {
-    "p_model": 0.5533,
+    "p_model": 0.5622,
     "line": 3.5,
-    "p": 0.5533,
-    "fair": -124
+    "p": 0.5622,
+    "fair": -128
    },
    "ast_o2.5": {
-    "p_model": 0.5113,
+    "p_model": 0.5186,
     "line": 2.5,
-    "p": 0.5113,
-    "fair": -105
-   },
-   "ast_u2.5": {
-    "p_model": 0.4887,
-    "line": 2.5,
-    "p": 0.4887,
-    "fair": 105
-   }
-  },
-  {
-   "id": 4869780,
-   "name": "Derik Queen",
-   "team": "NOP",
-   "opp": "SAC",
-   "pos": "B",
-   "game_id": "401910103",
-   "min": 22.7,
-   "exp_thr": 0.42,
-   "exp_reb": 6.7,
-   "exp_ast": 2.31,
-   "env": 0.99,
-   "reb_o6.5": {
-    "p_model": 0.481,
-    "line": 6.5,
-    "p": 0.481,
-    "fair": 108
-   },
-   "reb_u6.5": {
-    "p_model": 0.519,
-    "line": 6.5,
-    "p": 0.519,
+    "p": 0.5186,
     "fair": -108
    },
-   "ast_o2.5": {
-    "p_model": 0.3998,
-    "line": 2.5,
-    "p": 0.3998,
-    "fair": 150
-   },
    "ast_u2.5": {
-    "p_model": 0.6002,
+    "p_model": 0.4814,
     "line": 2.5,
-    "p": 0.6002,
-    "fair": -150
+    "p": 0.4814,
+    "fair": 108
    }
   },
   {
-   "id": 5142620,
-   "name": "Darius Acuff Jr.",
-   "team": "SAC",
-   "opp": "NOP",
+   "id": 4591725,
+   "name": "Ryan Rollins",
+   "team": "MIL",
+   "opp": "DAL",
    "pos": "G",
-   "game_id": "401910103",
-   "min": 37.2,
-   "exp_thr": 2.81,
-   "exp_reb": 4.32,
-   "exp_ast": 6.17,
-   "env": 0.99,
-   "thr_o5.5": {
-    "p_model": 0.0947,
-    "line": 5.5,
-    "prices": {
-     "FanDuel": 320,
-     "DraftKings": 260,
-     "Hard Rock Bet": 300
-    },
-    "p_mkt": 0.2308,
-    "p": 0.1832,
-    "fair": 446,
-    "price": 320,
-    "book": "FanDuel",
-    "ev": -0.2307,
-    "likely": false
+   "game_id": "401910109",
+   "min": 27.5,
+   "exp_thr": 2.17,
+   "exp_reb": 4.22,
+   "exp_ast": 4.61,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.604,
+    "line": 1.5,
+    "p": 0.604,
+    "fair": -153
    },
-   "thr_u5.5": {
-    "p_model": 0.9053,
-    "line": 5.5,
-    "prices": {
-     "FanDuel": -500,
-     "DraftKings": -360,
-     "Hard Rock Bet": -500
-    },
-    "p_mkt": 0.7692,
-    "p": 0.8168,
-    "fair": -446,
-    "price": -360,
-    "book": "DraftKings",
-    "ev": 0.0437,
-    "likely": false
+   "thr_u1.5": {
+    "p_model": 0.396,
+    "line": 1.5,
+    "p": 0.396,
+    "fair": 153
+   },
+   "thr_o2.5": {
+    "p_model": 0.3637,
+    "line": 2.5,
+    "p": 0.3637,
+    "fair": 175
+   },
+   "thr_u2.5": {
+    "p_model": 0.6363,
+    "line": 2.5,
+    "p": 0.6363,
+    "fair": -175
    },
    "reb_o4.5": {
-    "p_model": 0.4229,
+    "p_model": 0.4062,
     "line": 4.5,
-    "p": 0.4229,
-    "fair": 136
+    "p": 0.4062,
+    "fair": 146
    },
    "reb_u4.5": {
-    "p_model": 0.5771,
+    "p_model": 0.5938,
     "line": 4.5,
-    "p": 0.5771,
-    "fair": -136
+    "p": 0.5938,
+    "fair": -146
    },
-   "ast_o6.5": {
-    "p_model": 0.4139,
+   "ast_o4.5": {
+    "p_model": 0.4698,
+    "line": 4.5,
+    "p": 0.4698,
+    "fair": 113
+   },
+   "ast_u4.5": {
+    "p_model": 0.5302,
+    "line": 4.5,
+    "p": 0.5302,
+    "fair": -113
+   }
+  },
+  {
+   "id": 4592691,
+   "name": "Jake LaRavia",
+   "team": "LAL",
+   "opp": "NOP",
+   "pos": "W",
+   "game_id": "401910114",
+   "min": 24.7,
+   "exp_thr": 0.92,
+   "exp_reb": 4.26,
+   "exp_ast": 1.9,
+   "env": 0.976,
+   "thr_o1.5": {
+    "p_model": 0.2361,
+    "line": 1.5,
+    "p": 0.2361,
+    "fair": 324
+   },
+   "thr_u1.5": {
+    "p_model": 0.7639,
+    "line": 1.5,
+    "p": 0.7639,
+    "fair": -324
+   },
+   "thr_o2.5": {
+    "p_model": 0.0757,
+    "line": 2.5,
+    "p": 0.0757,
+    "fair": 1221
+   },
+   "thr_u2.5": {
+    "p_model": 0.9243,
+    "line": 2.5,
+    "p": 0.9243,
+    "fair": -1221
+   },
+   "reb_o4.5": {
+    "p_model": 0.4134,
+    "line": 4.5,
+    "p": 0.4134,
+    "fair": 142
+   },
+   "reb_u4.5": {
+    "p_model": 0.5866,
+    "line": 4.5,
+    "p": 0.5866,
+    "fair": -142
+   },
+   "ast_o1.5": {
+    "p_model": 0.5486,
+    "line": 1.5,
+    "p": 0.5486,
+    "fair": -122
+   },
+   "ast_u1.5": {
+    "p_model": 0.4514,
+    "line": 1.5,
+    "p": 0.4514,
+    "fair": 122
+   }
+  },
+  {
+   "id": 4594326,
+   "name": "Kris Murray",
+   "team": "MEM",
+   "opp": "GSW",
+   "pos": "W",
+   "game_id": "401910110",
+   "min": 22.5,
+   "exp_thr": 0.73,
+   "exp_reb": 3.73,
+   "exp_ast": 1.59,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.1713,
+    "line": 1.5,
+    "p": 0.1713,
+    "fair": 484
+   },
+   "thr_u1.5": {
+    "p_model": 0.8287,
+    "line": 1.5,
+    "p": 0.8287,
+    "fair": -484
+   },
+   "thr_o2.5": {
+    "p_model": 0.0454,
+    "line": 2.5,
+    "p": 0.0454,
+    "fair": 2103
+   },
+   "thr_u2.5": {
+    "p_model": 0.9546,
+    "line": 2.5,
+    "p": 0.9546,
+    "fair": -2103
+   },
+   "reb_o3.5": {
+    "p_model": 0.4911,
+    "line": 3.5,
+    "p": 0.4911,
+    "fair": 104
+   },
+   "reb_u3.5": {
+    "p_model": 0.5089,
+    "line": 3.5,
+    "p": 0.5089,
+    "fair": -104
+   },
+   "ast_o1.5": {
+    "p_model": 0.4606,
+    "line": 1.5,
+    "p": 0.4606,
+    "fair": 117
+   },
+   "ast_u1.5": {
+    "p_model": 0.5394,
+    "line": 1.5,
+    "p": 0.5394,
+    "fair": -117
+   }
+  },
+  {
+   "id": 4600663,
+   "name": "Zach Edey",
+   "team": "MEM",
+   "opp": "GSW",
+   "pos": "B",
+   "game_id": "401910110",
+   "min": 21.7,
+   "exp_thr": 0.14,
+   "exp_reb": 8.01,
+   "exp_ast": 1.13,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.0093,
+    "line": 1.5,
+    "p": 0.0093,
+    "fair": 9900
+   },
+   "thr_u1.5": {
+    "p_model": 0.9907,
+    "line": 1.5,
+    "p": 0.9907,
+    "fair": -9900
+   },
+   "thr_o2.5": {
+    "p_model": 0.0005,
+    "line": 2.5,
+    "p": 0.0005,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9995,
+    "line": 2.5,
+    "p": 0.9995,
+    "fair": -9900
+   },
+   "reb_o8.5": {
+    "p_model": 0.405,
+    "line": 8.5,
+    "p": 0.405,
+    "fair": 147
+   },
+   "reb_u8.5": {
+    "p_model": 0.595,
+    "line": 8.5,
+    "p": 0.595,
+    "fair": -147
+   },
+   "ast_o1.5": {
+    "p_model": 0.3099,
+    "line": 1.5,
+    "p": 0.3099,
+    "fair": 223
+   },
+   "ast_u1.5": {
+    "p_model": 0.6901,
+    "line": 1.5,
+    "p": 0.6901,
+    "fair": -223
+   }
+  },
+  {
+   "id": 4601025,
+   "name": "Pelle Larsson",
+   "team": "MIA",
+   "opp": "CHI",
+   "pos": "G",
+   "game_id": "401910108",
+   "min": 26.7,
+   "exp_thr": 0.94,
+   "exp_reb": 3.11,
+   "exp_ast": 3.1,
+   "env": 0.974,
+   "status": "Day-To-Day",
+   "thr_o1.5": {
+    "p_model": 0.2429,
+    "line": 1.5,
+    "p": 0.2429,
+    "fair": 312
+   },
+   "thr_u1.5": {
+    "p_model": 0.7571,
+    "line": 1.5,
+    "p": 0.7571,
+    "fair": -312
+   },
+   "thr_o2.5": {
+    "p_model": 0.0793,
+    "line": 2.5,
+    "p": 0.0793,
+    "fair": 1161
+   },
+   "thr_u2.5": {
+    "p_model": 0.9207,
+    "line": 2.5,
+    "p": 0.9207,
+    "fair": -1161
+   },
+   "reb_o3.5": {
+    "p_model": 0.3739,
+    "line": 3.5,
+    "p": 0.3739,
+    "fair": 167
+   },
+   "reb_u3.5": {
+    "p_model": 0.6261,
+    "line": 3.5,
+    "p": 0.6261,
+    "fair": -167
+   },
+   "ast_o3.5": {
+    "p_model": 0.3719,
+    "line": 3.5,
+    "p": 0.3719,
+    "fair": 169
+   },
+   "ast_u3.5": {
+    "p_model": 0.6281,
+    "line": 3.5,
+    "p": 0.6281,
+    "fair": -169
+   }
+  },
+  {
+   "id": 4684272,
+   "name": "Ja'Kobe Walter",
+   "team": "TOR",
+   "opp": "CHA",
+   "pos": "G",
+   "game_id": "401910104",
+   "min": 28.1,
+   "exp_thr": 1.66,
+   "exp_reb": 3.3,
+   "exp_ast": 1.61,
+   "env": 0.987,
+   "thr_o1.5": {
+    "p_model": 0.4738,
+    "line": 1.5,
+    "p": 0.4738,
+    "fair": 111
+   },
+   "thr_u1.5": {
+    "p_model": 0.5262,
+    "line": 1.5,
+    "p": 0.5262,
+    "fair": -111
+   },
+   "thr_o2.5": {
+    "p_model": 0.2387,
+    "line": 2.5,
+    "p": 0.2387,
+    "fair": 319
+   },
+   "thr_u2.5": {
+    "p_model": 0.7613,
+    "line": 2.5,
+    "p": 0.7613,
+    "fair": -319
+   },
+   "reb_o3.5": {
+    "p_model": 0.4114,
+    "line": 3.5,
+    "p": 0.4114,
+    "fair": 143
+   },
+   "reb_u3.5": {
+    "p_model": 0.5886,
+    "line": 3.5,
+    "p": 0.5886,
+    "fair": -143
+   },
+   "ast_o1.5": {
+    "p_model": 0.4665,
+    "line": 1.5,
+    "p": 0.4665,
+    "fair": 114
+   },
+   "ast_u1.5": {
+    "p_model": 0.5335,
+    "line": 1.5,
+    "p": 0.5335,
+    "fair": -114
+   }
+  },
+  {
+   "id": 4684740,
+   "name": "Amen Thompson",
+   "team": "HOU",
+   "opp": "NYK",
+   "pos": "G",
+   "game_id": "401910111",
+   "min": 34.4,
+   "exp_thr": 0.43,
+   "exp_reb": 6.86,
+   "exp_ast": 3.4,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.0736,
+    "line": 1.5,
+    "p": 0.0736,
+    "fair": 1259
+   },
+   "thr_u1.5": {
+    "p_model": 0.9264,
+    "line": 1.5,
+    "p": 0.9264,
+    "fair": -1259
+   },
+   "thr_o2.5": {
+    "p_model": 0.0121,
+    "line": 2.5,
+    "p": 0.0121,
+    "fair": 8164
+   },
+   "thr_u2.5": {
+    "p_model": 0.9879,
+    "line": 2.5,
+    "p": 0.9879,
+    "fair": -8164
+   },
+   "reb_o6.5": {
+    "p_model": 0.4998,
     "line": 6.5,
+    "p": 0.4998,
+    "fair": 100
+   },
+   "reb_u6.5": {
+    "p_model": 0.5002,
+    "line": 6.5,
+    "p": 0.5002,
+    "fair": -100
+   },
+   "ast_o3.5": {
+    "p_model": 0.4303,
+    "line": 3.5,
+    "p": 0.4303,
+    "fair": 132
+   },
+   "ast_u3.5": {
+    "p_model": 0.5697,
+    "line": 3.5,
+    "p": 0.5697,
+    "fair": -132
+   }
+  },
+  {
+   "id": 4684742,
+   "name": "Ausar Thompson",
+   "team": "DET",
+   "opp": "BKN",
+   "pos": "G",
+   "game_id": "401910105",
+   "min": 29.2,
+   "exp_thr": 0.07,
+   "exp_reb": 6.96,
+   "exp_ast": 5.0,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.0029,
+    "line": 1.5,
+    "p": 0.0029,
+    "fair": 9900
+   },
+   "thr_u1.5": {
+    "p_model": 0.9971,
+    "line": 1.5,
+    "p": 0.9971,
+    "fair": -9900
+   },
+   "thr_o2.5": {
+    "p_model": 0.0001,
+    "line": 2.5,
+    "p": 0.0001,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9999,
+    "line": 2.5,
+    "p": 0.9999,
+    "fair": -9900
+   },
+   "reb_o6.5": {
+    "p_model": 0.5117,
+    "line": 6.5,
+    "p": 0.5117,
+    "fair": -105
+   },
+   "reb_u6.5": {
+    "p_model": 0.4883,
+    "line": 6.5,
+    "p": 0.4883,
+    "fair": 105
+   },
+   "ast_o5.5": {
+    "p_model": 0.3825,
+    "line": 5.5,
+    "p": 0.3825,
+    "fair": 161
+   },
+   "ast_u5.5": {
+    "p_model": 0.6175,
+    "line": 5.5,
+    "p": 0.6175,
+    "fair": -161
+   }
+  },
+  {
+   "id": 4684806,
+   "name": "Taylor Hendricks",
+   "team": "MEM",
+   "opp": "GSW",
+   "pos": "W",
+   "game_id": "401910110",
+   "min": 19.7,
+   "exp_thr": 1.13,
+   "exp_reb": 4.02,
+   "exp_ast": 0.96,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.3094,
+    "line": 1.5,
+    "p": 0.3094,
+    "fair": 223
+   },
+   "thr_u1.5": {
+    "p_model": 0.6906,
+    "line": 1.5,
+    "p": 0.6906,
+    "fair": -223
+   },
+   "thr_o2.5": {
+    "p_model": 0.1174,
+    "line": 2.5,
+    "p": 0.1174,
+    "fair": 752
+   },
+   "thr_u2.5": {
+    "p_model": 0.8826,
+    "line": 2.5,
+    "p": 0.8826,
+    "fair": -752
+   },
+   "reb_o4.5": {
+    "p_model": 0.3734,
+    "line": 4.5,
+    "p": 0.3734,
+    "fair": 168
+   },
+   "reb_u4.5": {
+    "p_model": 0.6266,
+    "line": 4.5,
+    "p": 0.6266,
+    "fair": -168
+   },
+   "ast_o0.5": {
+    "p_model": 0.6026,
+    "line": 0.5,
+    "p": 0.6026,
+    "fair": -152
+   },
+   "ast_u0.5": {
+    "p_model": 0.3974,
+    "line": 0.5,
+    "p": 0.3974,
+    "fair": 152
+   }
+  },
+  {
+   "id": 4702382,
+   "name": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "PHI",
+   "pos": "W",
+   "game_id": "401910106",
+   "min": 28.3,
+   "exp_thr": 2.59,
+   "exp_reb": 3.82,
+   "exp_ast": 1.5,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.6861,
+    "line": 1.5,
+    "p": 0.6861,
+    "fair": -219
+   },
+   "thr_u1.5": {
+    "p_model": 0.3139,
+    "line": 1.5,
+    "p": 0.3139,
+    "fair": 219
+   },
+   "thr_o2.5": {
+    "p_model": 0.4576,
+    "line": 2.5,
+    "p": 0.4576,
+    "fair": 119
+   },
+   "thr_u2.5": {
+    "p_model": 0.5424,
+    "line": 2.5,
+    "p": 0.5424,
+    "fair": -119
+   },
+   "reb_o3.5": {
+    "p_model": 0.5079,
+    "line": 3.5,
+    "p": 0.5079,
+    "fair": -103
+   },
+   "reb_u3.5": {
+    "p_model": 0.4921,
+    "line": 3.5,
+    "p": 0.4921,
+    "fair": 103
+   },
+   "ast_o1.5": {
+    "p_model": 0.4307,
+    "line": 1.5,
+    "p": 0.4307,
+    "fair": 132
+   },
+   "ast_u1.5": {
+    "p_model": 0.5693,
+    "line": 1.5,
+    "p": 0.5693,
+    "fair": -132
+   }
+  },
+  {
+   "id": 4709138,
+   "name": "Brandin Podziemski",
+   "team": "GSW",
+   "opp": "MEM",
+   "pos": "G",
+   "game_id": "401910110",
+   "min": 32.5,
+   "exp_thr": 2.29,
+   "exp_reb": 5.11,
+   "exp_ast": 3.81,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.6283,
+    "line": 1.5,
+    "p": 0.6283,
+    "fair": -169
+   },
+   "thr_u1.5": {
+    "p_model": 0.3717,
+    "line": 1.5,
+    "p": 0.3717,
+    "fair": 169
+   },
+   "thr_o2.5": {
+    "p_model": 0.3903,
+    "line": 2.5,
+    "p": 0.3903,
+    "fair": 156
+   },
+   "thr_u2.5": {
+    "p_model": 0.6097,
+    "line": 2.5,
+    "p": 0.6097,
+    "fair": -156
+   },
+   "reb_o5.5": {
+    "p_model": 0.3979,
+    "line": 5.5,
+    "p": 0.3979,
+    "fair": 151
+   },
+   "reb_u5.5": {
+    "p_model": 0.6021,
+    "line": 5.5,
+    "p": 0.6021,
+    "fair": -151
+   },
+   "ast_o3.5": {
+    "p_model": 0.5063,
+    "line": 3.5,
+    "p": 0.5063,
+    "fair": -103
+   },
+   "ast_u3.5": {
+    "p_model": 0.4937,
+    "line": 3.5,
+    "p": 0.4937,
+    "fair": 103
+   }
+  },
+  {
+   "id": 4711272,
+   "name": "Reed Sheppard",
+   "team": "HOU",
+   "opp": "NYK",
+   "pos": "G",
+   "game_id": "401910111",
+   "min": 21.1,
+   "exp_thr": 2.4,
+   "exp_reb": 2.02,
+   "exp_ast": 2.51,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.6505,
+    "line": 1.5,
+    "p": 0.6505,
+    "fair": -186
+   },
+   "thr_u1.5": {
+    "p_model": 0.3495,
+    "line": 1.5,
+    "p": 0.3495,
+    "fair": 186
+   },
+   "thr_o2.5": {
+    "p_model": 0.4154,
+    "line": 2.5,
+    "p": 0.4154,
+    "fair": 141
+   },
+   "thr_u2.5": {
+    "p_model": 0.5846,
+    "line": 2.5,
+    "p": 0.5846,
+    "fair": -141
+   },
+   "reb_o2.5": {
+    "p_model": 0.3282,
+    "line": 2.5,
+    "p": 0.3282,
+    "fair": 205
+   },
+   "reb_u2.5": {
+    "p_model": 0.6718,
+    "line": 2.5,
+    "p": 0.6718,
+    "fair": -205
+   },
+   "ast_o2.5": {
+    "p_model": 0.4457,
+    "line": 2.5,
+    "p": 0.4457,
+    "fair": 124
+   },
+   "ast_u2.5": {
+    "p_model": 0.5543,
+    "line": 2.5,
+    "p": 0.5543,
+    "fair": -124
+   }
+  },
+  {
+   "id": 4711294,
+   "name": "Matas Buzelis",
+   "team": "CHI",
+   "opp": "MIA",
+   "pos": "W",
+   "game_id": "401910108",
+   "min": 29.0,
+   "exp_thr": 2.18,
+   "exp_reb": 5.3,
+   "exp_ast": 2.24,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.6044,
+    "line": 1.5,
+    "p": 0.6044,
+    "fair": -153
+   },
+   "thr_u1.5": {
+    "p_model": 0.3956,
+    "line": 1.5,
+    "p": 0.3956,
+    "fair": 153
+   },
+   "thr_o2.5": {
+    "p_model": 0.3642,
+    "line": 2.5,
+    "p": 0.3642,
+    "fair": 175
+   },
+   "thr_u2.5": {
+    "p_model": 0.6358,
+    "line": 2.5,
+    "p": 0.6358,
+    "fair": -175
+   },
+   "reb_o5.5": {
+    "p_model": 0.4253,
+    "line": 5.5,
+    "p": 0.4253,
+    "fair": 135
+   },
+   "reb_u5.5": {
+    "p_model": 0.5747,
+    "line": 5.5,
+    "p": 0.5747,
+    "fair": -135
+   },
+   "ast_o2.5": {
+    "p_model": 0.383,
+    "line": 2.5,
+    "p": 0.383,
+    "fair": 161
+   },
+   "ast_u2.5": {
+    "p_model": 0.617,
+    "line": 2.5,
+    "p": 0.617,
+    "fair": -161
+   }
+  },
+  {
+   "id": 4712849,
+   "name": "Anthony Black",
+   "team": "ORL",
+   "opp": "PHI",
+   "pos": "G",
+   "game_id": "401910106",
+   "min": 29.6,
+   "exp_thr": 1.19,
+   "exp_reb": 4.63,
+   "exp_ast": 4.7,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.3278,
+    "line": 1.5,
+    "p": 0.3278,
+    "fair": 205
+   },
+   "thr_u1.5": {
+    "p_model": 0.6722,
+    "line": 1.5,
+    "p": 0.6722,
+    "fair": -205
+   },
+   "thr_o2.5": {
+    "p_model": 0.129,
+    "line": 2.5,
+    "p": 0.129,
+    "fair": 675
+   },
+   "thr_u2.5": {
+    "p_model": 0.871,
+    "line": 2.5,
+    "p": 0.871,
+    "fair": -675
+   },
+   "reb_o4.5": {
+    "p_model": 0.4725,
+    "line": 4.5,
+    "p": 0.4725,
+    "fair": 112
+   },
+   "reb_u4.5": {
+    "p_model": 0.5275,
+    "line": 4.5,
+    "p": 0.5275,
+    "fair": -112
+   },
+   "ast_o4.5": {
+    "p_model": 0.4839,
+    "line": 4.5,
+    "p": 0.4839,
+    "fair": 107
+   },
+   "ast_u4.5": {
+    "p_model": 0.5161,
+    "line": 4.5,
+    "p": 0.5161,
+    "fair": -107
+   }
+  },
+  {
+   "id": 4869342,
+   "name": "Dyson Daniels",
+   "team": "ATL",
+   "opp": "PHX",
+   "pos": "G",
+   "game_id": "401910112",
+   "min": 33.2,
+   "exp_thr": 0.45,
+   "exp_reb": 7.38,
+   "exp_ast": 5.33,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.0793,
+    "line": 1.5,
+    "p": 0.0793,
+    "fair": 1161
+   },
+   "thr_u1.5": {
+    "p_model": 0.9207,
+    "line": 1.5,
+    "p": 0.9207,
+    "fair": -1161
+   },
+   "thr_o2.5": {
+    "p_model": 0.0136,
+    "line": 2.5,
+    "p": 0.0136,
+    "fair": 7253
+   },
+   "thr_u2.5": {
+    "p_model": 0.9864,
+    "line": 2.5,
+    "p": 0.9864,
+    "fair": -7253
+   },
+   "reb_o7.5": {
+    "p_model": 0.4435,
+    "line": 7.5,
+    "p": 0.4435,
+    "fair": 125
+   },
+   "reb_u7.5": {
+    "p_model": 0.5565,
+    "line": 7.5,
+    "p": 0.5565,
+    "fair": -125
+   },
+   "ast_o5.5": {
+    "p_model": 0.4299,
+    "line": 5.5,
+    "p": 0.4299,
+    "fair": 133
+   },
+   "ast_u5.5": {
+    "p_model": 0.5701,
+    "line": 5.5,
+    "p": 0.5701,
+    "fair": -133
+   }
+  },
+  {
+   "id": 4870562,
+   "name": "Dominick Barlow",
+   "team": "PHI",
+   "opp": "ORL",
+   "pos": "W",
+   "game_id": "401910106",
+   "min": 22.1,
+   "exp_thr": 0.2,
+   "exp_reb": 4.73,
+   "exp_ast": 1.05,
+   "env": 0.974,
+   "status": "Day-To-Day",
+   "thr_o1.5": {
+    "p_model": 0.019,
+    "line": 1.5,
+    "p": 0.019,
+    "fair": 5163
+   },
+   "thr_u1.5": {
+    "p_model": 0.981,
+    "line": 1.5,
+    "p": 0.981,
+    "fair": -5163
+   },
+   "thr_o2.5": {
+    "p_model": 0.0015,
+    "line": 2.5,
+    "p": 0.0015,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9985,
+    "line": 2.5,
+    "p": 0.9985,
+    "fair": -9900
+   },
+   "reb_o4.5": {
+    "p_model": 0.4888,
+    "line": 4.5,
+    "p": 0.4888,
+    "fair": 105
+   },
+   "reb_u4.5": {
+    "p_model": 0.5112,
+    "line": 4.5,
+    "p": 0.5112,
+    "fair": -105
+   },
+   "ast_o1.5": {
+    "p_model": 0.2804,
+    "line": 1.5,
+    "p": 0.2804,
+    "fair": 257
+   },
+   "ast_u1.5": {
+    "p_model": 0.7196,
+    "line": 1.5,
+    "p": 0.7196,
+    "fair": -257
+   }
+  },
+  {
+   "id": 4871144,
+   "name": "Alperen Sengun",
+   "team": "HOU",
+   "opp": "NYK",
+   "pos": "B",
+   "game_id": "401910111",
+   "min": 34.0,
+   "exp_thr": 0.79,
+   "exp_reb": 9.05,
+   "exp_ast": 7.2,
+   "env": 0.979,
+   "thr_o1.5": {
+    "p_model": 0.1922,
+    "line": 1.5,
+    "p": 0.1922,
+    "fair": 420
+   },
+   "thr_u1.5": {
+    "p_model": 0.8078,
+    "line": 1.5,
+    "p": 0.8078,
+    "fair": -420
+   },
+   "thr_o2.5": {
+    "p_model": 0.0545,
+    "line": 2.5,
+    "p": 0.0545,
+    "fair": 1735
+   },
+   "thr_u2.5": {
+    "p_model": 0.9455,
+    "line": 2.5,
+    "p": 0.9455,
+    "fair": -1735
+   },
+   "reb_o9.5": {
+    "p_model": 0.4143,
+    "line": 9.5,
+    "p": 0.4143,
+    "fair": 141
+   },
+   "reb_u9.5": {
+    "p_model": 0.5857,
+    "line": 9.5,
+    "p": 0.5857,
+    "fair": -141
+   },
+   "ast_o7.5": {
+    "p_model": 0.4223,
+    "line": 7.5,
+    "p": 0.4223,
+    "fair": 137
+   },
+   "ast_u7.5": {
+    "p_model": 0.5777,
+    "line": 7.5,
+    "p": 0.5777,
+    "fair": -137
+   }
+  },
+  {
+   "id": 4871145,
+   "name": "Josh Giddey",
+   "team": "CHI",
+   "opp": "MIA",
+   "pos": "G",
+   "game_id": "401910108",
+   "min": 30.0,
+   "exp_thr": 1.67,
+   "exp_reb": 6.94,
+   "exp_ast": 9.08,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.4787,
+    "line": 1.5,
+    "p": 0.4787,
+    "fair": 109
+   },
+   "thr_u1.5": {
+    "p_model": 0.5213,
+    "line": 1.5,
+    "p": 0.5213,
+    "fair": -109
+   },
+   "thr_o2.5": {
+    "p_model": 0.2429,
+    "line": 2.5,
+    "p": 0.2429,
+    "fair": 312
+   },
+   "thr_u2.5": {
+    "p_model": 0.7571,
+    "line": 2.5,
+    "p": 0.7571,
+    "fair": -312
+   },
+   "reb_o6.5": {
+    "p_model": 0.5091,
+    "line": 6.5,
+    "p": 0.5091,
+    "fair": -104
+   },
+   "reb_u6.5": {
+    "p_model": 0.4909,
+    "line": 6.5,
+    "p": 0.4909,
+    "fair": 104
+   },
+   "ast_o9.5": {
+    "p_model": 0.4167,
+    "line": 9.5,
+    "p": 0.4167,
+    "fair": 140
+   },
+   "ast_u9.5": {
+    "p_model": 0.5833,
+    "line": 9.5,
+    "p": 0.5833,
+    "fair": -140
+   }
+  },
+  {
+   "id": 4873138,
+   "name": "Ace Bailey",
+   "team": "UTA",
+   "opp": "MIN",
+   "pos": "G",
+   "game_id": "401910113",
+   "min": 30.0,
+   "exp_thr": 1.56,
+   "exp_reb": 5.26,
+   "exp_ast": 1.9,
+   "env": 0.994,
+   "thr_o1.5": {
+    "p_model": 0.4466,
+    "line": 1.5,
+    "p": 0.4466,
+    "fair": 124
+   },
+   "thr_u1.5": {
+    "p_model": 0.5534,
+    "line": 1.5,
+    "p": 0.5534,
+    "fair": -124
+   },
+   "thr_o2.5": {
+    "p_model": 0.2159,
+    "line": 2.5,
+    "p": 0.2159,
+    "fair": 363
+   },
+   "thr_u2.5": {
+    "p_model": 0.7841,
+    "line": 2.5,
+    "p": 0.7841,
+    "fair": -363
+   },
+   "reb_o5.5": {
+    "p_model": 0.4205,
+    "line": 5.5,
+    "p": 0.4205,
+    "fair": 138
+   },
+   "reb_u5.5": {
+    "p_model": 0.5795,
+    "line": 5.5,
+    "p": 0.5795,
+    "fair": -138
+   },
+   "ast_o1.5": {
+    "p_model": 0.5479,
+    "line": 1.5,
+    "p": 0.5479,
+    "fair": -121
+   },
+   "ast_u1.5": {
+    "p_model": 0.4521,
+    "line": 1.5,
+    "p": 0.4521,
+    "fair": 121
+   }
+  },
+  {
+   "id": 4873153,
+   "name": "Morez Johnson Jr.",
+   "team": "DAL",
+   "opp": "MIL",
+   "pos": "W",
+   "game_id": "401910109",
+   "min": 18.2,
+   "exp_thr": 0.49,
+   "exp_reb": 4.2,
+   "exp_ast": 1.74,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.0929,
+    "line": 1.5,
+    "p": 0.0929,
+    "fair": 976
+   },
+   "thr_u1.5": {
+    "p_model": 0.9071,
+    "line": 1.5,
+    "p": 0.9071,
+    "fair": -976
+   },
+   "thr_o2.5": {
+    "p_model": 0.0174,
+    "line": 2.5,
+    "p": 0.0174,
+    "fair": 5647
+   },
+   "thr_u2.5": {
+    "p_model": 0.9826,
+    "line": 2.5,
+    "p": 0.9826,
+    "fair": -5647
+   },
+   "reb_o4.5": {
+    "p_model": 0.4037,
+    "line": 4.5,
+    "p": 0.4037,
+    "fair": 148
+   },
+   "reb_u4.5": {
+    "p_model": 0.5963,
+    "line": 4.5,
+    "p": 0.5963,
+    "fair": -148
+   },
+   "ast_o1.5": {
+    "p_model": 0.505,
+    "line": 1.5,
+    "p": 0.505,
+    "fair": -102
+   },
+   "ast_u1.5": {
+    "p_model": 0.495,
+    "line": 1.5,
+    "p": 0.495,
+    "fair": 102
+   }
+  },
+  {
+   "id": 4903027,
+   "name": "Cedric Coward",
+   "team": "MEM",
+   "opp": "GSW",
+   "pos": "W",
+   "game_id": "401910110",
+   "min": 28.7,
+   "exp_thr": 2.28,
+   "exp_reb": 7.3,
+   "exp_ast": 3.36,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.6259,
+    "line": 1.5,
+    "p": 0.6259,
+    "fair": -167
+   },
+   "thr_u1.5": {
+    "p_model": 0.3741,
+    "line": 1.5,
+    "p": 0.3741,
+    "fair": 167
+   },
+   "thr_o2.5": {
+    "p_model": 0.3875,
+    "line": 2.5,
+    "p": 0.3875,
+    "fair": 158
+   },
+   "thr_u2.5": {
+    "p_model": 0.6125,
+    "line": 2.5,
+    "p": 0.6125,
+    "fair": -158
+   },
+   "reb_o7.5": {
+    "p_model": 0.4342,
+    "line": 7.5,
+    "p": 0.4342,
+    "fair": 130
+   },
+   "reb_u7.5": {
+    "p_model": 0.5658,
+    "line": 7.5,
+    "p": 0.5658,
+    "fair": -130
+   },
+   "ast_o3.5": {
+    "p_model": 0.4234,
+    "line": 3.5,
+    "p": 0.4234,
+    "fair": 136
+   },
+   "ast_u3.5": {
+    "p_model": 0.5766,
+    "line": 3.5,
+    "p": 0.5766,
+    "fair": -136
+   }
+  },
+  {
+   "id": 4997536,
+   "name": "Gui Santos",
+   "team": "GSW",
+   "opp": "MEM",
+   "pos": "W",
+   "game_id": "401910110",
+   "min": 20.8,
+   "exp_thr": 1.03,
+   "exp_reb": 3.86,
+   "exp_ast": 2.26,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.2727,
+    "line": 1.5,
+    "p": 0.2727,
+    "fair": 267
+   },
+   "thr_u1.5": {
+    "p_model": 0.7273,
+    "line": 1.5,
+    "p": 0.7273,
+    "fair": -267
+   },
+   "thr_o2.5": {
+    "p_model": 0.0956,
+    "line": 2.5,
+    "p": 0.0956,
+    "fair": 946
+   },
+   "thr_u2.5": {
+    "p_model": 0.9044,
+    "line": 2.5,
+    "p": 0.9044,
+    "fair": -946
+   },
+   "reb_o3.5": {
+    "p_model": 0.5153,
+    "line": 3.5,
+    "p": 0.5153,
+    "fair": -106
+   },
+   "reb_u3.5": {
+    "p_model": 0.4847,
+    "line": 3.5,
+    "p": 0.4847,
+    "fair": 106
+   },
+   "ast_o2.5": {
+    "p_model": 0.3879,
+    "line": 2.5,
+    "p": 0.3879,
+    "fair": 158
+   },
+   "ast_u2.5": {
+    "p_model": 0.6121,
+    "line": 2.5,
+    "p": 0.6121,
+    "fair": -158
+   }
+  },
+  {
+   "id": 5041939,
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "opp": "MIL",
+   "pos": "W",
+   "game_id": "401910109",
+   "min": 35.3,
+   "exp_thr": 1.62,
+   "exp_reb": 7.13,
+   "exp_ast": 6.71,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.4632,
+    "line": 1.5,
+    "p": 0.4632,
+    "fair": 116
+   },
+   "thr_u1.5": {
+    "p_model": 0.5368,
+    "line": 1.5,
+    "p": 0.5368,
+    "fair": -116
+   },
+   "thr_o2.5": {
+    "p_model": 0.2296,
+    "line": 2.5,
+    "p": 0.2296,
+    "fair": 336
+   },
+   "thr_u2.5": {
+    "p_model": 0.7704,
+    "line": 2.5,
+    "p": 0.7704,
+    "fair": -336
+   },
+   "reb_o7.5": {
+    "p_model": 0.4139,
+    "line": 7.5,
     "p": 0.4139,
     "fair": 142
    },
-   "ast_u6.5": {
+   "reb_u7.5": {
     "p_model": 0.5861,
-    "line": 6.5,
+    "line": 7.5,
     "p": 0.5861,
     "fair": -142
+   },
+   "ast_o6.5": {
+    "p_model": 0.4822,
+    "line": 6.5,
+    "p": 0.4822,
+    "fair": 107
+   },
+   "ast_u6.5": {
+    "p_model": 0.5178,
+    "line": 6.5,
+    "p": 0.5178,
+    "fair": -107
+   }
+  },
+  {
+   "id": 5041955,
+   "name": "Darryn Peterson",
+   "team": "UTA",
+   "opp": "MIN",
+   "pos": "G",
+   "game_id": "401910113",
+   "min": 32.5,
+   "exp_thr": 1.45,
+   "exp_reb": 4.24,
+   "exp_ast": 4.08,
+   "env": 0.994,
+   "thr_o1.5": {
+    "p_model": 0.4112,
+    "line": 1.5,
+    "p": 0.4112,
+    "fair": 143
+   },
+   "thr_u1.5": {
+    "p_model": 0.5888,
+    "line": 1.5,
+    "p": 0.5888,
+    "fair": -143
+   },
+   "thr_o2.5": {
+    "p_model": 0.1879,
+    "line": 2.5,
+    "p": 0.1879,
+    "fair": 432
+   },
+   "thr_u2.5": {
+    "p_model": 0.8121,
+    "line": 2.5,
+    "p": 0.8121,
+    "fair": -432
+   },
+   "reb_o4.5": {
+    "p_model": 0.4092,
+    "line": 4.5,
+    "p": 0.4092,
+    "fair": 144
+   },
+   "reb_u4.5": {
+    "p_model": 0.5908,
+    "line": 4.5,
+    "p": 0.5908,
+    "fair": -144
+   },
+   "ast_o4.5": {
+    "p_model": 0.3836,
+    "line": 4.5,
+    "p": 0.3836,
+    "fair": 161
+   },
+   "ast_u4.5": {
+    "p_model": 0.6164,
+    "line": 4.5,
+    "p": 0.6164,
+    "fair": -161
+   }
+  },
+  {
+   "id": 5061589,
+   "name": "Yves Missi",
+   "team": "NOP",
+   "opp": "LAL",
+   "pos": "B",
+   "game_id": "401910114",
+   "min": 19.0,
+   "exp_thr": 0.03,
+   "exp_reb": 6.07,
+   "exp_ast": 1.12,
+   "env": 0.976,
+   "thr_o1.5": {
+    "p_model": 0.0005,
+    "line": 1.5,
+    "p": 0.0005,
+    "fair": 9900
+   },
+   "thr_u1.5": {
+    "p_model": 0.9995,
+    "line": 1.5,
+    "p": 0.9995,
+    "fair": -9900
+   },
+   "thr_o2.5": {
+    "p_model": 0.0,
+    "line": 2.5,
+    "p": 0.0,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 1.0,
+    "line": 2.5,
+    "p": 1.0,
+    "fair": -9900
+   },
+   "reb_o6.5": {
+    "p_model": 0.4008,
+    "line": 6.5,
+    "p": 0.4008,
+    "fair": 150
+   },
+   "reb_u6.5": {
+    "p_model": 0.5992,
+    "line": 6.5,
+    "p": 0.5992,
+    "fair": -150
+   },
+   "ast_o1.5": {
+    "p_model": 0.3044,
+    "line": 1.5,
+    "p": 0.3044,
+    "fair": 229
+   },
+   "ast_u1.5": {
+    "p_model": 0.6956,
+    "line": 1.5,
+    "p": 0.6956,
+    "fair": -229
+   }
+  },
+  {
+   "id": 5082206,
+   "name": "Brayden Burries",
+   "team": "MIL",
+   "opp": "DAL",
+   "pos": "G",
+   "game_id": "401910109",
+   "min": 22.8,
+   "exp_thr": 1.07,
+   "exp_reb": 4.61,
+   "exp_ast": 2.65,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.2877,
+    "line": 1.5,
+    "p": 0.2877,
+    "fair": 248
+   },
+   "thr_u1.5": {
+    "p_model": 0.7123,
+    "line": 1.5,
+    "p": 0.7123,
+    "fair": -248
+   },
+   "thr_o2.5": {
+    "p_model": 0.1042,
+    "line": 2.5,
+    "p": 0.1042,
+    "fair": 860
+   },
+   "thr_u2.5": {
+    "p_model": 0.8958,
+    "line": 2.5,
+    "p": 0.8958,
+    "fair": -860
+   },
+   "reb_o4.5": {
+    "p_model": 0.4695,
+    "line": 4.5,
+    "p": 0.4695,
+    "fair": 113
+   },
+   "reb_u4.5": {
+    "p_model": 0.5305,
+    "line": 4.5,
+    "p": 0.5305,
+    "fair": -113
+   },
+   "ast_o2.5": {
+    "p_model": 0.4779,
+    "line": 2.5,
+    "p": 0.4779,
+    "fair": 109
+   },
+   "ast_u2.5": {
+    "p_model": 0.5221,
+    "line": 2.5,
+    "p": 0.5221,
+    "fair": -109
+   }
+  },
+  {
+   "id": 5101761,
+   "name": "Mikel Brown Jr.",
+   "team": "BKN",
+   "opp": "DET",
+   "pos": "G",
+   "game_id": "401910105",
+   "min": 27.0,
+   "exp_thr": 2.06,
+   "exp_reb": 2.77,
+   "exp_ast": 3.53,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.5773,
+    "line": 1.5,
+    "p": 0.5773,
+    "fair": -137
+   },
+   "thr_u1.5": {
+    "p_model": 0.4227,
+    "line": 1.5,
+    "p": 0.4227,
+    "fair": 137
+   },
+   "thr_o2.5": {
+    "p_model": 0.3359,
+    "line": 2.5,
+    "p": 0.3359,
+    "fair": 198
+   },
+   "thr_u2.5": {
+    "p_model": 0.6641,
+    "line": 2.5,
+    "p": 0.6641,
+    "fair": -198
+   },
+   "reb_o2.5": {
+    "p_model": 0.5034,
+    "line": 2.5,
+    "p": 0.5034,
+    "fair": -101
+   },
+   "reb_u2.5": {
+    "p_model": 0.4966,
+    "line": 2.5,
+    "p": 0.4966,
+    "fair": 101
+   },
+   "ast_o3.5": {
+    "p_model": 0.4555,
+    "line": 3.5,
+    "p": 0.4555,
+    "fair": 120
+   },
+   "ast_u3.5": {
+    "p_model": 0.5445,
+    "line": 3.5,
+    "p": 0.5445,
+    "fair": -120
+   }
+  },
+  {
+   "id": 5104155,
+   "name": "Bilal Coulibaly",
+   "team": "WAS",
+   "opp": "BOS",
+   "pos": "G",
+   "game_id": "401910107",
+   "min": 24.5,
+   "exp_thr": 0.81,
+   "exp_reb": 3.68,
+   "exp_ast": 1.18,
+   "env": 0.998,
+   "thr_o1.5": {
+    "p_model": 0.198,
+    "line": 1.5,
+    "p": 0.198,
+    "fair": 405
+   },
+   "thr_u1.5": {
+    "p_model": 0.802,
+    "line": 1.5,
+    "p": 0.802,
+    "fair": -405
+   },
+   "thr_o2.5": {
+    "p_model": 0.0572,
+    "line": 2.5,
+    "p": 0.0572,
+    "fair": 1648
+   },
+   "thr_u2.5": {
+    "p_model": 0.9428,
+    "line": 2.5,
+    "p": 0.9428,
+    "fair": -1648
+   },
+   "reb_o3.5": {
+    "p_model": 0.482,
+    "line": 3.5,
+    "p": 0.482,
+    "fair": 107
+   },
+   "reb_u3.5": {
+    "p_model": 0.518,
+    "line": 3.5,
+    "p": 0.518,
+    "fair": -107
+   },
+   "ast_o1.5": {
+    "p_model": 0.3254,
+    "line": 1.5,
+    "p": 0.3254,
+    "fair": 207
+   },
+   "ast_u1.5": {
+    "p_model": 0.6746,
+    "line": 1.5,
+    "p": 0.6746,
+    "fair": -207
+   }
+  },
+  {
+   "id": 5105623,
+   "name": "Kel'el Ware",
+   "team": "MIL",
+   "opp": "DAL",
+   "pos": "B",
+   "game_id": "401910109",
+   "min": 24.0,
+   "exp_thr": 1.19,
+   "exp_reb": 8.84,
+   "exp_ast": 1.23,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.3301,
+    "line": 1.5,
+    "p": 0.3301,
+    "fair": 203
+   },
+   "thr_u1.5": {
+    "p_model": 0.6699,
+    "line": 1.5,
+    "p": 0.6699,
+    "fair": -203
+   },
+   "thr_o2.5": {
+    "p_model": 0.1305,
+    "line": 2.5,
+    "p": 0.1305,
+    "fair": 666
+   },
+   "thr_u2.5": {
+    "p_model": 0.8695,
+    "line": 2.5,
+    "p": 0.8695,
+    "fair": -666
+   },
+   "reb_o8.5": {
+    "p_model": 0.4928,
+    "line": 8.5,
+    "p": 0.4928,
+    "fair": 103
+   },
+   "reb_u8.5": {
+    "p_model": 0.5072,
+    "line": 8.5,
+    "p": 0.5072,
+    "fair": -103
+   },
+   "ast_o1.5": {
+    "p_model": 0.3427,
+    "line": 1.5,
+    "p": 0.3427,
+    "fair": 192
+   },
+   "ast_u1.5": {
+    "p_model": 0.6573,
+    "line": 1.5,
+    "p": 0.6573,
+    "fair": -192
+   }
+  },
+  {
+   "id": 5107173,
+   "name": "Danny Wolf",
+   "team": "BKN",
+   "opp": "DET",
+   "pos": "W",
+   "game_id": "401910105",
+   "min": 24.5,
+   "exp_thr": 1.61,
+   "exp_reb": 5.86,
+   "exp_ast": 2.38,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.4603,
+    "line": 1.5,
+    "p": 0.4603,
+    "fair": 117
+   },
+   "thr_u1.5": {
+    "p_model": 0.5397,
+    "line": 1.5,
+    "p": 0.5397,
+    "fair": -117
+   },
+   "thr_o2.5": {
+    "p_model": 0.2272,
+    "line": 2.5,
+    "p": 0.2272,
+    "fair": 340
+   },
+   "thr_u2.5": {
+    "p_model": 0.7728,
+    "line": 2.5,
+    "p": 0.7728,
+    "fair": -340
+   },
+   "reb_o5.5": {
+    "p_model": 0.5036,
+    "line": 5.5,
+    "p": 0.5036,
+    "fair": -101
+   },
+   "reb_u5.5": {
+    "p_model": 0.4964,
+    "line": 5.5,
+    "p": 0.4964,
+    "fair": 101
+   },
+   "ast_o2.5": {
+    "p_model": 0.4163,
+    "line": 2.5,
+    "p": 0.4163,
+    "fair": 140
+   },
+   "ast_u2.5": {
+    "p_model": 0.5837,
+    "line": 2.5,
+    "p": 0.5837,
+    "fair": -140
+   }
+  },
+  {
+   "id": 5107199,
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "opp": "BKN",
+   "pos": "G",
+   "game_id": "401910105",
+   "min": 28.7,
+   "exp_thr": 2.1,
+   "exp_reb": 2.96,
+   "exp_ast": 4.15,
+   "env": 0.983,
+   "thr_o1.5": {
+    "p_model": 0.5875,
+    "line": 1.5,
+    "p": 0.5875,
+    "fair": -142
+   },
+   "thr_u1.5": {
+    "p_model": 0.4125,
+    "line": 1.5,
+    "p": 0.4125,
+    "fair": 142
+   },
+   "thr_o2.5": {
+    "p_model": 0.3464,
+    "line": 2.5,
+    "p": 0.3464,
+    "fair": 189
+   },
+   "thr_u2.5": {
+    "p_model": 0.6536,
+    "line": 2.5,
+    "p": 0.6536,
+    "fair": -189
+   },
+   "reb_o2.5": {
+    "p_model": 0.5433,
+    "line": 2.5,
+    "p": 0.5433,
+    "fair": -119
+   },
+   "reb_u2.5": {
+    "p_model": 0.4567,
+    "line": 2.5,
+    "p": 0.4567,
+    "fair": 119
+   },
+   "ast_o4.5": {
+    "p_model": 0.3953,
+    "line": 4.5,
+    "p": 0.3953,
+    "fair": 153
+   },
+   "ast_u4.5": {
+    "p_model": 0.6047,
+    "line": 4.5,
+    "p": 0.6047,
+    "fair": -153
+   }
+  },
+  {
+   "id": 5124612,
+   "name": "VJ Edgecombe",
+   "team": "PHI",
+   "opp": "ORL",
+   "pos": "G",
+   "game_id": "401910106",
+   "min": 34.3,
+   "exp_thr": 1.68,
+   "exp_reb": 5.27,
+   "exp_ast": 4.37,
+   "env": 0.974,
+   "thr_o1.5": {
+    "p_model": 0.4795,
+    "line": 1.5,
+    "p": 0.4795,
+    "fair": 109
+   },
+   "thr_u1.5": {
+    "p_model": 0.5205,
+    "line": 1.5,
+    "p": 0.5205,
+    "fair": -109
+   },
+   "thr_o2.5": {
+    "p_model": 0.2436,
+    "line": 2.5,
+    "p": 0.2436,
+    "fair": 311
+   },
+   "thr_u2.5": {
+    "p_model": 0.7564,
+    "line": 2.5,
+    "p": 0.7564,
+    "fair": -311
+   },
+   "reb_o5.5": {
+    "p_model": 0.4217,
+    "line": 5.5,
+    "p": 0.4217,
+    "fair": 137
+   },
+   "reb_u5.5": {
+    "p_model": 0.5783,
+    "line": 5.5,
+    "p": 0.5783,
+    "fair": -137
+   },
+   "ast_o4.5": {
+    "p_model": 0.4314,
+    "line": 4.5,
+    "p": 0.4314,
+    "fair": 132
+   },
+   "ast_u4.5": {
+    "p_model": 0.5686,
+    "line": 4.5,
+    "p": 0.5686,
+    "fair": -132
+   }
+  },
+  {
+   "id": 5142718,
+   "name": "AJ Dybantsa",
+   "team": "WAS",
+   "opp": "BOS",
+   "pos": "W",
+   "game_id": "401910107",
+   "min": 34.5,
+   "exp_thr": 1.3,
+   "exp_reb": 7.57,
+   "exp_ast": 2.98,
+   "env": 0.998,
+   "thr_o1.5": {
+    "p_model": 0.3662,
+    "line": 1.5,
+    "p": 0.3662,
+    "fair": 173
+   },
+   "thr_u1.5": {
+    "p_model": 0.6338,
+    "line": 1.5,
+    "p": 0.6338,
+    "fair": -173
+   },
+   "thr_o2.5": {
+    "p_model": 0.1549,
+    "line": 2.5,
+    "p": 0.1549,
+    "fair": 546
+   },
+   "thr_u2.5": {
+    "p_model": 0.8451,
+    "line": 2.5,
+    "p": 0.8451,
+    "fair": -546
+   },
+   "reb_o7.5": {
+    "p_model": 0.4649,
+    "line": 7.5,
+    "p": 0.4649,
+    "fair": 115
+   },
+   "reb_u7.5": {
+    "p_model": 0.5351,
+    "line": 7.5,
+    "p": 0.5351,
+    "fair": -115
+   },
+   "ast_o2.5": {
+    "p_model": 0.5488,
+    "line": 2.5,
+    "p": 0.5488,
+    "fair": -122
+   },
+   "ast_u2.5": {
+    "p_model": 0.4512,
+    "line": 2.5,
+    "p": 0.4512,
+    "fair": 122
+   }
+  },
+  {
+   "id": 5144091,
+   "name": "Jeremiah Fears",
+   "team": "NOP",
+   "opp": "LAL",
+   "pos": "G",
+   "game_id": "401910114",
+   "min": 28.7,
+   "exp_thr": 1.23,
+   "exp_reb": 3.97,
+   "exp_ast": 4.72,
+   "env": 0.976,
+   "thr_o1.5": {
+    "p_model": 0.3411,
+    "line": 1.5,
+    "p": 0.3411,
+    "fair": 193
+   },
+   "thr_u1.5": {
+    "p_model": 0.6589,
+    "line": 1.5,
+    "p": 0.6589,
+    "fair": -193
+   },
+   "thr_o2.5": {
+    "p_model": 0.1378,
+    "line": 2.5,
+    "p": 0.1378,
+    "fair": 626
+   },
+   "thr_u2.5": {
+    "p_model": 0.8622,
+    "line": 2.5,
+    "p": 0.8622,
+    "fair": -626
+   },
+   "reb_o3.5": {
+    "p_model": 0.5337,
+    "line": 3.5,
+    "p": 0.5337,
+    "fair": -114
+   },
+   "reb_u3.5": {
+    "p_model": 0.4663,
+    "line": 3.5,
+    "p": 0.4663,
+    "fair": 114
+   },
+   "ast_o4.5": {
+    "p_model": 0.487,
+    "line": 4.5,
+    "p": 0.487,
+    "fair": 105
+   },
+   "ast_u4.5": {
+    "p_model": 0.513,
+    "line": 4.5,
+    "p": 0.513,
+    "fair": -105
+   }
+  },
+  {
+   "id": 5149077,
+   "name": "Kingston Flemings",
+   "team": "ATL",
+   "opp": "PHX",
+   "pos": "G",
+   "game_id": "401910112",
+   "min": 25.3,
+   "exp_thr": 0.7,
+   "exp_reb": 3.23,
+   "exp_ast": 4.57,
+   "env": 0.984,
+   "thr_o1.5": {
+    "p_model": 0.1586,
+    "line": 1.5,
+    "p": 0.1586,
+    "fair": 531
+   },
+   "thr_u1.5": {
+    "p_model": 0.8414,
+    "line": 1.5,
+    "p": 0.8414,
+    "fair": -531
+   },
+   "thr_o2.5": {
+    "p_model": 0.0402,
+    "line": 2.5,
+    "p": 0.0402,
+    "fair": 2388
+   },
+   "thr_u2.5": {
+    "p_model": 0.9598,
+    "line": 2.5,
+    "p": 0.9598,
+    "fair": -2388
+   },
+   "reb_o3.5": {
+    "p_model": 0.3981,
+    "line": 3.5,
+    "p": 0.3981,
+    "fair": 151
+   },
+   "reb_u3.5": {
+    "p_model": 0.6019,
+    "line": 3.5,
+    "p": 0.6019,
+    "fair": -151
+   },
+   "ast_o4.5": {
+    "p_model": 0.463,
+    "line": 4.5,
+    "p": 0.463,
+    "fair": 116
+   },
+   "ast_u4.5": {
+    "p_model": 0.537,
+    "line": 4.5,
+    "p": 0.537,
+    "fair": -116
+   }
+  },
+  {
+   "id": 5160992,
+   "name": "Alex Sarr",
+   "team": "WAS",
+   "opp": "BOS",
+   "pos": "B",
+   "game_id": "401910107",
+   "min": 26.2,
+   "exp_thr": 1.02,
+   "exp_reb": 6.32,
+   "exp_ast": 1.87,
+   "env": 0.998,
+   "thr_o1.5": {
+    "p_model": 0.2713,
+    "line": 1.5,
+    "p": 0.2713,
+    "fair": 269
+   },
+   "thr_u1.5": {
+    "p_model": 0.7287,
+    "line": 1.5,
+    "p": 0.7287,
+    "fair": -269
+   },
+   "thr_o2.5": {
+    "p_model": 0.0948,
+    "line": 2.5,
+    "p": 0.0948,
+    "fair": 955
+   },
+   "thr_u2.5": {
+    "p_model": 0.9052,
+    "line": 2.5,
+    "p": 0.9052,
+    "fair": -955
+   },
+   "reb_o6.5": {
+    "p_model": 0.4324,
+    "line": 6.5,
+    "p": 0.4324,
+    "fair": 131
+   },
+   "reb_u6.5": {
+    "p_model": 0.5676,
+    "line": 6.5,
+    "p": 0.5676,
+    "fair": -131
+   },
+   "ast_o1.5": {
+    "p_model": 0.5395,
+    "line": 1.5,
+    "p": 0.5395,
+    "fair": -117
+   },
+   "ast_u1.5": {
+    "p_model": 0.4605,
+    "line": 1.5,
+    "p": 0.4605,
+    "fair": 117
+   }
+  },
+  {
+   "id": 5174563,
+   "name": "Kyshawn George",
+   "team": "WAS",
+   "opp": "BOS",
+   "pos": "W",
+   "game_id": "401910107",
+   "min": 32.6,
+   "exp_thr": 2.48,
+   "exp_reb": 5.07,
+   "exp_ast": 4.28,
+   "env": 0.998,
+   "status": "Day-To-Day",
+   "thr_o1.5": {
+    "p_model": 0.6657,
+    "line": 1.5,
+    "p": 0.6657,
+    "fair": -199
+   },
+   "thr_u1.5": {
+    "p_model": 0.3343,
+    "line": 1.5,
+    "p": 0.3343,
+    "fair": 199
+   },
+   "thr_o2.5": {
+    "p_model": 0.4331,
+    "line": 2.5,
+    "p": 0.4331,
+    "fair": 131
+   },
+   "thr_u2.5": {
+    "p_model": 0.5669,
+    "line": 2.5,
+    "p": 0.5669,
+    "fair": -131
+   },
+   "reb_o5.5": {
+    "p_model": 0.3925,
+    "line": 5.5,
+    "p": 0.3925,
+    "fair": 155
+   },
+   "reb_u5.5": {
+    "p_model": 0.6075,
+    "line": 5.5,
+    "p": 0.6075,
+    "fair": -155
+   },
+   "ast_o4.5": {
+    "p_model": 0.4159,
+    "line": 4.5,
+    "p": 0.4159,
+    "fair": 140
+   },
+   "ast_u4.5": {
+    "p_model": 0.5841,
+    "line": 4.5,
+    "p": 0.5841,
+    "fair": -140
+   }
+  },
+  {
+   "id": 5175737,
+   "name": "Yaxel Lendeborg",
+   "team": "GSW",
+   "opp": "MEM",
+   "pos": "W",
+   "game_id": "401910110",
+   "min": 32.4,
+   "exp_thr": 1.74,
+   "exp_reb": 7.15,
+   "exp_ast": 4.1,
+   "env": 0.995,
+   "thr_o1.5": {
+    "p_model": 0.4956,
+    "line": 1.5,
+    "p": 0.4956,
+    "fair": 102
+   },
+   "thr_u1.5": {
+    "p_model": 0.5044,
+    "line": 1.5,
+    "p": 0.5044,
+    "fair": -102
+   },
+   "thr_o2.5": {
+    "p_model": 0.2578,
+    "line": 2.5,
+    "p": 0.2578,
+    "fair": 288
+   },
+   "thr_u2.5": {
+    "p_model": 0.7422,
+    "line": 2.5,
+    "p": 0.7422,
+    "fair": -288
+   },
+   "reb_o7.5": {
+    "p_model": 0.4158,
+    "line": 7.5,
+    "p": 0.4158,
+    "fair": 141
+   },
+   "reb_u7.5": {
+    "p_model": 0.5842,
+    "line": 7.5,
+    "p": 0.5842,
+    "fair": -141
+   },
+   "ast_o4.5": {
+    "p_model": 0.3875,
+    "line": 4.5,
+    "p": 0.3875,
+    "fair": 158
+   },
+   "ast_u4.5": {
+    "p_model": 0.6125,
+    "line": 4.5,
+    "p": 0.6125,
+    "fair": -158
+   }
+  },
+  {
+   "id": 5203685,
+   "name": "Khaman Maluach",
+   "team": "PHX",
+   "opp": "ATL",
+   "pos": "B",
+   "game_id": "401910112",
+   "min": 17.3,
+   "exp_thr": 0.14,
+   "exp_reb": 5.83,
+   "exp_ast": 0.69,
+   "env": 0.984,
+   "status": "Day-To-Day",
+   "thr_o1.5": {
+    "p_model": 0.0092,
+    "line": 1.5,
+    "p": 0.0092,
+    "fair": 9900
+   },
+   "thr_u1.5": {
+    "p_model": 0.9908,
+    "line": 1.5,
+    "p": 0.9908,
+    "fair": -9900
+   },
+   "thr_o2.5": {
+    "p_model": 0.0005,
+    "line": 2.5,
+    "p": 0.0005,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9995,
+    "line": 2.5,
+    "p": 0.9995,
+    "fair": -9900
+   },
+   "reb_o5.5": {
+    "p_model": 0.4998,
+    "line": 5.5,
+    "p": 0.4998,
+    "fair": 100
+   },
+   "reb_u5.5": {
+    "p_model": 0.5002,
+    "line": 5.5,
+    "p": 0.5002,
+    "fair": -100
+   },
+   "ast_o0.5": {
+    "p_model": 0.4892,
+    "line": 0.5,
+    "p": 0.4892,
+    "fair": 104
+   },
+   "ast_u0.5": {
+    "p_model": 0.5108,
+    "line": 0.5,
+    "p": 0.5108,
+    "fair": -104
+   }
+  },
+  {
+   "id": 5211175,
+   "name": "Zaccharie Risacher",
+   "team": "DAL",
+   "opp": "MIL",
+   "pos": "W",
+   "game_id": "401910109",
+   "min": 23.2,
+   "exp_thr": 1.28,
+   "exp_reb": 4.36,
+   "exp_ast": 1.19,
+   "env": 1.002,
+   "thr_o1.5": {
+    "p_model": 0.3578,
+    "line": 1.5,
+    "p": 0.3578,
+    "fair": 179
+   },
+   "thr_u1.5": {
+    "p_model": 0.6422,
+    "line": 1.5,
+    "p": 0.6422,
+    "fair": -179
+   },
+   "thr_o2.5": {
+    "p_model": 0.1491,
+    "line": 2.5,
+    "p": 0.1491,
+    "fair": 571
+   },
+   "thr_u2.5": {
+    "p_model": 0.8509,
+    "line": 2.5,
+    "p": 0.8509,
+    "fair": -571
+   },
+   "reb_o4.5": {
+    "p_model": 0.4302,
+    "line": 4.5,
+    "p": 0.4302,
+    "fair": 132
+   },
+   "reb_u4.5": {
+    "p_model": 0.5698,
+    "line": 4.5,
+    "p": 0.5698,
+    "fair": -132
+   },
+   "ast_o1.5": {
+    "p_model": 0.3301,
+    "line": 1.5,
+    "p": 0.3301,
+    "fair": 203
+   },
+   "ast_u1.5": {
+    "p_model": 0.6699,
+    "line": 1.5,
+    "p": 0.6699,
+    "fair": -203
    }
   }
  ],
- "odds_status": "Odds from 1 game (double-doubles and threes). 262 odds credits left this month. Game lines for 1 games.",
+ "odds_status": "Odds from 11 games (double-doubles). 249 odds credits left this month. Credit budget (260 left, 14 days to reset): skipped threes prices. Game lines for 11 games.",
  "unmatched": [],
  "markets": [
+  "ast_o0.5",
+  "ast_u0.5",
   "ast_o1.5",
   "ast_u1.5",
   "ast_o2.5",
   "ast_u2.5",
+  "ast_o3.5",
+  "ast_u3.5",
+  "ast_o4.5",
+  "ast_u4.5",
+  "ast_o5.5",
+  "ast_u5.5",
   "ast_o6.5",
   "ast_u6.5",
+  "ast_o7.5",
+  "ast_u7.5",
+  "ast_o9.5",
+  "ast_u9.5",
+  "reb_o2.5",
+  "reb_u2.5",
   "reb_o3.5",
   "reb_u3.5",
   "reb_o4.5",
@@ -467,14 +7209,18 @@
   "reb_u6.5",
   "reb_o7.5",
   "reb_u7.5",
-  "thr_o0.5",
-  "thr_u0.5",
+  "reb_o8.5",
+  "reb_u8.5",
+  "reb_o9.5",
+  "reb_u9.5",
+  "reb_o10.5",
+  "reb_u10.5",
+  "reb_o12.5",
+  "reb_u12.5",
+  "thr_o1.5",
+  "thr_u1.5",
   "thr_o2.5",
-  "thr_u2.5",
-  "thr_o3.5",
-  "thr_u3.5",
-  "thr_o5.5",
-  "thr_u5.5"
+  "thr_u2.5"
  ],
  "max_price": 500,
  "likely_rules": {
@@ -488,5 +7234,62 @@
   "min_price": -250,
   "price_check": -0.03
  },
- "out": []
+ "out": [
+  {
+   "name": "Paul George",
+   "team": "BOS",
+   "opp": "WAS",
+   "source": "ESPN",
+   "min": 31.4,
+   "typ_dd": 0.0518
+  },
+  {
+   "name": "Payton Pritchard",
+   "team": "BOS",
+   "opp": "WAS",
+   "source": "ESPN",
+   "min": 29.7,
+   "typ_dd": 0.0284
+  },
+  {
+   "name": "Norman Powell",
+   "team": "CHI",
+   "opp": "MIA",
+   "source": "ESPN",
+   "min": 29.5,
+   "typ_dd": 0.0127
+  },
+  {
+   "name": "LaMelo Ball",
+   "team": "MIN",
+   "opp": "UTA",
+   "source": "ESPN",
+   "min": 29.2,
+   "typ_dd": 0.069
+  },
+  {
+   "name": "Jaren Jackson Jr.",
+   "team": "UTA",
+   "opp": "MIN",
+   "source": "ESPN",
+   "min": 28.4,
+   "typ_dd": 0.0945
+  },
+  {
+   "name": "Luguentz Dort",
+   "team": "ATL",
+   "opp": "PHX",
+   "source": "ESPN",
+   "min": 24.8,
+   "typ_dd": 0.0023
+  },
+  {
+   "name": "Neemias Queta",
+   "team": "BOS",
+   "opp": "WAS",
+   "source": "ESPN",
+   "min": 23.7,
+   "typ_dd": 0.1656
+  }
+ ]
 }
