@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16T06:27+00:00",
+ "generated": "2026-12-16T11:41+00:00",
  "games": [
   {
    "id": "401910117",
@@ -8,15 +8,15 @@
    "away": "WAS",
    "home": "BOS",
    "total": 218.5,
-   "spread_home": -11.5
+   "spread_home": -12.5
   },
   {
    "id": "401910118",
    "start": "2026-12-17T00:00Z",
    "away": "LAC",
    "home": "CHA",
-   "total": 212.5,
-   "spread_home": -2.5
+   "total": 213.5,
+   "spread_home": -3.5
   },
   {
    "id": "401910119",
@@ -64,15 +64,15 @@
    "away": "UTA",
    "home": "CHI",
    "total": 235.5,
-   "spread_home": -2.5
+   "spread_home": -1.5
   },
   {
    "id": "401910125",
    "start": "2026-12-17T01:00Z",
    "away": "MIA",
    "home": "MEM",
-   "total": 229.5,
-   "spread_home": 2.5
+   "total": 228.5,
+   "spread_home": 1.5
   },
   {
    "id": "401910126",
@@ -109,6 +109,72 @@
  ],
  "players": [
   {
+   "id": 3136195,
+   "name": "Karl-Anthony Towns",
+   "team": "NYK",
+   "opp": "NOP",
+   "game_id": "401910126",
+   "min": 32.1,
+   "status": "",
+   "p_dd": 0.7631,
+   "p_td": 0.0117,
+   "typ_dd": 0.8673,
+   "typ_td": 0.0058,
+   "exp_pts": 21.3,
+   "exp_reb": 12.8,
+   "exp_ast": 3.8,
+   "odds": {
+    "p_model": 0.7631,
+    "p_mkt": 0.7397,
+    "p": 0.7514,
+    "fair": -302,
+    "prices": {
+     "FanDuel": -440,
+     "theScore Bet": -375,
+     "betPARX": -375,
+     "DraftKings": -353,
+     "Hard Rock Bet": -375
+    },
+    "price": -353,
+    "book": "DraftKings",
+    "ev": -0.0357,
+    "likely": false
+   }
+  },
+  {
+   "id": 5104157,
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "opp": "TOR",
+   "game_id": "401910123",
+   "min": 32.4,
+   "status": "",
+   "p_dd": 0.6688,
+   "p_td": 0.004,
+   "typ_dd": 0.7196,
+   "typ_td": 0.0064,
+   "exp_pts": 30.9,
+   "exp_reb": 11.6,
+   "exp_ast": 3.0,
+   "odds": {
+    "p_model": 0.6688,
+    "p_mkt": 0.7818,
+    "p": 0.7253,
+    "fair": -264,
+    "prices": {
+     "FanDuel": -500,
+     "theScore Bet": -500,
+     "betPARX": -385,
+     "DraftKings": -452,
+     "Hard Rock Bet": -425
+    },
+    "price": -385,
+    "book": "betPARX",
+    "ev": -0.0863,
+    "likely": false
+   }
+  },
+  {
    "id": 3032977,
    "name": "Giannis Antetokounmpo",
    "team": "MIA",
@@ -116,27 +182,28 @@
    "game_id": "401910125",
    "min": 31.1,
    "status": "",
-   "p_dd": 0.6126,
-   "p_td": 0.0617,
+   "p_dd": 0.6117,
+   "p_td": 0.0613,
    "typ_dd": 0.615,
    "typ_td": 0.0701,
-   "exp_pts": 25.8,
+   "exp_pts": 25.7,
    "exp_reb": 10.9,
    "exp_ast": 5.3,
    "odds": {
-    "p_model": 0.6126,
-    "p_mkt": null,
-    "p": 0.6126,
-    "fair": -158,
+    "p_model": 0.6117,
+    "p_mkt": 0.7525,
+    "p": 0.6821,
+    "fair": -215,
     "prices": {
      "FanDuel": -400,
-     "DraftKings": -447,
+     "DraftKings": -374,
      "betPARX": -335,
-     "Hard Rock Bet": -350
+     "Hard Rock Bet": -350,
+     "theScore Bet": -400
     },
     "price": -335,
     "book": "betPARX",
-    "ev": -0.2046,
+    "ev": -0.1143,
     "likely": false
    }
   },
@@ -157,15 +224,118 @@
    "exp_ast": 2.7,
    "odds": {
     "p_model": 0.5883,
-    "p_mkt": null,
-    "p": 0.5883,
-    "fair": -143,
+    "p_mkt": 0.6296,
+    "p": 0.609,
+    "fair": -156,
     "prices": {
-     "FanDuel": -200
+     "FanDuel": -200,
+     "DraftKings": -200,
+     "BetMGM": -210,
+     "betPARX": -200,
+     "theScore Bet": -200,
+     "Hard Rock Bet": -185
     },
-    "price": -200,
-    "book": "FanDuel",
-    "ev": -0.1176,
+    "price": -185,
+    "book": "Hard Rock Bet",
+    "ev": -0.0619,
+    "likely": false
+   }
+  },
+  {
+   "id": 4871144,
+   "name": "Alperen Sengun",
+   "team": "HOU",
+   "opp": "MIL",
+   "game_id": "401910128",
+   "min": 34.0,
+   "status": "Day-To-Day",
+   "p_dd": 0.5576,
+   "p_td": 0.1449,
+   "typ_dd": 0.5099,
+   "typ_td": 0.1173,
+   "exp_pts": 22.4,
+   "exp_reb": 9.6,
+   "exp_ast": 7.5,
+   "odds": {
+    "p_model": 0.5576,
+    "p_mkt": 0.569,
+    "p": 0.5633,
+    "fair": -129,
+    "prices": {
+     "FanDuel": -154,
+     "theScore Bet": -150,
+     "DraftKings": -154,
+     "Hard Rock Bet": -135
+    },
+    "price": -135,
+    "book": "Hard Rock Bet",
+    "ev": -0.0195,
+    "likely": true
+   }
+  },
+  {
+   "id": 3155942,
+   "name": "Domantas Sabonis",
+   "team": "SAC",
+   "opp": "OKC",
+   "game_id": "401910127",
+   "min": 29.2,
+   "status": "",
+   "p_dd": 0.5046,
+   "p_td": 0.0158,
+   "typ_dd": 0.5884,
+   "typ_td": 0.0238,
+   "exp_pts": 12.6,
+   "exp_reb": 11.3,
+   "exp_ast": 4.1,
+   "odds": {
+    "p_model": 0.5046,
+    "p_mkt": 0.5101,
+    "p": 0.5073,
+    "fair": -103,
+    "prices": {
+     "FanDuel": -138,
+     "DraftKings": -122,
+     "theScore Bet": -120,
+     "Hard Rock Bet": -120
+    },
+    "price": -120,
+    "book": "theScore Bet",
+    "ev": -0.0699,
+    "likely": false
+   }
+  },
+  {
+   "id": 4017837,
+   "name": "Ivica Zubac",
+   "team": "IND",
+   "opp": "GSW",
+   "game_id": "401910120",
+   "min": 27.9,
+   "status": "",
+   "p_dd": 0.4716,
+   "p_td": 0.0003,
+   "typ_dd": 0.5048,
+   "typ_td": 0.0002,
+   "exp_pts": 13.9,
+   "exp_reb": 10.8,
+   "exp_ast": 2.2,
+   "odds": {
+    "p_model": 0.4716,
+    "p_mkt": 0.569,
+    "p": 0.5203,
+    "fair": -108,
+    "prices": {
+     "FanDuel": -154,
+     "theScore Bet": -150,
+     "betPARX": -143,
+     "DraftKings": -167,
+     "BetMGM": -145,
+     "Hard Rock Bet": -145
+    },
+    "price": -143,
+    "book": "betPARX",
+    "ev": -0.1158,
     "likely": false
    }
   },
@@ -186,15 +356,20 @@
    "exp_ast": 6.5,
    "odds": {
     "p_model": 0.4715,
-    "p_mkt": null,
-    "p": 0.4715,
-    "fair": 112,
+    "p_mkt": 0.4694,
+    "p": 0.4705,
+    "fair": 113,
     "prices": {
-     "FanDuel": -110
+     "FanDuel": -108,
+     "DraftKings": 101,
+     "BetMGM": -110,
+     "betPARX": 100,
+     "theScore Bet": 100,
+     "Hard Rock Bet": 100
     },
-    "price": -110,
-    "book": "FanDuel",
-    "ev": -0.0999,
+    "price": 101,
+    "book": "DraftKings",
+    "ev": -0.0544,
     "likely": false
    }
   },
@@ -206,24 +381,28 @@
    "game_id": "401910129",
    "min": 36.5,
    "status": "Day-To-Day",
-   "p_dd": 0.4258,
-   "p_td": 0.0826,
+   "p_dd": 0.434,
+   "p_td": 0.0884,
    "typ_dd": 0.3893,
    "typ_td": 0.0811,
-   "exp_pts": 33.4,
-   "exp_reb": 7.0,
+   "exp_pts": 33.8,
+   "exp_reb": 7.1,
    "exp_ast": 8.0,
    "odds": {
-    "p_model": 0.4258,
-    "p_mkt": null,
-    "p": 0.4258,
-    "fair": 135,
+    "p_model": 0.434,
+    "p_mkt": 0.3621,
+    "p": 0.398,
+    "fair": 151,
     "prices": {
-     "FanDuel": 136
+     "FanDuel": 138,
+     "DraftKings": 155,
+     "theScore Bet": 160,
+     "Hard Rock Bet": 155,
+     "betPARX": 138
     },
-    "price": 136,
-    "book": "FanDuel",
-    "ev": 0.0049,
+    "price": 160,
+    "book": "theScore Bet",
+    "ev": 0.0349,
     "likely": false
    }
   },
@@ -235,24 +414,60 @@
    "game_id": "401910129",
    "min": 32.0,
    "status": "",
-   "p_dd": 0.4061,
+   "p_dd": 0.4179,
    "p_td": 0.0006,
    "typ_dd": 0.471,
    "typ_td": 0.0012,
-   "exp_pts": 12.1,
-   "exp_reb": 10.4,
+   "exp_pts": 12.2,
+   "exp_reb": 10.6,
    "exp_ast": 2.4,
    "odds": {
-    "p_model": 0.4061,
-    "p_mkt": null,
-    "p": 0.4061,
-    "fair": 146,
+    "p_model": 0.4179,
+    "p_mkt": 0.4899,
+    "p": 0.4539,
+    "fair": 120,
     "prices": {
-     "FanDuel": -114
+     "FanDuel": -110,
+     "DraftKings": -119,
+     "theScore Bet": -110,
+     "betPARX": -117
     },
-    "price": -114,
+    "price": -110,
     "book": "FanDuel",
-    "ev": -0.2377,
+    "ev": -0.1335,
+    "likely": false
+   }
+  },
+  {
+   "id": 4871145,
+   "name": "Josh Giddey",
+   "team": "CHI",
+   "opp": "UTA",
+   "game_id": "401910124",
+   "min": 29.7,
+   "status": "",
+   "p_dd": 0.4023,
+   "p_td": 0.093,
+   "typ_dd": 0.3864,
+   "typ_td": 0.1492,
+   "exp_pts": 13.2,
+   "exp_reb": 6.9,
+   "exp_ast": 9.0,
+   "odds": {
+    "p_model": 0.4023,
+    "p_mkt": 0.4224,
+    "p": 0.4124,
+    "fair": 143,
+    "prices": {
+     "FanDuel": 118,
+     "DraftKings": 116,
+     "BetMGM": 125,
+     "theScore Bet": 125,
+     "Hard Rock Bet": 125
+    },
+    "price": 125,
+    "book": "BetMGM",
+    "ev": -0.0722,
     "likely": false
    }
   },
@@ -264,7 +479,7 @@
    "game_id": "401910125",
    "min": 32.4,
    "status": "",
-   "p_dd": 0.3796,
+   "p_dd": 0.3788,
    "p_td": 0.0078,
    "typ_dd": 0.3793,
    "typ_td": 0.0224,
@@ -272,19 +487,53 @@
    "exp_reb": 8.9,
    "exp_ast": 3.4,
    "odds": {
-    "p_model": 0.3796,
-    "p_mkt": null,
-    "p": 0.3796,
-    "fair": 163,
+    "p_model": 0.3788,
+    "p_mkt": 0.414,
+    "p": 0.3964,
+    "fair": 152,
     "prices": {
-     "FanDuel": 102,
-     "DraftKings": 128,
+     "FanDuel": 116,
+     "DraftKings": 124,
      "betPARX": 123,
-     "Hard Rock Bet": 125
+     "Hard Rock Bet": 120,
+     "theScore Bet": 130
     },
-    "price": 128,
-    "book": "DraftKings",
-    "ev": -0.1344,
+    "price": 130,
+    "book": "theScore Bet",
+    "ev": -0.0883,
+    "likely": false
+   }
+  },
+  {
+   "id": 4433134,
+   "name": "Scottie Barnes",
+   "team": "TOR",
+   "opp": "SAS",
+   "game_id": "401910123",
+   "min": 35.3,
+   "status": "",
+   "p_dd": 0.3404,
+   "p_td": 0.0392,
+   "typ_dd": 0.3114,
+   "typ_td": 0.0183,
+   "exp_pts": 27.3,
+   "exp_reb": 7.6,
+   "exp_ast": 6.0,
+   "odds": {
+    "p_model": 0.3404,
+    "p_mkt": 0.2861,
+    "p": 0.3132,
+    "fair": 219,
+    "prices": {
+     "FanDuel": 205,
+     "theScore Bet": 230,
+     "betPARX": 220,
+     "DraftKings": 219,
+     "Hard Rock Bet": 230
+    },
+    "price": 230,
+    "book": "theScore Bet",
+    "ev": 0.0337,
     "likely": false
    }
   },
@@ -296,27 +545,61 @@
    "game_id": "401910118",
    "min": 29.3,
    "status": "",
-   "p_dd": 0.3048,
+   "p_dd": 0.3061,
    "p_td": 0.0002,
    "typ_dd": 0.3468,
    "typ_td": 0.0002,
    "exp_pts": 10.8,
-   "exp_reb": 9.7,
+   "exp_reb": 9.8,
    "exp_ast": 2.2,
    "odds": {
-    "p_model": 0.3048,
-    "p_mkt": null,
-    "p": 0.3048,
-    "fair": 228,
+    "p_model": 0.3061,
+    "p_mkt": 0.3294,
+    "p": 0.3177,
+    "fair": 215,
     "prices": {
-     "FanDuel": 174,
-     "DraftKings": 173,
+     "FanDuel": 172,
+     "DraftKings": 168,
      "betPARX": 165,
+     "theScore Bet": 185,
      "Hard Rock Bet": 185
     },
     "price": 185,
-    "book": "Hard Rock Bet",
-    "ev": -0.1312,
+    "book": "theScore Bet",
+    "ev": -0.0944,
+    "likely": false
+   }
+  },
+  {
+   "id": 3032976,
+   "name": "Rudy Gobert",
+   "team": "MIN",
+   "opp": "LAL",
+   "game_id": "401910129",
+   "min": 31.6,
+   "status": "",
+   "p_dd": 0.3041,
+   "p_td": 0.0002,
+   "typ_dd": 0.3164,
+   "typ_td": 0.0001,
+   "exp_pts": 10.2,
+   "exp_reb": 10.6,
+   "exp_ast": 2.1,
+   "odds": {
+    "p_model": 0.3041,
+    "p_mkt": 0.3621,
+    "p": 0.3331,
+    "fair": 200,
+    "prices": {
+     "FanDuel": 154,
+     "DraftKings": 151,
+     "theScore Bet": 160,
+     "Hard Rock Bet": 160,
+     "betPARX": 135
+    },
+    "price": 160,
+    "book": "theScore Bet",
+    "ev": -0.1339,
     "likely": false
    }
   },
@@ -337,16 +620,20 @@
    "exp_ast": 6.6,
    "odds": {
     "p_model": 0.2945,
-    "p_mkt": null,
-    "p": 0.2945,
-    "fair": 240,
+    "p_mkt": 0.3909,
+    "p": 0.3427,
+    "fair": 192,
     "prices": {
-     "FanDuel": 120,
-     "betPARX": 148
+     "FanDuel": 124,
+     "theScore Bet": 140,
+     "DraftKings": 137,
+     "betPARX": 132,
+     "BetMGM": 140,
+     "Hard Rock Bet": 140
     },
-    "price": 148,
-    "book": "betPARX",
-    "ev": -0.2696,
+    "price": 140,
+    "book": "theScore Bet",
+    "ev": -0.1775,
     "likely": false
    }
   },
@@ -367,15 +654,150 @@
    "exp_ast": 7.9,
    "odds": {
     "p_model": 0.2818,
-    "p_mkt": null,
-    "p": 0.2818,
-    "fair": 255,
+    "p_mkt": 0.2778,
+    "p": 0.2798,
+    "fair": 257,
     "prices": {
-     "FanDuel": 220
+     "FanDuel": 225,
+     "DraftKings": 228,
+     "BetMGM": 220,
+     "betPARX": 250,
+     "theScore Bet": 240,
+     "Hard Rock Bet": 240
     },
-    "price": 220,
-    "book": "FanDuel",
-    "ev": -0.0983,
+    "price": 250,
+    "book": "betPARX",
+    "ev": -0.0208,
+    "likely": false
+   }
+  },
+  {
+   "id": 4432158,
+   "name": "Evan Mobley",
+   "team": "CLE",
+   "opp": "ORL",
+   "game_id": "401910121",
+   "min": 31.6,
+   "status": "",
+   "p_dd": 0.2784,
+   "p_td": 0.0016,
+   "typ_dd": 0.3662,
+   "typ_td": 0.0002,
+   "exp_pts": 14.4,
+   "exp_reb": 7.6,
+   "exp_ast": 3.3,
+   "odds": {
+    "p_model": 0.2784,
+    "p_mkt": 0.2861,
+    "p": 0.2823,
+    "fair": 254,
+    "prices": {
+     "DraftKings": 220,
+     "FanDuel": 205,
+     "betPARX": 215,
+     "theScore Bet": 230,
+     "Hard Rock Bet": 240
+    },
+    "price": 240,
+    "book": "Hard Rock Bet",
+    "ev": -0.0403,
+    "likely": false
+   }
+  },
+  {
+   "id": 3102530,
+   "name": "Jusuf Nurkic",
+   "team": "UTA",
+   "opp": "CHI",
+   "game_id": "401910124",
+   "min": 23.8,
+   "status": "",
+   "p_dd": 0.2735,
+   "p_td": 0.0388,
+   "typ_dd": 0.3255,
+   "typ_td": 0.0827,
+   "exp_pts": 9.1,
+   "exp_reb": 9.2,
+   "exp_ast": 5.9,
+   "odds": {
+    "p_model": 0.2735,
+    "p_mkt": 0.2475,
+    "p": 0.2605,
+    "fair": 284,
+    "prices": {
+     "FanDuel": 270,
+     "DraftKings": 260,
+     "BetMGM": 333,
+     "theScore Bet": 280,
+     "Hard Rock Bet": 300
+    },
+    "price": 333,
+    "book": "BetMGM",
+    "ev": 0.128,
+    "likely": false
+   }
+  },
+  {
+   "id": 4066328,
+   "name": "Jarrett Allen",
+   "team": "CLE",
+   "opp": "ORL",
+   "game_id": "401910121",
+   "min": 28.0,
+   "status": "",
+   "p_dd": 0.2544,
+   "p_td": 0.0001,
+   "typ_dd": 0.2948,
+   "typ_td": 0.0002,
+   "exp_pts": 12.7,
+   "exp_reb": 8.1,
+   "exp_ast": 1.7,
+   "odds": {
+    "p_model": 0.2544,
+    "p_mkt": 0.2603,
+    "p": 0.2574,
+    "fair": 289,
+    "prices": {
+     "DraftKings": 250,
+     "FanDuel": 235,
+     "betPARX": 235,
+     "theScore Bet": 260
+    },
+    "price": 260,
+    "book": "theScore Bet",
+    "ev": -0.0735,
+    "likely": false
+   }
+  },
+  {
+   "id": 4684740,
+   "name": "Amen Thompson",
+   "team": "HOU",
+   "opp": "MIL",
+   "game_id": "401910128",
+   "min": 34.8,
+   "status": "",
+   "p_dd": 0.2537,
+   "p_td": 0.0036,
+   "typ_dd": 0.2411,
+   "typ_td": 0.0001,
+   "exp_pts": 18.5,
+   "exp_reb": 7.6,
+   "exp_ast": 3.7,
+   "odds": {
+    "p_model": 0.2537,
+    "p_mkt": 0.2296,
+    "p": 0.2416,
+    "fair": 314,
+    "prices": {
+     "FanDuel": 300,
+     "theScore Bet": 310,
+     "DraftKings": 303,
+     "Hard Rock Bet": 325
+    },
+    "price": 325,
+    "book": "Hard Rock Bet",
+    "ev": 0.0269,
     "likely": false
    }
   },
@@ -387,25 +809,28 @@
    "game_id": "401910125",
    "min": 29.2,
    "status": "",
-   "p_dd": 0.2368,
+   "p_dd": 0.2361,
    "p_td": 0.0028,
    "typ_dd": 0.2217,
    "typ_td": 0.0002,
-   "exp_pts": 17.9,
+   "exp_pts": 17.8,
    "exp_reb": 7.5,
    "exp_ast": 3.6,
    "odds": {
-    "p_model": 0.2368,
-    "p_mkt": null,
-    "p": 0.2368,
-    "fair": 322,
+    "p_model": 0.2361,
+    "p_mkt": 0.2861,
+    "p": 0.2611,
+    "fair": 283,
     "prices": {
-     "FanDuel": 220,
-     "betPARX": 185
+     "FanDuel": 200,
+     "DraftKings": 225,
+     "betPARX": 180,
+     "Hard Rock Bet": 220,
+     "theScore Bet": 230
     },
-    "price": 220,
-    "book": "FanDuel",
-    "ev": -0.2421,
+    "price": 230,
+    "book": "theScore Bet",
+    "ev": -0.1384,
     "likely": false
    }
   },
@@ -417,27 +842,59 @@
    "game_id": "401910125",
    "min": 33.0,
    "status": "",
-   "p_dd": 0.2364,
+   "p_dd": 0.2355,
    "p_td": 0.0003,
    "typ_dd": 0.2762,
    "typ_td": 0.0002,
    "exp_pts": 12.3,
    "exp_reb": 2.5,
-   "exp_ast": 8.0,
+   "exp_ast": 7.9,
    "odds": {
-    "p_model": 0.2364,
-    "p_mkt": null,
-    "p": 0.2364,
-    "fair": 323,
+    "p_model": 0.2355,
+    "p_mkt": 0.2475,
+    "p": 0.2415,
+    "fair": 314,
     "prices": {
-     "FanDuel": 255,
-     "DraftKings": 270,
-     "betPARX": 260,
-     "Hard Rock Bet": 275
+     "FanDuel": 260,
+     "DraftKings": 282,
+     "betPARX": 265,
+     "Hard Rock Bet": 275,
+     "theScore Bet": 280
     },
-    "price": 275,
-    "book": "Hard Rock Bet",
-    "ev": -0.1135,
+    "price": 282,
+    "book": "DraftKings",
+    "ev": -0.0774,
+    "likely": false
+   }
+  },
+  {
+   "id": 5105623,
+   "name": "Kel'el Ware",
+   "team": "MIL",
+   "opp": "HOU",
+   "game_id": "401910128",
+   "min": 24.4,
+   "status": "",
+   "p_dd": 0.2343,
+   "p_td": 0.0,
+   "typ_dd": 0.2754,
+   "typ_td": 0.0001,
+   "exp_pts": 10.8,
+   "exp_reb": 8.5,
+   "exp_ast": 1.2,
+   "odds": {
+    "p_model": 0.2343,
+    "p_mkt": 0.431,
+    "p": 0.3326,
+    "fair": 201,
+    "prices": {
+     "FanDuel": 116,
+     "theScore Bet": 120,
+     "DraftKings": 108
+    },
+    "price": 120,
+    "book": "theScore Bet",
+    "ev": -0.2682,
     "likely": false
    }
   },
@@ -449,27 +906,94 @@
    "game_id": "401910118",
    "min": 31.3,
    "status": "",
-   "p_dd": 0.232,
+   "p_dd": 0.2329,
    "p_td": 0.0002,
    "typ_dd": 0.2171,
    "typ_td": 0.0001,
-   "exp_pts": 14.8,
+   "exp_pts": 14.9,
    "exp_reb": 7.9,
    "exp_ast": 2.2,
    "odds": {
-    "p_model": 0.232,
-    "p_mkt": null,
-    "p": 0.232,
-    "fair": 331,
+    "p_model": 0.2329,
+    "p_mkt": 0.3232,
+    "p": 0.2781,
+    "fair": 260,
     "prices": {
      "FanDuel": 182,
-     "DraftKings": 177,
-     "betPARX": 185,
+     "DraftKings": 184,
+     "betPARX": 190,
+     "theScore Bet": 190,
      "Hard Rock Bet": 200
     },
     "price": 200,
     "book": "Hard Rock Bet",
-    "ev": -0.3041,
+    "ev": -0.1658,
+    "likely": false
+   }
+  },
+  {
+   "id": 4278104,
+   "name": "Michael Porter Jr.",
+   "team": "NOP",
+   "opp": "NYK",
+   "game_id": "401910126",
+   "min": 34.2,
+   "status": "",
+   "p_dd": 0.23,
+   "p_td": 0.0001,
+   "typ_dd": 0.1895,
+   "typ_td": 0.0002,
+   "exp_pts": 22.1,
+   "exp_reb": 7.6,
+   "exp_ast": 2.1,
+   "odds": {
+    "p_model": 0.23,
+    "p_mkt": 0.1709,
+    "p": 0.2004,
+    "fair": 399,
+    "prices": {
+     "FanDuel": 400,
+     "theScore Bet": 450,
+     "betPARX": 380,
+     "DraftKings": 418,
+     "Hard Rock Bet": 400
+    },
+    "price": 450,
+    "book": "theScore Bet",
+    "ev": 0.1025,
+    "likely": false
+   }
+  },
+  {
+   "id": 4845367,
+   "name": "Stephon Castle",
+   "team": "SAS",
+   "opp": "TOR",
+   "game_id": "401910123",
+   "min": 32.4,
+   "status": "",
+   "p_dd": 0.2203,
+   "p_td": 0.019,
+   "typ_dd": 0.2177,
+   "typ_td": 0.0289,
+   "exp_pts": 16.8,
+   "exp_reb": 5.3,
+   "exp_ast": 6.7,
+   "odds": {
+    "p_model": 0.2203,
+    "p_mkt": 0.2296,
+    "p": 0.2249,
+    "fair": 345,
+    "prices": {
+     "FanDuel": 300,
+     "theScore Bet": 310,
+     "betPARX": 300,
+     "DraftKings": 295,
+     "Hard Rock Bet": 325
+    },
+    "price": 325,
+    "book": "Hard Rock Bet",
+    "ev": -0.044,
     "likely": false
    }
   },
@@ -490,15 +1014,20 @@
    "exp_ast": 3.0,
    "odds": {
     "p_model": 0.2106,
-    "p_mkt": null,
-    "p": 0.2106,
-    "fair": 375,
+    "p_mkt": 0.1709,
+    "p": 0.1908,
+    "fair": 424,
     "prices": {
-     "FanDuel": 360
+     "FanDuel": 320,
+     "DraftKings": 507,
+     "BetMGM": 390,
+     "betPARX": 420,
+     "theScore Bet": 450,
+     "Hard Rock Bet": 425
     },
-    "price": 360,
-    "book": "FanDuel",
-    "ev": -0.0313,
+    "price": 507,
+    "book": "DraftKings",
+    "ev": 0.1579,
     "likely": false
    }
   },
@@ -510,25 +1039,158 @@
    "game_id": "401910125",
    "min": 22.7,
    "status": "",
-   "p_dd": 0.2016,
+   "p_dd": 0.2008,
    "p_td": 0.0002,
    "typ_dd": 0.2122,
    "typ_td": 0.0008,
    "exp_pts": 10.9,
-   "exp_reb": 8.3,
+   "exp_reb": 8.2,
    "exp_ast": 1.3,
    "odds": {
-    "p_model": 0.2016,
-    "p_mkt": null,
-    "p": 0.2016,
-    "fair": 396,
+    "p_model": 0.2008,
+    "p_mkt": 0.1992,
+    "p": 0.2,
+    "fair": 400,
+    "prices": {
+     "FanDuel": 310,
+     "DraftKings": 384,
+     "betPARX": 320,
+     "theScore Bet": 375
+    },
+    "price": 384,
+    "book": "DraftKings",
+    "ev": -0.032,
+    "likely": false
+   }
+  },
+  {
+   "id": 3134908,
+   "name": "Jakob Poeltl",
+   "team": "TOR",
+   "opp": "SAS",
+   "game_id": "401910123",
+   "min": 26.9,
+   "status": "",
+   "p_dd": 0.1994,
+   "p_td": 0.0001,
+   "typ_dd": 0.2067,
+   "typ_td": 0.0002,
+   "exp_pts": 11.5,
+   "exp_reb": 8.0,
+   "exp_ast": 1.9,
+   "odds": {
+    "p_model": 0.1994,
+    "p_mkt": 0.2182,
+    "p": 0.2088,
+    "fair": 379,
     "prices": {
      "FanDuel": 320,
-     "betPARX": 325
+     "theScore Bet": 330,
+     "betPARX": 300,
+     "DraftKings": 313
     },
-    "price": 325,
-    "book": "betPARX",
-    "ev": -0.1431,
+    "price": 330,
+    "book": "theScore Bet",
+    "ev": -0.1021,
+    "likely": false
+   }
+  },
+  {
+   "id": 4395712,
+   "name": "Andrew Nembhard",
+   "team": "IND",
+   "opp": "GSW",
+   "game_id": "401910120",
+   "min": 31.7,
+   "status": "",
+   "p_dd": 0.1964,
+   "p_td": 0.0004,
+   "typ_dd": 0.2271,
+   "typ_td": 0.0002,
+   "exp_pts": 12.3,
+   "exp_reb": 2.6,
+   "exp_ast": 7.5,
+   "odds": {
+    "p_model": 0.1964,
+    "p_mkt": 0.1709,
+    "p": 0.1836,
+    "fair": 445,
+    "prices": {
+     "FanDuel": 370,
+     "theScore Bet": 450,
+     "betPARX": 400,
+     "DraftKings": 425,
+     "BetMGM": 475,
+     "Hard Rock Bet": 400
+    },
+    "price": 475,
+    "book": "BetMGM",
+    "ev": 0.0559,
+    "likely": false
+   }
+  },
+  {
+   "id": 4222252,
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "opp": "SAC",
+   "game_id": "401910127",
+   "min": 27.0,
+   "status": "Day-To-Day",
+   "p_dd": 0.1938,
+   "p_td": 0.0034,
+   "typ_dd": 0.2357,
+   "typ_td": 0.009,
+   "exp_pts": 7.6,
+   "exp_reb": 11.0,
+   "exp_ast": 3.5,
+   "odds": {
+    "p_model": 0.1938,
+    "p_mkt": 0.3232,
+    "p": 0.2585,
+    "fair": 287,
+    "prices": {
+     "FanDuel": 182,
+     "DraftKings": 163,
+     "theScore Bet": 190,
+     "Hard Rock Bet": 185
+    },
+    "price": 190,
+    "book": "theScore Bet",
+    "ev": -0.2503,
+    "likely": false
+   }
+  },
+  {
+   "id": 4395724,
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "opp": "SAS",
+   "game_id": "401910123",
+   "min": 32.5,
+   "status": "",
+   "p_dd": 0.192,
+   "p_td": 0.0102,
+   "typ_dd": 0.1721,
+   "typ_td": 0.024,
+   "exp_pts": 15.5,
+   "exp_reb": 4.3,
+   "exp_ast": 7.1,
+   "odds": {
+    "p_model": 0.192,
+    "p_mkt": 0.2182,
+    "p": 0.2051,
+    "fair": 388,
+    "prices": {
+     "FanDuel": 300,
+     "theScore Bet": 330,
+     "betPARX": 300,
+     "DraftKings": 323,
+     "Hard Rock Bet": 325
+    },
+    "price": 330,
+    "book": "theScore Bet",
+    "ev": -0.1181,
     "likely": false
    }
   },
@@ -549,18 +1211,119 @@
    "exp_ast": 5.1,
    "odds": {
     "p_model": 0.1878,
-    "p_mkt": null,
-    "p": 0.1878,
-    "fair": 433,
+    "p_mkt": 0.2778,
+    "p": 0.2328,
+    "fair": 330,
     "prices": {
      "FanDuel": 220,
-     "DraftKings": 251,
+     "DraftKings": 235,
      "betPARX": 205,
-     "Hard Rock Bet": 250
+     "theScore Bet": 240,
+     "BetMGM": 250,
+     "Hard Rock Bet": 240
     },
-    "price": 251,
+    "price": 250,
+    "book": "BetMGM",
+    "ev": -0.1852,
+    "likely": false
+   }
+  },
+  {
+   "id": 4277847,
+   "name": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "CLE",
+   "game_id": "401910121",
+   "min": 30.6,
+   "status": "",
+   "p_dd": 0.1869,
+   "p_td": 0.0,
+   "typ_dd": 0.1586,
+   "typ_td": 0.0001,
+   "exp_pts": 11.4,
+   "exp_reb": 8.2,
+   "exp_ast": 1.5,
+   "odds": {
+    "p_model": 0.1869,
+    "p_mkt": 0.2405,
+    "p": 0.2137,
+    "fair": 368,
+    "prices": {
+     "DraftKings": 277,
+     "FanDuel": 240,
+     "betPARX": 260,
+     "theScore Bet": 290
+    },
+    "price": 290,
+    "book": "theScore Bet",
+    "ev": -0.1666,
+    "likely": false
+   }
+  },
+  {
+   "id": 5175737,
+   "name": "Yaxel Lendeborg",
+   "team": "GSW",
+   "opp": "IND",
+   "game_id": "401910120",
+   "min": 32.1,
+   "status": "",
+   "p_dd": 0.1817,
+   "p_td": 0.0057,
+   "typ_dd": 0.0988,
+   "typ_td": 0.0023,
+   "exp_pts": 18.2,
+   "exp_reb": 7.3,
+   "exp_ast": 4.1,
+   "odds": {
+    "p_model": 0.1817,
+    "p_mkt": 0.2475,
+    "p": 0.2146,
+    "fair": 366,
+    "prices": {
+     "FanDuel": 240,
+     "theScore Bet": 280,
+     "betPARX": 245,
+     "DraftKings": 289,
+     "BetMGM": 240,
+     "Hard Rock Bet": 275
+    },
+    "price": 289,
     "book": "DraftKings",
-    "ev": -0.341,
+    "ev": -0.1652,
+    "likely": false
+   }
+  },
+  {
+   "id": 4433627,
+   "name": "Keyonte George",
+   "team": "UTA",
+   "opp": "CHI",
+   "game_id": "401910124",
+   "min": 34.6,
+   "status": "",
+   "p_dd": 0.1774,
+   "p_td": 0.0032,
+   "typ_dd": 0.1408,
+   "typ_td": 0.0002,
+   "exp_pts": 21.7,
+   "exp_reb": 3.8,
+   "exp_ast": 6.8,
+   "odds": {
+    "p_model": 0.1774,
+    "p_mkt": 0.2092,
+    "p": 0.1933,
+    "fair": 417,
+    "prices": {
+     "FanDuel": 320,
+     "DraftKings": 356,
+     "BetMGM": 300,
+     "theScore Bet": 350,
+     "Hard Rock Bet": 350
+    },
+    "price": 356,
+    "book": "DraftKings",
+    "ev": -0.1185,
     "likely": false
    }
   },
@@ -572,7 +1335,7 @@
    "game_id": "401910122",
    "min": 34.1,
    "status": "",
-   "p_dd": 0.177,
+   "p_dd": 0.1771,
    "p_td": 0.0109,
    "typ_dd": 0.1257,
    "typ_td": 0.016,
@@ -580,17 +1343,87 @@
    "exp_reb": 6.7,
    "exp_ast": 4.6,
    "odds": {
-    "p_model": 0.177,
-    "p_mkt": null,
-    "p": 0.177,
-    "fair": 465,
+    "p_model": 0.1771,
+    "p_mkt": 0.1802,
+    "p": 0.1786,
+    "fair": 460,
     "prices": {
      "FanDuel": 390,
-     "betPARX": 370
+     "theScore Bet": 425,
+     "DraftKings": 355,
+     "betPARX": 370,
+     "BetMGM": 380,
+     "Hard Rock Bet": 400
     },
-    "price": 390,
-    "book": "FanDuel",
-    "ev": -0.1325,
+    "price": 425,
+    "book": "theScore Bet",
+    "ev": -0.0621,
+    "likely": false
+   }
+  },
+  {
+   "id": 4869780,
+   "name": "Derik Queen",
+   "team": "NOP",
+   "opp": "NYK",
+   "game_id": "401910126",
+   "min": 22.9,
+   "status": "",
+   "p_dd": 0.1756,
+   "p_td": 0.0022,
+   "typ_dd": 0.22,
+   "typ_td": 0.01,
+   "exp_pts": 11.9,
+   "exp_reb": 7.1,
+   "exp_ast": 2.5,
+   "odds": {
+    "p_model": 0.1756,
+    "p_mkt": 0.1892,
+    "p": 0.1824,
+    "fair": 448,
+    "prices": {
+     "FanDuel": 320,
+     "theScore Bet": 400,
+     "betPARX": 330,
+     "DraftKings": 371,
+     "Hard Rock Bet": 350
+    },
+    "price": 400,
+    "book": "theScore Bet",
+    "ev": -0.088,
+    "likely": false
+   }
+  },
+  {
+   "id": 3992,
+   "name": "James Harden",
+   "team": "CLE",
+   "opp": "ORL",
+   "game_id": "401910121",
+   "min": 33.9,
+   "status": "",
+   "p_dd": 0.1635,
+   "p_td": 0.0087,
+   "typ_dd": 0.1234,
+   "typ_td": 0.0123,
+   "exp_pts": 18.9,
+   "exp_reb": 4.5,
+   "exp_ast": 6.6,
+   "odds": {
+    "p_model": 0.1635,
+    "p_mkt": 0.1802,
+    "p": 0.1719,
+    "fair": 482,
+    "prices": {
+     "DraftKings": 418,
+     "FanDuel": 370,
+     "betPARX": 335,
+     "theScore Bet": 425,
+     "Hard Rock Bet": 375
+    },
+    "price": 425,
+    "book": "theScore Bet",
+    "ev": -0.0977,
     "likely": false
    }
   },
@@ -602,7 +1435,7 @@
    "game_id": "401910117",
    "min": 24.2,
    "status": "",
-   "p_dd": 0.1603,
+   "p_dd": 0.1604,
    "p_td": 0.0001,
    "typ_dd": 0.1619,
    "typ_td": 0.0001,
@@ -610,16 +1443,214 @@
    "exp_reb": 7.7,
    "exp_ast": 2.0,
    "odds": {
-    "p_model": 0.1603,
-    "p_mkt": null,
-    "p": 0.1603,
-    "fair": 524,
+    "p_model": 0.1604,
+    "p_mkt": 0.1992,
+    "p": 0.1798,
+    "fair": 456,
     "prices": {
-     "FanDuel": 360
+     "FanDuel": 360,
+     "DraftKings": 334,
+     "BetMGM": 400,
+     "betPARX": 340,
+     "theScore Bet": 375,
+     "Hard Rock Bet": 375
     },
-    "price": 360,
+    "price": 400,
+    "book": "BetMGM",
+    "ev": -0.1011,
+    "likely": false
+   }
+  },
+  {
+   "id": 4432639,
+   "name": "Jabari Smith Jr.",
+   "team": "HOU",
+   "opp": "MIL",
+   "game_id": "401910128",
+   "min": 33.3,
+   "status": "",
+   "p_dd": 0.16,
+   "p_td": 0.0001,
+   "typ_dd": 0.1631,
+   "typ_td": 0.0001,
+   "exp_pts": 15.7,
+   "exp_reb": 6.7,
+   "exp_ast": 2.0,
+   "odds": {
+    "p_model": 0.16,
+    "p_mkt": 0.1447,
+    "p": 0.1523,
+    "fair": 556,
+    "prices": {
+     "FanDuel": 550,
+     "theScore Bet": 550,
+     "DraftKings": 483
+    },
+    "price": 550,
     "book": "FanDuel",
-    "ev": -0.2624,
+    "ev": -0.0098,
+    "likely": false
+   }
+  },
+  {
+   "id": 4397189,
+   "name": "Jalen Smith",
+   "team": "CHI",
+   "opp": "UTA",
+   "game_id": "401910124",
+   "min": 23.7,
+   "status": "",
+   "p_dd": 0.1575,
+   "p_td": 0.0001,
+   "typ_dd": 0.1959,
+   "typ_td": 0.0002,
+   "exp_pts": 10.3,
+   "exp_reb": 7.4,
+   "exp_ast": 2.2,
+   "odds": {
+    "p_model": 0.1575,
+    "p_mkt": 0.2092,
+    "p": 0.1833,
+    "fair": 445,
+    "prices": {
+     "FanDuel": 280,
+     "DraftKings": 327,
+     "BetMGM": 380,
+     "theScore Bet": 350
+    },
+    "price": 380,
+    "book": "BetMGM",
+    "ev": -0.12,
+    "likely": false
+   }
+  },
+  {
+   "id": 5142620,
+   "name": "Darius Acuff Jr.",
+   "team": "SAC",
+   "opp": "OKC",
+   "game_id": "401910127",
+   "min": 37.3,
+   "status": "",
+   "p_dd": 0.1383,
+   "p_td": 0.0045,
+   "typ_dd": 0.1237,
+   "typ_td": 0.0023,
+   "exp_pts": 24.2,
+   "exp_reb": 4.4,
+   "exp_ast": 6.0,
+   "odds": {
+    "p_model": 0.1383,
+    "p_mkt": 0.2182,
+    "p": 0.1782,
+    "fair": 461,
+    "prices": {
+     "FanDuel": 310,
+     "DraftKings": 285,
+     "theScore Bet": 330,
+     "Hard Rock Bet": 325
+    },
+    "price": 330,
+    "book": "theScore Bet",
+    "ev": -0.2335,
+    "likely": false
+   }
+  },
+  {
+   "id": 4066336,
+   "name": "Lauri Markkanen",
+   "team": "UTA",
+   "opp": "CHI",
+   "game_id": "401910124",
+   "min": 32.5,
+   "status": "",
+   "p_dd": 0.1366,
+   "p_td": 0.0001,
+   "typ_dd": 0.1058,
+   "typ_td": 0.0004,
+   "exp_pts": 21.9,
+   "exp_reb": 6.5,
+   "exp_ast": 1.9,
+   "odds": {
+    "p_model": 0.1366,
+    "p_mkt": 0.1256,
+    "p": 0.1311,
+    "fair": 663,
+    "prices": {
+     "FanDuel": 580,
+     "DraftKings": 710,
+     "BetMGM": 525,
+     "theScore Bet": 650
+    },
+    "price": 710,
+    "book": "DraftKings",
+    "ev": 0.0618,
+    "likely": false
+   }
+  },
+  {
+   "id": 4432816,
+   "name": "LaMelo Ball",
+   "team": "MIN",
+   "opp": "LAL",
+   "game_id": "401910129",
+   "min": 29.2,
+   "status": "",
+   "p_dd": 0.1351,
+   "p_td": 0.0081,
+   "typ_dd": 0.0673,
+   "typ_td": 0.0067,
+   "exp_pts": 18.7,
+   "exp_reb": 4.7,
+   "exp_ast": 6.4,
+   "odds": {
+    "p_model": 0.1351,
+    "p_mkt": 0.1447,
+    "p": 0.1399,
+    "fair": 615,
+    "prices": {
+     "FanDuel": 550,
+     "DraftKings": 519,
+     "theScore Bet": 550,
+     "Hard Rock Bet": 525,
+     "betPARX": 480
+    },
+    "price": 550,
+    "book": "FanDuel",
+    "ev": -0.0905,
+    "likely": false
+   }
+  },
+  {
+   "id": 3062679,
+   "name": "Josh Hart",
+   "team": "NYK",
+   "opp": "NOP",
+   "game_id": "401910126",
+   "min": 30.8,
+   "status": "",
+   "p_dd": 0.1329,
+   "p_td": 0.0117,
+   "typ_dd": 0.1637,
+   "typ_td": 0.0381,
+   "exp_pts": 10.0,
+   "exp_reb": 6.7,
+   "exp_ast": 4.7,
+   "odds": {
+    "p_model": 0.1329,
+    "p_mkt": 0.1802,
+    "p": 0.1566,
+    "fair": 539,
+    "prices": {
+     "FanDuel": 370,
+     "theScore Bet": 425,
+     "betPARX": 360,
+     "DraftKings": 397,
+     "Hard Rock Bet": 375
+    },
+    "price": 425,
+    "book": "theScore Bet",
+    "ev": -0.1781,
     "likely": false
    }
   },
@@ -631,7 +1662,7 @@
    "game_id": "401910118",
    "min": 31.5,
    "status": "",
-   "p_dd": 0.1307,
+   "p_dd": 0.1312,
    "p_td": 0.0001,
    "typ_dd": 0.1124,
    "typ_td": 0.0002,
@@ -639,19 +1670,20 @@
    "exp_reb": 2.3,
    "exp_ast": 6.4,
    "odds": {
-    "p_model": 0.1307,
-    "p_mkt": null,
-    "p": 0.1307,
-    "fair": 665,
+    "p_model": 0.1312,
+    "p_mkt": 0.1802,
+    "p": 0.1557,
+    "fair": 542,
     "prices": {
      "FanDuel": 350,
-     "DraftKings": 428,
-     "betPARX": 330,
-     "Hard Rock Bet": 400
+     "DraftKings": 420,
+     "betPARX": 325,
+     "theScore Bet": 425,
+     "Hard Rock Bet": 375
     },
-    "price": 428,
-    "book": "DraftKings",
-    "ev": -0.31,
+    "price": 425,
+    "book": "theScore Bet",
+    "ev": -0.1825,
     "likely": false
    }
   },
@@ -672,16 +1704,20 @@
    "exp_ast": 3.7,
    "odds": {
     "p_model": 0.1302,
-    "p_mkt": null,
-    "p": 0.1302,
-    "fair": 668,
+    "p_mkt": 0.2603,
+    "p": 0.1953,
+    "fair": 412,
     "prices": {
      "FanDuel": 230,
-     "betPARX": 265
+     "theScore Bet": 260,
+     "DraftKings": 260,
+     "betPARX": 265,
+     "BetMGM": 280,
+     "Hard Rock Bet": 260
     },
-    "price": 265,
-    "book": "betPARX",
-    "ev": -0.5247,
+    "price": 280,
+    "book": "BetMGM",
+    "ev": -0.258,
     "likely": false
    }
   },
@@ -693,7 +1729,7 @@
    "game_id": "401910119",
    "min": 29.4,
    "status": "",
-   "p_dd": 0.1274,
+   "p_dd": 0.1275,
    "p_td": 0.0004,
    "typ_dd": 0.1342,
    "typ_td": 0.0001,
@@ -701,17 +1737,120 @@
    "exp_reb": 6.2,
    "exp_ast": 2.9,
    "odds": {
-    "p_model": 0.1274,
-    "p_mkt": null,
-    "p": 0.1274,
-    "fair": 685,
+    "p_model": 0.1275,
+    "p_mkt": 0.1636,
+    "p": 0.1455,
+    "fair": 587,
     "prices": {
      "FanDuel": 400,
-     "betPARX": 410
+     "DraftKings": 455,
+     "betPARX": 410,
+     "theScore Bet": 475,
+     "BetMGM": 475,
+     "Hard Rock Bet": 450
     },
-    "price": 410,
-    "book": "betPARX",
-    "ev": -0.35,
+    "price": 475,
+    "book": "theScore Bet",
+    "ev": -0.1631,
+    "likely": false
+   }
+  },
+  {
+   "id": 3934672,
+   "name": "Jalen Brunson",
+   "team": "NYK",
+   "opp": "NOP",
+   "game_id": "401910126",
+   "min": 35.7,
+   "status": "",
+   "p_dd": 0.1223,
+   "p_td": 0.0009,
+   "typ_dd": 0.0889,
+   "typ_td": 0.0001,
+   "exp_pts": 24.5,
+   "exp_reb": 3.2,
+   "exp_ast": 6.2,
+   "odds": {
+    "p_model": 0.1223,
+    "p_mkt": 0.1636,
+    "p": 0.1429,
+    "fair": 600,
+    "prices": {
+     "FanDuel": 470,
+     "theScore Bet": 475,
+     "betPARX": 480,
+     "DraftKings": 454,
+     "Hard Rock Bet": 500
+    },
+    "price": 500,
+    "book": "Hard Rock Bet",
+    "ev": -0.1424,
+    "likely": false
+   }
+  },
+  {
+   "id": 3149673,
+   "name": "Pascal Siakam",
+   "team": "IND",
+   "opp": "GSW",
+   "game_id": "401910120",
+   "min": 31.5,
+   "status": "",
+   "p_dd": 0.1174,
+   "p_td": 0.0013,
+   "typ_dd": 0.1157,
+   "typ_td": 0.0002,
+   "exp_pts": 24.1,
+   "exp_reb": 5.8,
+   "exp_ast": 3.6,
+   "odds": {
+    "p_model": 0.1174,
+    "p_mkt": 0.105,
+    "p": 0.1112,
+    "fair": 799,
+    "prices": {
+     "FanDuel": 640,
+     "theScore Bet": 800,
+     "betPARX": 650,
+     "DraftKings": 760,
+     "BetMGM": 750,
+     "Hard Rock Bet": 700
+    },
+    "price": 800,
+    "book": "theScore Bet",
+    "ev": 0.0008,
+    "likely": false
+   }
+  },
+  {
+   "id": 4278073,
+   "name": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "opp": "SAC",
+   "game_id": "401910127",
+   "min": 34.5,
+   "status": "",
+   "p_dd": 0.1173,
+   "p_td": 0.0045,
+   "typ_dd": 0.0748,
+   "typ_td": 0.0002,
+   "exp_pts": 30.6,
+   "exp_reb": 4.5,
+   "exp_ast": 5.8,
+   "odds": {
+    "p_model": 0.1173,
+    "p_mkt": 0.105,
+    "p": 0.1112,
+    "fair": 800,
+    "prices": {
+     "FanDuel": 750,
+     "DraftKings": 870,
+     "theScore Bet": 800,
+     "Hard Rock Bet": 700
+    },
+    "price": 870,
+    "book": "DraftKings",
+    "ev": 0.0782,
     "likely": false
    }
   },
@@ -732,16 +1871,114 @@
    "exp_ast": 1.9,
    "odds": {
     "p_model": 0.1143,
-    "p_mkt": null,
-    "p": 0.1143,
-    "fair": 775,
+    "p_mkt": 0.2941,
+    "p": 0.2042,
+    "fair": 390,
     "prices": {
-     "FanDuel": 188,
-     "betPARX": 185
+     "FanDuel": 182,
+     "theScore Bet": 220,
+     "DraftKings": 210,
+     "betPARX": 185,
+     "BetMGM": 230,
+     "Hard Rock Bet": 210
     },
-    "price": 188,
+    "price": 230,
+    "book": "BetMGM",
+    "ev": -0.3261,
+    "likely": false
+   }
+  },
+  {
+   "id": 4397140,
+   "name": "Kevin Porter Jr.",
+   "team": "ORL",
+   "opp": "CLE",
+   "game_id": "401910121",
+   "min": 25.8,
+   "status": "",
+   "p_dd": 0.1141,
+   "p_td": 0.0088,
+   "typ_dd": 0.1928,
+   "typ_td": 0.0377,
+   "exp_pts": 14.3,
+   "exp_reb": 4.3,
+   "exp_ast": 4.7,
+   "odds": {
+    "p_model": 0.1141,
+    "p_mkt": null,
+    "p": 0.1141,
+    "fair": 776,
+    "prices": {
+     "FanDuel": 1700
+    },
+    "price": 1700,
     "book": "FanDuel",
-    "ev": -0.6709,
+    "ev": 1.0538,
+    "likely": false
+   }
+  },
+  {
+   "id": 3202,
+   "name": "Kevin Durant",
+   "team": "HOU",
+   "opp": "MIL",
+   "game_id": "401910128",
+   "min": 34.9,
+   "status": "",
+   "p_dd": 0.1111,
+   "p_td": 0.0032,
+   "typ_dd": 0.1038,
+   "typ_td": 0.0001,
+   "exp_pts": 24.0,
+   "exp_reb": 5.4,
+   "exp_ast": 4.5,
+   "odds": {
+    "p_model": 0.1111,
+    "p_mkt": 0.095,
+    "p": 0.1031,
+    "fair": 870,
+    "prices": {
+     "FanDuel": 750,
+     "theScore Bet": 900,
+     "DraftKings": 830,
+     "Hard Rock Bet": 750
+    },
+    "price": 900,
+    "book": "theScore Bet",
+    "ev": 0.0306,
+    "likely": false
+   }
+  },
+  {
+   "id": 4395628,
+   "name": "Zion Williamson",
+   "team": "NOP",
+   "opp": "NYK",
+   "game_id": "401910126",
+   "min": 32.9,
+   "status": "",
+   "p_dd": 0.1052,
+   "p_td": 0.0008,
+   "typ_dd": 0.0886,
+   "typ_td": 0.0002,
+   "exp_pts": 22.7,
+   "exp_reb": 5.9,
+   "exp_ast": 3.2,
+   "odds": {
+    "p_model": 0.1052,
+    "p_mkt": 0.105,
+    "p": 0.1051,
+    "fair": 852,
+    "prices": {
+     "FanDuel": 750,
+     "theScore Bet": 800,
+     "betPARX": 650,
+     "DraftKings": 840,
+     "Hard Rock Bet": 700
+    },
+    "price": 840,
+    "book": "DraftKings",
+    "ev": -0.0123,
     "likely": false
    }
   },
@@ -762,15 +1999,85 @@
    "exp_ast": 2.0,
    "odds": {
     "p_model": 0.1045,
-    "p_mkt": null,
-    "p": 0.1045,
-    "fair": 857,
+    "p_mkt": 0.0643,
+    "p": 0.0844,
+    "fair": 1085,
     "prices": {
-     "FanDuel": 920
+     "FanDuel": 920,
+     "DraftKings": 1480,
+     "BetMGM": 1250,
+     "betPARX": 1300,
+     "theScore Bet": 1400,
+     "Hard Rock Bet": 1100
     },
-    "price": 920,
-    "book": "FanDuel",
-    "ev": 0.0661,
+    "price": 1480,
+    "book": "DraftKings",
+    "ev": 0.3339,
+    "likely": false
+   }
+  },
+  {
+   "id": 4431671,
+   "name": "Jaden McDaniels",
+   "team": "MIN",
+   "opp": "LAL",
+   "game_id": "401910129",
+   "min": 33.7,
+   "status": "",
+   "p_dd": 0.1031,
+   "p_td": 0.0019,
+   "typ_dd": 0.089,
+   "typ_td": 0.0001,
+   "exp_pts": 15.3,
+   "exp_reb": 5.9,
+   "exp_ast": 3.9,
+   "odds": {
+    "p_model": 0.1031,
+    "p_mkt": 0.1256,
+    "p": 0.1143,
+    "fair": 775,
+    "prices": {
+     "FanDuel": 630,
+     "DraftKings": 680,
+     "theScore Bet": 650,
+     "Hard Rock Bet": 650,
+     "betPARX": 525
+    },
+    "price": 680,
+    "book": "DraftKings",
+    "ev": -0.1082,
+    "likely": false
+   }
+  },
+  {
+   "id": 4397886,
+   "name": "Charles Bassey",
+   "team": "GSW",
+   "opp": "IND",
+   "game_id": "401910120",
+   "min": 16.6,
+   "status": "",
+   "p_dd": 0.0925,
+   "p_td": 0.0001,
+   "typ_dd": 0.154,
+   "typ_td": 0.0007,
+   "exp_pts": 8.8,
+   "exp_reb": 6.1,
+   "exp_ast": 1.1,
+   "odds": {
+    "p_model": 0.0925,
+    "p_mkt": 0.134,
+    "p": 0.1133,
+    "fair": 783,
+    "prices": {
+     "FanDuel": 550,
+     "theScore Bet": 600,
+     "betPARX": 550,
+     "DraftKings": 670
+    },
+    "price": 670,
+    "book": "DraftKings",
+    "ev": -0.1279,
     "likely": false
    }
   },
@@ -782,7 +2089,7 @@
    "game_id": "401910125",
    "min": 26.9,
    "status": "",
-   "p_dd": 0.0929,
+   "p_dd": 0.0924,
    "p_td": 0.0009,
    "typ_dd": 0.0564,
    "typ_td": 0.0001,
@@ -790,17 +2097,20 @@
    "exp_reb": 3.3,
    "exp_ast": 6.2,
    "odds": {
-    "p_model": 0.0929,
-    "p_mkt": null,
-    "p": 0.0929,
-    "fair": 977,
+    "p_model": 0.0924,
+    "p_mkt": 0.2475,
+    "p": 0.1699,
+    "fair": 488,
     "prices": {
-     "FanDuel": 250,
-     "betPARX": 235
+     "FanDuel": 265,
+     "DraftKings": 270,
+     "betPARX": 225,
+     "Hard Rock Bet": 275,
+     "theScore Bet": 280
     },
-    "price": 250,
-    "book": "FanDuel",
-    "ev": -0.6749,
+    "price": 280,
+    "book": "theScore Bet",
+    "ev": -0.3543,
     "likely": false
    }
   },
@@ -812,24 +2122,60 @@
    "game_id": "401910129",
    "min": 36.0,
    "status": "",
-   "p_dd": 0.0895,
-   "p_td": 0.0018,
+   "p_dd": 0.0919,
+   "p_td": 0.0021,
    "typ_dd": 0.0839,
    "typ_td": 0.0002,
-   "exp_pts": 24.1,
-   "exp_reb": 4.1,
-   "exp_ast": 5.2,
+   "exp_pts": 24.3,
+   "exp_reb": 4.2,
+   "exp_ast": 5.3,
    "odds": {
-    "p_model": 0.0895,
-    "p_mkt": null,
-    "p": 0.0895,
-    "fair": 1018,
+    "p_model": 0.0919,
+    "p_mkt": 0.105,
+    "p": 0.0985,
+    "fair": 916,
     "prices": {
-     "FanDuel": 700
+     "FanDuel": 700,
+     "DraftKings": 880,
+     "theScore Bet": 800,
+     "Hard Rock Bet": 650,
+     "betPARX": 800
     },
-    "price": 700,
-    "book": "FanDuel",
-    "ev": -0.2842,
+    "price": 880,
+    "book": "DraftKings",
+    "ev": -0.0351,
+    "likely": false
+   }
+  },
+  {
+   "id": 3908809,
+   "name": "Donovan Mitchell",
+   "team": "CLE",
+   "opp": "ORL",
+   "game_id": "401910121",
+   "min": 34.0,
+   "status": "",
+   "p_dd": 0.0877,
+   "p_td": 0.0023,
+   "typ_dd": 0.0762,
+   "typ_td": 0.0002,
+   "exp_pts": 25.1,
+   "exp_reb": 4.4,
+   "exp_ast": 5.1,
+   "odds": {
+    "p_model": 0.0877,
+    "p_mkt": null,
+    "p": 0.0877,
+    "fair": 1040,
+    "prices": {
+     "DraftKings": 1420,
+     "FanDuel": 1200,
+     "betPARX": 1050,
+     "Hard Rock Bet": 1200
+    },
+    "price": 1420,
+    "book": "DraftKings",
+    "ev": 0.3332,
     "likely": false
    }
   },
@@ -841,7 +2187,7 @@
    "game_id": "401910122",
    "min": 23.8,
    "status": "",
-   "p_dd": 0.0866,
+   "p_dd": 0.0867,
    "p_td": 0.0001,
    "typ_dd": 0.119,
    "typ_td": 0.0002,
@@ -849,17 +2195,53 @@
    "exp_reb": 5.9,
    "exp_ast": 2.4,
    "odds": {
-    "p_model": 0.0866,
-    "p_mkt": null,
-    "p": 0.0866,
-    "fair": 1054,
+    "p_model": 0.0867,
+    "p_mkt": 0.095,
+    "p": 0.0908,
+    "fair": 1001,
     "prices": {
-     "FanDuel": 850,
-     "betPARX": 650
+     "FanDuel": 880,
+     "theScore Bet": 900,
+     "DraftKings": 770,
+     "betPARX": 650,
+     "BetMGM": 950,
+     "Hard Rock Bet": 800
     },
-    "price": 850,
+    "price": 950,
+    "book": "BetMGM",
+    "ev": -0.0463,
+    "likely": false
+   }
+  },
+  {
+   "id": 3934719,
+   "name": "OG Anunoby",
+   "team": "NYK",
+   "opp": "NOP",
+   "game_id": "401910126",
+   "min": 33.1,
+   "status": "",
+   "p_dd": 0.084,
+   "p_td": 0.0001,
+   "typ_dd": 0.0867,
+   "typ_td": 0.0002,
+   "exp_pts": 17.0,
+   "exp_reb": 5.5,
+   "exp_ast": 2.3,
+   "odds": {
+    "p_model": 0.084,
+    "p_mkt": null,
+    "p": 0.084,
+    "fair": 1090,
+    "prices": {
+     "FanDuel": 1100,
+     "betPARX": 900,
+     "DraftKings": 1080,
+     "Hard Rock Bet": 1100
+    },
+    "price": 1100,
     "book": "FanDuel",
-    "ev": -0.1769,
+    "ev": 0.008,
     "likely": false
    }
   },
@@ -880,15 +2262,53 @@
    "exp_ast": 4.1,
    "odds": {
     "p_model": 0.0777,
-    "p_mkt": null,
-    "p": 0.0777,
-    "fair": 1188,
+    "p_mkt": 0.095,
+    "p": 0.0863,
+    "fair": 1058,
     "prices": {
-     "FanDuel": 800
+     "FanDuel": 880,
+     "DraftKings": 1000,
+     "BetMGM": 850,
+     "betPARX": 750,
+     "theScore Bet": 900,
+     "Hard Rock Bet": 800
     },
-    "price": 800,
-    "book": "FanDuel",
-    "ev": -0.3011,
+    "price": 1000,
+    "book": "DraftKings",
+    "ev": -0.0503,
+    "likely": false
+   }
+  },
+  {
+   "id": 4432165,
+   "name": "Jalen Suggs",
+   "team": "ORL",
+   "opp": "CLE",
+   "game_id": "401910121",
+   "min": 27.3,
+   "status": "",
+   "p_dd": 0.0748,
+   "p_td": 0.0032,
+   "typ_dd": 0.0946,
+   "typ_td": 0.0092,
+   "exp_pts": 12.9,
+   "exp_reb": 4.6,
+   "exp_ast": 4.7,
+   "odds": {
+    "p_model": 0.0748,
+    "p_mkt": 0.105,
+    "p": 0.0899,
+    "fair": 1012,
+    "prices": {
+     "DraftKings": 1140,
+     "FanDuel": 630,
+     "betPARX": 650,
+     "theScore Bet": 800,
+     "Hard Rock Bet": 700
+    },
+    "price": 1140,
+    "book": "DraftKings",
+    "ev": 0.1149,
     "likely": false
    }
   },
@@ -900,27 +2320,122 @@
    "game_id": "401910118",
    "min": 34.0,
    "status": "",
-   "p_dd": 0.0736,
-   "p_td": 0.0029,
+   "p_dd": 0.0741,
+   "p_td": 0.003,
    "typ_dd": 0.0206,
    "typ_td": 0.0002,
    "exp_pts": 19.4,
    "exp_reb": 5.4,
    "exp_ast": 4.5,
    "odds": {
-    "p_model": 0.0736,
-    "p_mkt": null,
-    "p": 0.0736,
-    "fair": 1260,
+    "p_model": 0.0741,
+    "p_mkt": 0.095,
+    "p": 0.0845,
+    "fair": 1083,
     "prices": {
-     "FanDuel": 800,
-     "DraftKings": 860,
+     "FanDuel": 850,
+     "DraftKings": 900,
      "betPARX": 650,
-     "Hard Rock Bet": 750
+     "theScore Bet": 900,
+     "Hard Rock Bet": 800
     },
-    "price": 860,
+    "price": 900,
     "book": "DraftKings",
-    "ev": -0.2939,
+    "ev": -0.1546,
+    "likely": false
+   }
+  },
+  {
+   "id": 4594327,
+   "name": "Keegan Murray",
+   "team": "SAC",
+   "opp": "OKC",
+   "game_id": "401910127",
+   "min": 32.6,
+   "status": "Day-To-Day",
+   "p_dd": 0.0674,
+   "p_td": 0.0001,
+   "typ_dd": 0.0746,
+   "typ_td": 0.0005,
+   "exp_pts": 12.2,
+   "exp_reb": 5.5,
+   "exp_ast": 1.7,
+   "odds": {
+    "p_model": 0.0674,
+    "p_mkt": 0.0741,
+    "p": 0.0708,
+    "fair": 1313,
+    "prices": {
+     "FanDuel": 1000,
+     "DraftKings": 1240,
+     "theScore Bet": 1200,
+     "Hard Rock Bet": 1100
+    },
+    "price": 1240,
+    "book": "DraftKings",
+    "ev": -0.0518,
+    "likely": false
+   }
+  },
+  {
+   "id": 4397077,
+   "name": "Jaxson Hayes",
+   "team": "UTA",
+   "opp": "CHI",
+   "game_id": "401910124",
+   "min": 22.0,
+   "status": "",
+   "p_dd": 0.0666,
+   "p_td": 0.0,
+   "typ_dd": 0.0554,
+   "typ_td": 0.0002,
+   "exp_pts": 11.3,
+   "exp_reb": 5.9,
+   "exp_ast": 1.6,
+   "odds": {
+    "p_model": 0.0666,
+    "p_mkt": null,
+    "p": 0.0666,
+    "fair": 1402,
+    "prices": {
+     "FanDuel": 640
+    },
+    "price": 640,
+    "book": "FanDuel",
+    "ev": -0.5073,
+    "likely": false
+   }
+  },
+  {
+   "id": 5144091,
+   "name": "Jeremiah Fears",
+   "team": "NOP",
+   "opp": "NYK",
+   "game_id": "401910126",
+   "min": 28.3,
+   "status": "",
+   "p_dd": 0.0639,
+   "p_td": 0.0052,
+   "typ_dd": 0.0803,
+   "typ_td": 0.0214,
+   "exp_pts": 14.0,
+   "exp_reb": 4.1,
+   "exp_ast": 4.7,
+   "odds": {
+    "p_model": 0.0639,
+    "p_mkt": 0.0741,
+    "p": 0.069,
+    "fair": 1349,
+    "prices": {
+     "FanDuel": 1100,
+     "theScore Bet": 1200,
+     "betPARX": 1050,
+     "DraftKings": 1400,
+     "Hard Rock Bet": 1100
+    },
+    "price": 1400,
+    "book": "DraftKings",
+    "ev": 0.0351,
     "likely": false
    }
   },
@@ -945,11 +2460,46 @@
     "p": 0.0639,
     "fair": 1465,
     "prices": {
-     "FanDuel": 850
+     "FanDuel": 850,
+     "DraftKings": 1240,
+     "BetMGM": 1050,
+     "betPARX": 1050,
+     "Hard Rock Bet": 900
     },
-    "price": 850,
-    "book": "FanDuel",
-    "ev": -0.393,
+    "price": 1240,
+    "book": "DraftKings",
+    "ev": -0.1435,
+    "likely": false
+   }
+  },
+  {
+   "id": 4712849,
+   "name": "Anthony Black",
+   "team": "ORL",
+   "opp": "CLE",
+   "game_id": "401910121",
+   "min": 30.4,
+   "status": "",
+   "p_dd": 0.0631,
+   "p_td": 0.0021,
+   "typ_dd": 0.0421,
+   "typ_td": 0.0002,
+   "exp_pts": 13.6,
+   "exp_reb": 4.7,
+   "exp_ast": 5.0,
+   "odds": {
+    "p_model": 0.0631,
+    "p_mkt": 0.095,
+    "p": 0.079,
+    "fair": 1165,
+    "prices": {
+     "FanDuel": 800,
+     "theScore Bet": 900,
+     "Hard Rock Bet": 750
+    },
+    "price": 900,
+    "book": "theScore Bet",
+    "ev": -0.2097,
     "likely": false
    }
   },
@@ -961,7 +2511,7 @@
    "game_id": "401910125",
    "min": 19.5,
    "status": "",
-   "p_dd": 0.0624,
+   "p_dd": 0.0622,
    "p_td": 0.0,
    "typ_dd": 0.0924,
    "typ_td": 0.0002,
@@ -969,17 +2519,117 @@
    "exp_reb": 5.5,
    "exp_ast": 1.1,
    "odds": {
-    "p_model": 0.0624,
+    "p_model": 0.0622,
     "p_mkt": null,
-    "p": 0.0624,
-    "fair": 1502,
+    "p": 0.0622,
+    "fair": 1508,
     "prices": {
      "FanDuel": 1280,
+     "DraftKings": 1820,
      "betPARX": 1200
     },
-    "price": 1280,
-    "book": "FanDuel",
-    "ev": -0.1384,
+    "price": 1820,
+    "book": "DraftKings",
+    "ev": 0.1937,
+    "likely": false
+   }
+  },
+  {
+   "id": 4395725,
+   "name": "Tyler Herro",
+   "team": "MIL",
+   "opp": "HOU",
+   "game_id": "401910128",
+   "min": 31.8,
+   "status": "",
+   "p_dd": 0.0616,
+   "p_td": 0.0009,
+   "typ_dd": 0.0709,
+   "typ_td": 0.0003,
+   "exp_pts": 18.9,
+   "exp_reb": 4.1,
+   "exp_ast": 4.5,
+   "odds": {
+    "p_model": 0.0616,
+    "p_mkt": 0.0868,
+    "p": 0.0742,
+    "fair": 1247,
+    "prices": {
+     "FanDuel": 800,
+     "theScore Bet": 1000,
+     "DraftKings": 1080,
+     "Hard Rock Bet": 850
+    },
+    "price": 1080,
+    "book": "DraftKings",
+    "ev": -0.1243,
+    "likely": false
+   }
+  },
+  {
+   "id": 4709138,
+   "name": "Brandin Podziemski",
+   "team": "GSW",
+   "opp": "IND",
+   "game_id": "401910120",
+   "min": 32.2,
+   "status": "",
+   "p_dd": 0.0616,
+   "p_td": 0.0015,
+   "typ_dd": 0.0287,
+   "typ_td": 0.0001,
+   "exp_pts": 15.9,
+   "exp_reb": 5.3,
+   "exp_ast": 4.0,
+   "odds": {
+    "p_model": 0.0616,
+    "p_mkt": 0.0741,
+    "p": 0.0679,
+    "fair": 1373,
+    "prices": {
+     "FanDuel": 880,
+     "theScore Bet": 1200,
+     "betPARX": 700,
+     "DraftKings": 1240,
+     "BetMGM": 950,
+     "Hard Rock Bet": 1000
+    },
+    "price": 1240,
+    "book": "DraftKings",
+    "ev": -0.0905,
+    "likely": false
+   }
+  },
+  {
+   "id": 4433247,
+   "name": "Jonathan Kuminga",
+   "team": "MIN",
+   "opp": "LAL",
+   "game_id": "401910129",
+   "min": 29.8,
+   "status": "",
+   "p_dd": 0.0591,
+   "p_td": 0.0002,
+   "typ_dd": 0.0362,
+   "typ_td": 0.0003,
+   "exp_pts": 14.2,
+   "exp_reb": 5.5,
+   "exp_ast": 2.6,
+   "odds": {
+    "p_model": 0.0591,
+    "p_mkt": 0.0868,
+    "p": 0.0729,
+    "fair": 1271,
+    "prices": {
+     "FanDuel": 850,
+     "DraftKings": 1060,
+     "theScore Bet": 1000,
+     "Hard Rock Bet": 800,
+     "betPARX": 700
+    },
+    "price": 1060,
+    "book": "DraftKings",
+    "ev": -0.1539,
     "likely": false
    }
   },
@@ -1000,18 +2650,20 @@
    "exp_ast": 0.9,
    "odds": {
     "p_model": 0.0545,
-    "p_mkt": null,
-    "p": 0.0545,
-    "fair": 1736,
+    "p_mkt": 0.0741,
+    "p": 0.0643,
+    "fair": 1456,
     "prices": {
      "FanDuel": 880,
-     "DraftKings": 1120,
+     "DraftKings": 1160,
      "betPARX": 700,
-     "Hard Rock Bet": 1000
+     "theScore Bet": 1200,
+     "BetMGM": 850,
+     "Hard Rock Bet": 900
     },
-    "price": 1120,
-    "book": "DraftKings",
-    "ev": -0.3357,
+    "price": 1200,
+    "book": "theScore Bet",
+    "ev": -0.1643,
     "likely": false
    }
   },
@@ -1036,12 +2688,15 @@
     "p": 0.0543,
     "fair": 1740,
     "prices": {
-     "FanDuel": 1400,
-     "betPARX": 1300
+     "FanDuel": 1280,
+     "DraftKings": 1760,
+     "betPARX": 1300,
+     "BetMGM": 1250,
+     "Hard Rock Bet": 1600
     },
-    "price": 1400,
-    "book": "FanDuel",
-    "ev": -0.1848,
+    "price": 1760,
+    "book": "DraftKings",
+    "ev": 0.0108,
     "likely": false
    }
   },
@@ -1053,7 +2708,7 @@
    "game_id": "401910118",
    "min": 29.7,
    "status": "",
-   "p_dd": 0.0495,
+   "p_dd": 0.0498,
    "p_td": 0.0,
    "typ_dd": 0.0579,
    "typ_td": 0.0002,
@@ -1061,18 +2716,50 @@
    "exp_reb": 5.0,
    "exp_ast": 1.3,
    "odds": {
-    "p_model": 0.0495,
-    "p_mkt": null,
-    "p": 0.0495,
-    "fair": 1921,
+    "p_model": 0.0498,
+    "p_mkt": 0.0643,
+    "p": 0.057,
+    "fair": 1654,
     "prices": {
      "FanDuel": 1200,
      "DraftKings": 1280,
-     "betPARX": 1000
+     "betPARX": 1000,
+     "theScore Bet": 1400
     },
-    "price": 1280,
+    "price": 1400,
+    "book": "theScore Bet",
+    "ev": -0.1446,
+    "likely": false
+   }
+  },
+  {
+   "id": 4873138,
+   "name": "Ace Bailey",
+   "team": "UTA",
+   "opp": "CHI",
+   "game_id": "401910124",
+   "min": 30.0,
+   "status": "",
+   "p_dd": 0.0492,
+   "p_td": 0.0,
+   "typ_dd": 0.0501,
+   "typ_td": 0.0001,
+   "exp_pts": 14.5,
+   "exp_reb": 5.0,
+   "exp_ast": 1.9,
+   "odds": {
+    "p_model": 0.0492,
+    "p_mkt": null,
+    "p": 0.0492,
+    "fair": 1933,
+    "prices": {
+     "FanDuel": 1280,
+     "DraftKings": 1620,
+     "BetMGM": 1050
+    },
+    "price": 1620,
     "book": "DraftKings",
-    "ev": -0.3172,
+    "ev": -0.1538,
     "likely": false
    }
   },
@@ -1095,14 +2782,17 @@
     "p_model": 0.047,
     "p_mkt": null,
     "p": 0.047,
-    "fair": 2028,
+    "fair": 2027,
     "prices": {
      "FanDuel": 1280,
-     "betPARX": 1150
+     "DraftKings": 1560,
+     "betPARX": 1150,
+     "BetMGM": 1200,
+     "Hard Rock Bet": 1400
     },
-    "price": 1280,
-    "book": "FanDuel",
-    "ev": -0.3514,
+    "price": 1560,
+    "book": "DraftKings",
+    "ev": -0.2195,
     "likely": false
    }
   },
@@ -1114,27 +2804,120 @@
    "game_id": "401910118",
    "min": 31.7,
    "status": "",
-   "p_dd": 0.0462,
+   "p_dd": 0.0465,
    "p_td": 0.0002,
    "typ_dd": 0.0467,
    "typ_td": 0.0002,
-   "exp_pts": 19.0,
+   "exp_pts": 19.1,
    "exp_reb": 4.7,
    "exp_ast": 2.9,
    "odds": {
-    "p_model": 0.0462,
+    "p_model": 0.0465,
     "p_mkt": null,
-    "p": 0.0462,
-    "fair": 2064,
+    "p": 0.0465,
+    "fair": 2052,
     "prices": {
      "FanDuel": 2200,
      "DraftKings": 2200,
      "betPARX": 1900,
-     "Hard Rock Bet": 2500
+     "Hard Rock Bet": 2250
     },
-    "price": 2500,
+    "price": 2250,
     "book": "Hard Rock Bet",
-    "ev": 0.2017,
+    "ev": 0.0921,
+    "likely": false
+   }
+  },
+  {
+   "id": 2991230,
+   "name": "Fred VanVleet",
+   "team": "HOU",
+   "opp": "MIL",
+   "game_id": "401910128",
+   "min": 29.5,
+   "status": "",
+   "p_dd": 0.0463,
+   "p_td": 0.0008,
+   "typ_dd": 0.0352,
+   "typ_td": 0.0025,
+   "exp_pts": 11.6,
+   "exp_reb": 3.3,
+   "exp_ast": 5.3,
+   "odds": {
+    "p_model": 0.0463,
+    "p_mkt": 0.0868,
+    "p": 0.0665,
+    "fair": 1403,
+    "prices": {
+     "FanDuel": 880,
+     "theScore Bet": 1000,
+     "DraftKings": 970,
+     "Hard Rock Bet": 850
+    },
+    "price": 1000,
+    "book": "theScore Bet",
+    "ev": -0.2682,
+    "likely": false
+   }
+  },
+  {
+   "id": 4711294,
+   "name": "Matas Buzelis",
+   "team": "CHI",
+   "opp": "UTA",
+   "game_id": "401910124",
+   "min": 28.3,
+   "status": "",
+   "p_dd": 0.0463,
+   "p_td": 0.0001,
+   "typ_dd": 0.0236,
+   "typ_td": 0.0001,
+   "exp_pts": 15.1,
+   "exp_reb": 5.2,
+   "exp_ast": 2.1,
+   "odds": {
+    "p_model": 0.0463,
+    "p_mkt": 0.105,
+    "p": 0.0756,
+    "fair": 1222,
+    "prices": {
+     "FanDuel": 700,
+     "DraftKings": 750,
+     "BetMGM": 825,
+     "theScore Bet": 800
+    },
+    "price": 825,
+    "book": "BetMGM",
+    "ev": -0.3003,
+    "likely": false
+   }
+  },
+  {
+   "id": 5082206,
+   "name": "Brayden Burries",
+   "team": "MIL",
+   "opp": "HOU",
+   "game_id": "401910128",
+   "min": 23.5,
+   "status": "",
+   "p_dd": 0.0457,
+   "p_td": 0.0005,
+   "typ_dd": 0.0733,
+   "typ_td": 0.0022,
+   "exp_pts": 11.8,
+   "exp_reb": 4.6,
+   "exp_ast": 2.7,
+   "odds": {
+    "p_model": 0.0457,
+    "p_mkt": null,
+    "p": 0.0457,
+    "fair": 2090,
+    "prices": {
+     "FanDuel": 850
+    },
+    "price": 850,
+    "book": "FanDuel",
+    "ev": -0.5663,
     "likely": false
    }
   },
@@ -1155,16 +2938,111 @@
    "exp_ast": 4.6,
    "odds": {
     "p_model": 0.0439,
-    "p_mkt": null,
-    "p": 0.0439,
-    "fair": 2178,
+    "p_mkt": 0.0741,
+    "p": 0.059,
+    "fair": 1595,
     "prices": {
      "FanDuel": 920,
-     "betPARX": 800
+     "theScore Bet": 1200,
+     "DraftKings": 1300,
+     "betPARX": 900,
+     "BetMGM": 1050,
+     "Hard Rock Bet": 900
     },
-    "price": 920,
-    "book": "FanDuel",
-    "ev": -0.5522,
+    "price": 1300,
+    "book": "DraftKings",
+    "ev": -0.174,
+    "likely": false
+   }
+  },
+  {
+   "id": 5061589,
+   "name": "Yves Missi",
+   "team": "NOP",
+   "opp": "NYK",
+   "game_id": "401910126",
+   "min": 19.2,
+   "status": "",
+   "p_dd": 0.0382,
+   "p_td": 0.0,
+   "typ_dd": 0.0717,
+   "typ_td": 0.0002,
+   "exp_pts": 5.4,
+   "exp_reb": 6.7,
+   "exp_ast": 1.2,
+   "odds": {
+    "p_model": 0.0382,
+    "p_mkt": null,
+    "p": 0.0382,
+    "fair": 2518,
+    "prices": {
+     "FanDuel": 1400,
+     "DraftKings": 1980
+    },
+    "price": 1980,
+    "book": "DraftKings",
+    "ev": -0.2054,
+    "likely": false
+   }
+  },
+  {
+   "id": 3134907,
+   "name": "Kyle Kuzma",
+   "team": "MIL",
+   "opp": "HOU",
+   "game_id": "401910128",
+   "min": 26.5,
+   "status": "Day-To-Day",
+   "p_dd": 0.0369,
+   "p_td": 0.0001,
+   "typ_dd": 0.0507,
+   "typ_td": 0.0002,
+   "exp_pts": 12.4,
+   "exp_reb": 4.6,
+   "exp_ast": 2.3,
+   "odds": {
+    "p_model": 0.0369,
+    "p_mkt": null,
+    "p": 0.0369,
+    "fair": 2610,
+    "prices": {
+     "FanDuel": 1500,
+     "DraftKings": 2100
+    },
+    "price": 2100,
+    "book": "DraftKings",
+    "ev": -0.188,
+    "likely": false
+   }
+  },
+  {
+   "id": 4397002,
+   "name": "Ayo Dosunmu",
+   "team": "MIN",
+   "opp": "LAL",
+   "game_id": "401910129",
+   "min": 31.7,
+   "status": "",
+   "p_dd": 0.0366,
+   "p_td": 0.0013,
+   "typ_dd": 0.0561,
+   "typ_td": 0.0059,
+   "exp_pts": 16.8,
+   "exp_reb": 3.7,
+   "exp_ast": 3.6,
+   "odds": {
+    "p_model": 0.0366,
+    "p_mkt": null,
+    "p": 0.0366,
+    "fair": 2633,
+    "prices": {
+     "FanDuel": 2800,
+     "DraftKings": 3300,
+     "Hard Rock Bet": 3000
+    },
+    "price": 3300,
+    "book": "DraftKings",
+    "ev": 0.2442,
     "likely": false
    }
   },
@@ -1185,16 +3063,20 @@
    "exp_ast": 4.0,
    "odds": {
     "p_model": 0.0362,
-    "p_mkt": null,
-    "p": 0.0362,
-    "fair": 2660,
+    "p_mkt": 0.0741,
+    "p": 0.0552,
+    "fair": 1713,
     "prices": {
-     "FanDuel": 920,
-     "betPARX": 900
+     "FanDuel": 1100,
+     "DraftKings": 1400,
+     "betPARX": 900,
+     "theScore Bet": 1200,
+     "BetMGM": 1100,
+     "Hard Rock Bet": 1100
     },
-    "price": 920,
-    "book": "FanDuel",
-    "ev": -0.6304,
+    "price": 1400,
+    "book": "DraftKings",
+    "ev": -0.1725,
     "likely": false
    }
   },
@@ -1215,15 +3097,48 @@
    "exp_ast": 0.8,
    "odds": {
     "p_model": 0.0356,
+    "p_mkt": 0.105,
+    "p": 0.0703,
+    "fair": 1322,
+    "prices": {
+     "FanDuel": 700,
+     "DraftKings": 790,
+     "betPARX": 700,
+     "theScore Bet": 800
+    },
+    "price": 800,
+    "book": "theScore Bet",
+    "ev": -0.3671,
+    "likely": false
+   }
+  },
+  {
+   "id": 4591725,
+   "name": "Ryan Rollins",
+   "team": "MIL",
+   "opp": "HOU",
+   "game_id": "401910128",
+   "min": 27.4,
+   "status": "",
+   "p_dd": 0.0356,
+   "p_td": 0.0005,
+   "typ_dd": 0.0358,
+   "typ_td": 0.0001,
+   "exp_pts": 12.7,
+   "exp_reb": 3.9,
+   "exp_ast": 4.3,
+   "odds": {
+    "p_model": 0.0356,
     "p_mkt": null,
     "p": 0.0356,
-    "fair": 2706,
+    "fair": 2708,
     "prices": {
-     "FanDuel": 700
+     "FanDuel": 1200,
+     "DraftKings": 1520
     },
-    "price": 700,
-    "book": "FanDuel",
-    "ev": -0.7149,
+    "price": 1520,
+    "book": "DraftKings",
+    "ev": -0.423,
     "likely": false
    }
   },
@@ -1248,11 +3163,103 @@
     "p": 0.0347,
     "fair": 2783,
     "prices": {
-     "FanDuel": 1700
+     "FanDuel": 1500,
+     "DraftKings": 2300,
+     "Hard Rock Bet": 1750
     },
-    "price": 1700,
+    "price": 2300,
+    "book": "DraftKings",
+    "ev": -0.1674,
+    "likely": false
+   }
+  },
+  {
+   "id": 3133603,
+   "name": "Kelly Oubre Jr.",
+   "team": "IND",
+   "opp": "GSW",
+   "game_id": "401910120",
+   "min": 28.9,
+   "status": "",
+   "p_dd": 0.0335,
+   "p_td": 0.0,
+   "typ_dd": 0.0453,
+   "typ_td": 0.0002,
+   "exp_pts": 13.7,
+   "exp_reb": 4.4,
+   "exp_ast": 1.4,
+   "odds": {
+    "p_model": 0.0335,
+    "p_mkt": null,
+    "p": 0.0335,
+    "fair": 2889,
+    "prices": {
+     "DraftKings": 2200
+    },
+    "price": 2200,
+    "book": "DraftKings",
+    "ev": -0.2305,
+    "likely": false
+   }
+  },
+  {
+   "id": 3975,
+   "name": "Stephen Curry",
+   "team": "GSW",
+   "opp": "IND",
+   "game_id": "401910120",
+   "min": 28.2,
+   "status": "",
+   "p_dd": 0.0328,
+   "p_td": 0.0002,
+   "typ_dd": 0.0412,
+   "typ_td": 0.0003,
+   "exp_pts": 27.8,
+   "exp_reb": 3.4,
+   "exp_ast": 3.9,
+   "odds": {
+    "p_model": 0.0328,
+    "p_mkt": null,
+    "p": 0.0328,
+    "fair": 2948,
+    "prices": {
+     "FanDuel": 2000,
+     "betPARX": 2000,
+     "DraftKings": 2300,
+     "Hard Rock Bet": 2250
+    },
+    "price": 2300,
+    "book": "DraftKings",
+    "ev": -0.2125,
+    "likely": false
+   }
+  },
+  {
+   "id": 4395626,
+   "name": "Tre Jones",
+   "team": "CHI",
+   "opp": "UTA",
+   "game_id": "401910124",
+   "min": 22.5,
+   "status": "",
+   "p_dd": 0.0328,
+   "p_td": 0.0001,
+   "typ_dd": 0.034,
+   "typ_td": 0.0002,
+   "exp_pts": 13.1,
+   "exp_reb": 2.8,
+   "exp_ast": 4.6,
+   "odds": {
+    "p_model": 0.0328,
+    "p_mkt": null,
+    "p": 0.0328,
+    "fair": 2948,
+    "prices": {
+     "FanDuel": 1100
+    },
+    "price": 1100,
     "book": "FanDuel",
-    "ev": -0.3756,
+    "ev": -0.6063,
     "likely": false
    }
   },
@@ -1264,7 +3271,7 @@
    "game_id": "401910118",
    "min": 23.5,
    "status": "",
-   "p_dd": 0.0326,
+   "p_dd": 0.0327,
    "p_td": 0.0,
    "typ_dd": 0.0532,
    "typ_td": 0.0001,
@@ -1272,17 +3279,17 @@
    "exp_reb": 4.6,
    "exp_ast": 1.6,
    "odds": {
-    "p_model": 0.0326,
+    "p_model": 0.0327,
     "p_mkt": null,
-    "p": 0.0326,
-    "fair": 2971,
+    "p": 0.0327,
+    "fair": 2957,
     "prices": {
      "FanDuel": 1700,
      "DraftKings": 1760
     },
     "price": 1760,
     "book": "DraftKings",
-    "ev": -0.3944,
+    "ev": -0.3915,
     "likely": false
    }
   },
@@ -1294,7 +3301,7 @@
    "game_id": "401910118",
    "min": 27.1,
    "status": "",
-   "p_dd": 0.032,
+   "p_dd": 0.0322,
    "p_td": 0.0003,
    "typ_dd": 0.0134,
    "typ_td": 0.0003,
@@ -1302,19 +3309,20 @@
    "exp_reb": 3.1,
    "exp_ast": 4.7,
    "odds": {
-    "p_model": 0.032,
-    "p_mkt": null,
-    "p": 0.032,
-    "fair": 3029,
+    "p_model": 0.0322,
+    "p_mkt": 0.0643,
+    "p": 0.0482,
+    "fair": 1973,
     "prices": {
-     "FanDuel": 1200,
-     "DraftKings": 1700,
+     "FanDuel": 1260,
+     "DraftKings": 1480,
      "betPARX": 1300,
-     "Hard Rock Bet": 1500
+     "theScore Bet": 1400,
+     "Hard Rock Bet": 1300
     },
-    "price": 1700,
+    "price": 1480,
     "book": "DraftKings",
-    "ev": -0.4247,
+    "ev": -0.2377,
     "likely": false
    }
   },
@@ -1335,18 +3343,20 @@
    "exp_ast": 4.2,
    "odds": {
     "p_model": 0.032,
-    "p_mkt": null,
-    "p": 0.032,
-    "fair": 3025,
+    "p_mkt": 0.0566,
+    "p": 0.0443,
+    "fair": 2157,
     "prices": {
-     "FanDuel": 1260,
-     "DraftKings": 1740,
+     "FanDuel": 1400,
+     "DraftKings": 1800,
      "betPARX": 1300,
+     "theScore Bet": 1600,
+     "BetMGM": 1100,
      "Hard Rock Bet": 1600
     },
-    "price": 1740,
+    "price": 1800,
     "book": "DraftKings",
-    "ev": -0.4113,
+    "ev": -0.1583,
     "likely": false
    }
   },
@@ -1367,15 +3377,20 @@
    "exp_ast": 4.4,
    "odds": {
     "p_model": 0.0319,
-    "p_mkt": null,
-    "p": 0.0319,
-    "fair": 3037,
+    "p_mkt": 0.0741,
+    "p": 0.053,
+    "fair": 1787,
     "prices": {
-     "FanDuel": 880
+     "FanDuel": 880,
+     "DraftKings": 1200,
+     "BetMGM": 950,
+     "betPARX": 1000,
+     "theScore Bet": 1200,
+     "Hard Rock Bet": 900
     },
-    "price": 880,
-    "book": "FanDuel",
-    "ev": -0.6876,
+    "price": 1200,
+    "book": "DraftKings",
+    "ev": -0.3112,
     "likely": false
    }
   },
@@ -1396,16 +3411,80 @@
    "exp_ast": 0.8,
    "odds": {
     "p_model": 0.0317,
-    "p_mkt": null,
-    "p": 0.0317,
-    "fair": 3059,
+    "p_mkt": 0.134,
+    "p": 0.0828,
+    "fair": 1107,
     "prices": {
      "FanDuel": 550,
-     "betPARX": 600
+     "DraftKings": 600,
+     "betPARX": 600,
+     "theScore Bet": 600
     },
     "price": 600,
-    "book": "betPARX",
-    "ev": -0.7784,
+    "book": "DraftKings",
+    "ev": -0.4202,
+    "likely": false
+   }
+  },
+  {
+   "id": 4592479,
+   "name": "Julian Champagnie",
+   "team": "SAS",
+   "opp": "TOR",
+   "game_id": "401910123",
+   "min": 28.2,
+   "status": "",
+   "p_dd": 0.0313,
+   "p_td": 0.0,
+   "typ_dd": 0.0557,
+   "typ_td": 0.0001,
+   "exp_pts": 8.2,
+   "exp_reb": 4.7,
+   "exp_ast": 1.6,
+   "odds": {
+    "p_model": 0.0313,
+    "p_mkt": null,
+    "p": 0.0313,
+    "fair": 3094,
+    "prices": {
+     "FanDuel": 1000,
+     "betPARX": 950,
+     "DraftKings": 1360,
+     "Hard Rock Bet": 1100
+    },
+    "price": 1360,
+    "book": "DraftKings",
+    "ev": -0.5428,
+    "likely": false
+   }
+  },
+  {
+   "id": 4065732,
+   "name": "De'Andre Hunter",
+   "team": "SAC",
+   "opp": "OKC",
+   "game_id": "401910127",
+   "min": 32.4,
+   "status": "",
+   "p_dd": 0.0305,
+   "p_td": 0.0001,
+   "typ_dd": 0.0272,
+   "typ_td": 0.0002,
+   "exp_pts": 14.9,
+   "exp_reb": 4.6,
+   "exp_ast": 2.1,
+   "odds": {
+    "p_model": 0.0305,
+    "p_mkt": null,
+    "p": 0.0305,
+    "fair": 3183,
+    "prices": {
+     "FanDuel": 1400,
+     "DraftKings": 1600
+    },
+    "price": 1600,
+    "book": "DraftKings",
+    "ev": -0.4822,
     "likely": false
    }
   },
@@ -1417,7 +3496,7 @@
    "game_id": "401910118",
    "min": 17.1,
    "status": "",
-   "p_dd": 0.0293,
+   "p_dd": 0.0294,
    "p_td": 0.0,
    "typ_dd": 0.0571,
    "typ_td": 0.0002,
@@ -1425,18 +3504,51 @@
    "exp_reb": 4.6,
    "exp_ast": 1.3,
    "odds": {
-    "p_model": 0.0293,
+    "p_model": 0.0294,
     "p_mkt": null,
-    "p": 0.0293,
-    "fair": 3311,
+    "p": 0.0294,
+    "fair": 3299,
     "prices": {
      "FanDuel": 1500,
-     "DraftKings": 2200,
-     "betPARX": 2000
+     "DraftKings": 2000,
+     "betPARX": 1900
     },
-    "price": 2200,
+    "price": 2000,
     "book": "DraftKings",
-    "ev": -0.3256,
+    "ev": -0.3821,
+    "likely": false
+   }
+  },
+  {
+   "id": 6589,
+   "name": "Draymond Green",
+   "team": "GSW",
+   "opp": "IND",
+   "game_id": "401910120",
+   "min": 26.8,
+   "status": "Day-To-Day",
+   "p_dd": 0.0257,
+   "p_td": 0.0012,
+   "typ_dd": 0.0162,
+   "typ_td": 0.0002,
+   "exp_pts": 6.5,
+   "exp_reb": 5.1,
+   "exp_ast": 5.7,
+   "odds": {
+    "p_model": 0.0257,
+    "p_mkt": null,
+    "p": 0.0257,
+    "fair": 3784,
+    "prices": {
+     "FanDuel": 1100,
+     "betPARX": 1000,
+     "DraftKings": 1280,
+     "BetMGM": 1200,
+     "Hard Rock Bet": 1200
+    },
+    "price": 1280,
+    "book": "DraftKings",
+    "ev": -0.6447,
     "likely": false
    }
   },
@@ -1448,25 +3560,26 @@
    "game_id": "401910125",
    "min": 20.2,
    "status": "",
-   "p_dd": 0.0257,
+   "p_dd": 0.0256,
    "p_td": 0.0,
    "typ_dd": 0.0183,
    "typ_td": 0.0002,
-   "exp_pts": 10.6,
+   "exp_pts": 10.5,
    "exp_reb": 4.9,
    "exp_ast": 0.9,
    "odds": {
-    "p_model": 0.0257,
+    "p_model": 0.0256,
     "p_mkt": null,
-    "p": 0.0257,
-    "fair": 3784,
+    "p": 0.0256,
+    "fair": 3812,
     "prices": {
      "FanDuel": 1280,
+     "DraftKings": 2100,
      "betPARX": 1200
     },
-    "price": 1280,
-    "book": "FanDuel",
-    "ev": -0.6447,
+    "price": 2100,
+    "book": "DraftKings",
+    "ev": -0.4377,
     "likely": false
    }
   },
@@ -1491,11 +3604,108 @@
     "p": 0.0253,
     "fair": 3858,
     "prices": {
-     "FanDuel": 2500
+     "FanDuel": 2500,
+     "DraftKings": 3500,
+     "BetMGM": 1500,
+     "Hard Rock Bet": 3000
     },
-    "price": 2500,
-    "book": "FanDuel",
-    "ev": -0.3431,
+    "price": 3500,
+    "book": "DraftKings",
+    "ev": -0.0905,
+    "likely": false
+   }
+  },
+  {
+   "id": 4900671,
+   "name": "Ajay Mitchell",
+   "team": "OKC",
+   "opp": "SAC",
+   "game_id": "401910127",
+   "min": 29.8,
+   "status": "",
+   "p_dd": 0.023,
+   "p_td": 0.0003,
+   "typ_dd": 0.0102,
+   "typ_td": 0.0002,
+   "exp_pts": 16.3,
+   "exp_reb": 3.7,
+   "exp_ast": 4.1,
+   "odds": {
+    "p_model": 0.023,
+    "p_mkt": 0.046,
+    "p": 0.0345,
+    "fair": 2797,
+    "prices": {
+     "FanDuel": 1500,
+     "DraftKings": 2000,
+     "theScore Bet": 2000
+    },
+    "price": 2000,
+    "book": "DraftKings",
+    "ev": -0.2751,
+    "likely": false
+   }
+  },
+  {
+   "id": 4348700,
+   "name": "Goga Bitadze",
+   "team": "ORL",
+   "opp": "CLE",
+   "game_id": "401910121",
+   "min": 19.3,
+   "status": "",
+   "p_dd": 0.0214,
+   "p_td": 0.0,
+   "typ_dd": 0.0232,
+   "typ_td": 0.0002,
+   "exp_pts": 6.5,
+   "exp_reb": 6.0,
+   "exp_ast": 1.2,
+   "odds": {
+    "p_model": 0.0214,
+    "p_mkt": 0.2182,
+    "p": 0.1198,
+    "fair": 735,
+    "prices": {
+     "DraftKings": 310,
+     "FanDuel": 310,
+     "betPARX": 350,
+     "theScore Bet": 330
+    },
+    "price": 350,
+    "book": "betPARX",
+    "ev": -0.4609,
+    "likely": false
+   }
+  },
+  {
+   "id": 4702382,
+   "name": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "CLE",
+   "game_id": "401910121",
+   "min": 28.6,
+   "status": "",
+   "p_dd": 0.0183,
+   "p_td": 0.0,
+   "typ_dd": 0.0259,
+   "typ_td": 0.0001,
+   "exp_pts": 13.2,
+   "exp_reb": 3.9,
+   "exp_ast": 1.7,
+   "odds": {
+    "p_model": 0.0183,
+    "p_mkt": null,
+    "p": 0.0183,
+    "fair": 5365,
+    "prices": {
+     "DraftKings": 2800,
+     "FanDuel": 2200,
+     "betPARX": 2200
+    },
+    "price": 2800,
+    "book": "DraftKings",
+    "ev": -0.4693,
     "likely": false
    }
   },
@@ -1507,24 +3717,25 @@
    "game_id": "401910129",
    "min": 24.9,
    "status": "",
-   "p_dd": 0.0161,
+   "p_dd": 0.0168,
    "p_td": 0.0,
    "typ_dd": 0.0298,
    "typ_td": 0.0001,
-   "exp_pts": 7.2,
-   "exp_reb": 4.3,
+   "exp_pts": 7.3,
+   "exp_reb": 4.4,
    "exp_ast": 1.9,
    "odds": {
-    "p_model": 0.0161,
+    "p_model": 0.0168,
     "p_mkt": null,
-    "p": 0.0161,
-    "fair": 6112,
+    "p": 0.0168,
+    "fair": 5869,
     "prices": {
-     "FanDuel": 4000
+     "FanDuel": 3500,
+     "DraftKings": 3200
     },
-    "price": 4000,
+    "price": 3500,
     "book": "FanDuel",
-    "ev": -0.34,
+    "ev": -0.3968,
     "likely": false
    }
   },
@@ -1536,24 +3747,85 @@
    "game_id": "401910118",
    "min": 22.4,
    "status": "",
-   "p_dd": 0.015,
-   "p_td": 0.0,
+   "p_dd": 0.0151,
+   "p_td": 0.0001,
    "typ_dd": 0.0272,
    "typ_td": 0.0002,
    "exp_pts": 8.6,
    "exp_reb": 2.5,
    "exp_ast": 3.9,
    "odds": {
+    "p_model": 0.0151,
+    "p_mkt": null,
+    "p": 0.0151,
+    "fair": 6544,
+    "prices": {
+     "DraftKings": 7300
+    },
+    "price": 7300,
+    "book": "DraftKings",
+    "ev": 0.1139,
+    "likely": false
+   }
+  },
+  {
+   "id": 4066320,
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "opp": "CLE",
+   "game_id": "401910121",
+   "min": 33.9,
+   "status": "",
+   "p_dd": 0.015,
+   "p_td": 0.0001,
+   "typ_dd": 0.0073,
+   "typ_td": 0.0001,
+   "exp_pts": 19.5,
+   "exp_reb": 3.7,
+   "exp_ast": 3.3,
+   "odds": {
     "p_model": 0.015,
     "p_mkt": null,
     "p": 0.015,
-    "fair": 6571,
+    "fair": 6573,
     "prices": {
-     "DraftKings": 7600
+     "DraftKings": 2500,
+     "FanDuel": 2000,
+     "betPARX": 1800,
+     "Hard Rock Bet": 2500
     },
-    "price": 7600,
+    "price": 2500,
     "book": "DraftKings",
-    "ev": 0.1543,
+    "ev": -0.6103,
+    "likely": false
+   }
+  },
+  {
+   "id": 3147657,
+   "name": "Mikal Bridges",
+   "team": "NYK",
+   "opp": "NOP",
+   "game_id": "401910126",
+   "min": 32.3,
+   "status": "",
+   "p_dd": 0.0148,
+   "p_td": 0.0001,
+   "typ_dd": 0.0068,
+   "typ_td": 0.0001,
+   "exp_pts": 14.7,
+   "exp_reb": 3.9,
+   "exp_ast": 3.3,
+   "odds": {
+    "p_model": 0.0148,
+    "p_mkt": null,
+    "p": 0.0148,
+    "fair": 6649,
+    "prices": {
+     "FanDuel": 5000
+    },
+    "price": 5000,
+    "book": "FanDuel",
+    "ev": -0.2444,
     "likely": false
    }
   },
@@ -1565,7 +3837,7 @@
    "game_id": "401910118",
    "min": 20.1,
    "status": "",
-   "p_dd": 0.0145,
+   "p_dd": 0.0146,
    "p_td": 0.0005,
    "typ_dd": 0.0328,
    "typ_td": 0.0023,
@@ -1573,16 +3845,16 @@
    "exp_reb": 2.9,
    "exp_ast": 2.3,
    "odds": {
-    "p_model": 0.0145,
+    "p_model": 0.0146,
     "p_mkt": null,
-    "p": 0.0145,
-    "fair": 6775,
+    "p": 0.0146,
+    "fair": 6765,
     "prices": {
-     "DraftKings": 6700
+     "DraftKings": 7100
     },
-    "price": 6700,
+    "price": 7100,
     "book": "DraftKings",
-    "ev": -0.0109,
+    "ev": 0.0488,
     "likely": false
    }
   },
@@ -1605,13 +3877,112 @@
     "p_model": 0.0144,
     "p_mkt": null,
     "p": 0.0144,
-    "fair": 6823,
+    "fair": 6822,
     "prices": {
-     "FanDuel": 3000
+     "FanDuel": 2500,
+     "DraftKings": 4400,
+     "BetMGM": 1750,
+     "Hard Rock Bet": 3000
+    },
+    "price": 4400,
+    "book": "DraftKings",
+    "ev": -0.3499,
+    "likely": false
+   }
+  },
+  {
+   "id": 5164559,
+   "name": "Nate Ament",
+   "team": "MIL",
+   "opp": "HOU",
+   "game_id": "401910128",
+   "min": 19.7,
+   "status": "Day-To-Day",
+   "p_dd": 0.0144,
+   "p_td": 0.0005,
+   "typ_dd": 0.0321,
+   "typ_td": 0.0023,
+   "exp_pts": 8.0,
+   "exp_reb": 3.4,
+   "exp_ast": 1.0,
+   "odds": {
+    "p_model": 0.0144,
+    "p_mkt": null,
+    "p": 0.0144,
+    "fair": 6865,
+    "prices": {
+     "FanDuel": 3000,
+     "DraftKings": 3000
     },
     "price": 3000,
     "book": "FanDuel",
-    "ev": -0.5522,
+    "ev": -0.5549,
+    "likely": false
+   }
+  },
+  {
+   "id": 4997536,
+   "name": "Gui Santos",
+   "team": "GSW",
+   "opp": "IND",
+   "game_id": "401910120",
+   "min": 21.2,
+   "status": "",
+   "p_dd": 0.0141,
+   "p_td": 0.0,
+   "typ_dd": 0.0219,
+   "typ_td": 0.0002,
+   "exp_pts": 9.1,
+   "exp_reb": 4.0,
+   "exp_ast": 2.4,
+   "odds": {
+    "p_model": 0.0141,
+    "p_mkt": null,
+    "p": 0.0141,
+    "fair": 6968,
+    "prices": {
+     "FanDuel": 2500,
+     "betPARX": 2000,
+     "DraftKings": 3300,
+     "BetMGM": 1600,
+     "Hard Rock Bet": 3000
+    },
+    "price": 3300,
+    "book": "DraftKings",
+    "ev": -0.519,
+    "likely": false
+   }
+  },
+  {
+   "id": 4396909,
+   "name": "Aaron Nesmith",
+   "team": "IND",
+   "opp": "GSW",
+   "game_id": "401910120",
+   "min": 30.2,
+   "status": "",
+   "p_dd": 0.0139,
+   "p_td": 0.0001,
+   "typ_dd": 0.0034,
+   "typ_td": 0.0002,
+   "exp_pts": 14.2,
+   "exp_reb": 4.2,
+   "exp_ast": 2.5,
+   "odds": {
+    "p_model": 0.0139,
+    "p_mkt": null,
+    "p": 0.0139,
+    "fair": 7077,
+    "prices": {
+     "FanDuel": 2200,
+     "betPARX": 2000,
+     "DraftKings": 2700,
+     "BetMGM": 1500,
+     "Hard Rock Bet": 2500
+    },
+    "price": 2700,
+    "book": "DraftKings",
+    "ev": -0.6099,
     "likely": false
    }
   },
@@ -1632,15 +4003,17 @@
    "exp_ast": 1.5,
    "odds": {
     "p_model": 0.0138,
-    "p_mkt": null,
-    "p": 0.0138,
-    "fair": 7149,
+    "p_mkt": 0.0315,
+    "p": 0.0227,
+    "fair": 4315,
     "prices": {
-     "FanDuel": 2800
+     "FanDuel": 2800,
+     "theScore Bet": 3000,
+     "DraftKings": 3200
     },
-    "price": 2800,
-    "book": "FanDuel",
-    "ev": -0.5999,
+    "price": 3200,
+    "book": "DraftKings",
+    "ev": -0.2525,
     "likely": false
    }
   },
@@ -1652,7 +4025,7 @@
    "game_id": "401910118",
    "min": 28.2,
    "status": "",
-   "p_dd": 0.0136,
+   "p_dd": 0.0137,
    "p_td": 0.0,
    "typ_dd": 0.0115,
    "typ_td": 0.0002,
@@ -1660,17 +4033,76 @@
    "exp_reb": 4.1,
    "exp_ast": 1.2,
    "odds": {
-    "p_model": 0.0136,
+    "p_model": 0.0137,
     "p_mkt": null,
-    "p": 0.0136,
-    "fair": 7237,
+    "p": 0.0137,
+    "fair": 7175,
     "prices": {
-     "FanDuel": 3500,
+     "FanDuel": 4000,
      "DraftKings": 3400
     },
-    "price": 3500,
+    "price": 4000,
     "book": "FanDuel",
-    "ev": -0.5093,
+    "ev": -0.4365,
+    "likely": false
+   }
+  },
+  {
+   "id": 3064440,
+   "name": "Zach LaVine",
+   "team": "SAC",
+   "opp": "OKC",
+   "game_id": "401910127",
+   "min": 32.3,
+   "status": "",
+   "p_dd": 0.0119,
+   "p_td": 0.0001,
+   "typ_dd": 0.0044,
+   "typ_td": 0.0003,
+   "exp_pts": 18.7,
+   "exp_reb": 3.8,
+   "exp_ast": 2.5,
+   "odds": {
+    "p_model": 0.0119,
+    "p_mkt": null,
+    "p": 0.0119,
+    "fair": 8333,
+    "prices": {
+     "FanDuel": 2800,
+     "DraftKings": 2900
+    },
+    "price": 2900,
+    "book": "DraftKings",
+    "ev": -0.6442,
+    "likely": false
+   }
+  },
+  {
+   "id": 4437244,
+   "name": "Jalen Green",
+   "team": "NOP",
+   "opp": "NYK",
+   "game_id": "401910126",
+   "min": 27.5,
+   "status": "",
+   "p_dd": 0.0114,
+   "p_td": 0.0001,
+   "typ_dd": 0.0044,
+   "typ_td": 0.0003,
+   "exp_pts": 14.3,
+   "exp_reb": 3.8,
+   "exp_ast": 2.9,
+   "odds": {
+    "p_model": 0.0114,
+    "p_mkt": null,
+    "p": 0.0114,
+    "fair": 8659,
+    "prices": {
+     "FanDuel": 4000
+    },
+    "price": 4000,
+    "book": "FanDuel",
+    "ev": -0.5319,
     "likely": false
    }
   },
@@ -1693,14 +4125,17 @@
     "p_model": 0.011,
     "p_mkt": null,
     "p": 0.011,
-    "fair": 9001,
+    "fair": 8999,
     "prices": {
      "FanDuel": 1280,
-     "betPARX": 1700
+     "DraftKings": 1940,
+     "betPARX": 1700,
+     "BetMGM": 1300,
+     "Hard Rock Bet": 1600
     },
-    "price": 1700,
-    "book": "betPARX",
-    "ev": -0.8022,
+    "price": 1940,
+    "book": "DraftKings",
+    "ev": -0.7758,
     "likely": false
    }
   },
@@ -1725,11 +4160,44 @@
     "p": 0.0109,
     "fair": 9079,
     "prices": {
-     "FanDuel": 2500
+     "FanDuel": 2500,
+     "DraftKings": 3800,
+     "BetMGM": 1700,
+     "Hard Rock Bet": 3000
     },
-    "price": 2500,
-    "book": "FanDuel",
-    "ev": -0.7168,
+    "price": 3800,
+    "book": "DraftKings",
+    "ev": -0.5751,
+    "likely": false
+   }
+  },
+  {
+   "id": 4395630,
+   "name": "Devin Vassell",
+   "team": "SAS",
+   "opp": "TOR",
+   "game_id": "401910123",
+   "min": 32.2,
+   "status": "",
+   "p_dd": 0.01,
+   "p_td": 0.0001,
+   "typ_dd": 0.0081,
+   "typ_td": 0.0002,
+   "exp_pts": 12.4,
+   "exp_reb": 3.7,
+   "exp_ast": 2.7,
+   "odds": {
+    "p_model": 0.01,
+    "p_mkt": null,
+    "p": 0.01,
+    "fair": 9888,
+    "prices": {
+     "FanDuel": 2500,
+     "DraftKings": 3200
+    },
+    "price": 3200,
+    "book": "DraftKings",
+    "ev": -0.6696,
     "likely": false
    }
   },
@@ -1741,7 +4209,7 @@
    "game_id": "401910118",
    "min": 24.6,
    "status": "",
-   "p_dd": 0.0092,
+   "p_dd": 0.0093,
    "p_td": 0.0002,
    "typ_dd": 0.0112,
    "typ_td": 0.0008,
@@ -1749,9 +4217,9 @@
    "exp_reb": 4.3,
    "exp_ast": 2.6,
    "odds": {
-    "p_model": 0.0092,
+    "p_model": 0.0093,
     "p_mkt": null,
-    "p": 0.0092,
+    "p": 0.0093,
     "fair": 9900,
     "prices": {
      "FanDuel": 4000,
@@ -1760,7 +4228,7 @@
     },
     "price": 4000,
     "book": "FanDuel",
-    "ev": -0.6229,
+    "ev": -0.6197,
     "likely": false
    }
   },
@@ -1772,7 +4240,7 @@
    "game_id": "401910125",
    "min": 24.6,
    "status": "",
-   "p_dd": 0.0078,
+   "p_dd": 0.0077,
    "p_td": 0.0,
    "typ_dd": 0.0144,
    "typ_td": 0.0002,
@@ -1780,16 +4248,45 @@
    "exp_reb": 3.2,
    "exp_ast": 1.6,
    "odds": {
-    "p_model": 0.0078,
+    "p_model": 0.0077,
     "p_mkt": null,
-    "p": 0.0078,
+    "p": 0.0077,
     "fair": 9900,
     "prices": {
-     "DraftKings": 8300
+     "DraftKings": 7800
     },
-    "price": 8300,
+    "price": 7800,
     "book": "DraftKings",
-    "ev": -0.3488,
+    "ev": -0.3896,
+    "likely": false
+   }
+  },
+  {
+   "id": 3155526,
+   "name": "Dillon Brooks",
+   "team": "PHX",
+   "opp": "DET",
+   "game_id": "401910119",
+   "min": 30.7,
+   "status": "",
+   "p_dd": 0.0076,
+   "p_td": 0.0,
+   "typ_dd": 0.0026,
+   "typ_td": 0.0002,
+   "exp_pts": 20.4,
+   "exp_reb": 3.6,
+   "exp_ast": 2.1,
+   "odds": {
+    "p_model": 0.0076,
+    "p_mkt": null,
+    "p": 0.0076,
+    "fair": 9900,
+    "prices": {
+     "BetMGM": 1750
+    },
+    "price": 1750,
+    "book": "BetMGM",
+    "ev": -0.8585,
     "likely": false
    }
   },
@@ -1806,7 +4303,7 @@
    "typ_dd": 0.0032,
    "typ_td": 0.0002,
    "exp_pts": 14.4,
-   "exp_reb": 3.2,
+   "exp_reb": 3.3,
    "exp_ast": 3.2,
    "odds": {
     "p_model": 0.0075,
@@ -1818,7 +4315,7 @@
     },
     "price": 5200,
     "book": "DraftKings",
-    "ev": -0.6041,
+    "ev": -0.6001,
     "likely": false
    }
   },
@@ -1847,7 +4344,67 @@
     },
     "price": 5600,
     "book": "DraftKings",
-    "ev": -0.6635,
+    "ev": -0.6653,
+    "likely": false
+   }
+  },
+  {
+   "id": 2991350,
+   "name": "Alex Caruso",
+   "team": "OKC",
+   "opp": "SAC",
+   "game_id": "401910127",
+   "min": 22.7,
+   "status": "",
+   "p_dd": 0.0049,
+   "p_td": 0.0001,
+   "typ_dd": 0.003,
+   "typ_td": 0.0002,
+   "exp_pts": 9.3,
+   "exp_reb": 3.6,
+   "exp_ast": 2.8,
+   "odds": {
+    "p_model": 0.0049,
+    "p_mkt": null,
+    "p": 0.0049,
+    "fair": 9900,
+    "prices": {
+     "FanDuel": 2200,
+     "DraftKings": 2300
+    },
+    "price": 2300,
+    "book": "DraftKings",
+    "ev": -0.8813,
+    "likely": false
+   }
+  },
+  {
+   "id": 4684272,
+   "name": "Ja'Kobe Walter",
+   "team": "TOR",
+   "opp": "SAS",
+   "game_id": "401910123",
+   "min": 27.9,
+   "status": "",
+   "p_dd": 0.0038,
+   "p_td": 0.0,
+   "typ_dd": 0.0021,
+   "typ_td": 0.0001,
+   "exp_pts": 9.1,
+   "exp_reb": 3.6,
+   "exp_ast": 1.7,
+   "odds": {
+    "p_model": 0.0038,
+    "p_mkt": null,
+    "p": 0.0038,
+    "fair": 9900,
+    "prices": {
+     "FanDuel": 5000,
+     "DraftKings": 4900
+    },
+    "price": 5000,
+    "book": "FanDuel",
+    "ev": -0.8077,
     "likely": false
    }
   },
@@ -1859,7 +4416,7 @@
    "game_id": "401910122",
    "min": 23.1,
    "status": "",
-   "p_dd": 0.0037,
+   "p_dd": 0.0038,
    "p_td": 0.0,
    "typ_dd": 0.0023,
    "typ_td": 0.0002,
@@ -1867,16 +4424,17 @@
    "exp_reb": 3.7,
    "exp_ast": 1.1,
    "odds": {
-    "p_model": 0.0037,
+    "p_model": 0.0038,
     "p_mkt": null,
-    "p": 0.0037,
+    "p": 0.0038,
     "fair": 9900,
     "prices": {
-     "FanDuel": 2800
+     "FanDuel": 2800,
+     "DraftKings": 3200
     },
-    "price": 2800,
-    "book": "FanDuel",
-    "ev": -0.8913,
+    "price": 3200,
+    "book": "DraftKings",
+    "ev": -0.8762,
     "likely": false
    }
   },
@@ -1901,11 +4459,69 @@
     "p": 0.0033,
     "fair": 9900,
     "prices": {
-     "DraftKings": 5600
+     "DraftKings": 5900
     },
-    "price": 5600,
+    "price": 5900,
     "book": "DraftKings",
-    "ev": -0.814,
+    "ev": -0.8031,
+    "likely": false
+   }
+  },
+  {
+   "id": 5104155,
+   "name": "Bilal Coulibaly",
+   "team": "WAS",
+   "opp": "BOS",
+   "game_id": "401910117",
+   "min": 23.4,
+   "status": "",
+   "p_dd": 0.0022,
+   "p_td": 0.0,
+   "typ_dd": 0.0026,
+   "typ_td": 0.0002,
+   "exp_pts": 6.7,
+   "exp_reb": 3.5,
+   "exp_ast": 1.2,
+   "odds": {
+    "p_model": 0.0022,
+    "p_mkt": null,
+    "p": 0.0022,
+    "fair": 9900,
+    "prices": {
+     "BetMGM": 1900
+    },
+    "price": 1900,
+    "book": "BetMGM",
+    "ev": -0.9563,
+    "likely": false
+   }
+  },
+  {
+   "id": 3907498,
+   "name": "Matisse Thybulle",
+   "team": "LAL",
+   "opp": "MIN",
+   "game_id": "401910129",
+   "min": 21.3,
+   "status": "",
+   "p_dd": 0.002,
+   "p_td": 0.0001,
+   "typ_dd": 0.0046,
+   "typ_td": 0.0003,
+   "exp_pts": 7.2,
+   "exp_reb": 2.4,
+   "exp_ast": 1.0,
+   "odds": {
+    "p_model": 0.002,
+    "p_mkt": null,
+    "p": 0.002,
+    "fair": 9900,
+    "prices": {
+     "DraftKings": 8200
+    },
+    "price": 8200,
+    "book": "DraftKings",
+    "ev": -0.8354,
     "likely": false
    }
   },
@@ -1930,11 +4546,14 @@
     "p": 0.0017,
     "fair": 9900,
     "prices": {
-     "FanDuel": 4000
+     "FanDuel": 4000,
+     "DraftKings": 5000,
+     "BetMGM": 1750,
+     "Hard Rock Bet": 4000
     },
-    "price": 4000,
-    "book": "FanDuel",
-    "ev": -0.9315,
+    "price": 5000,
+    "book": "DraftKings",
+    "ev": -0.9148,
     "likely": false
    }
   },
@@ -1976,19 +4595,71 @@
    "source": "ESPN",
    "min": 27.2,
    "typ_dd": 0.5013
+  },
+  {
+   "name": "Dylan Harper",
+   "team": "SAS",
+   "opp": "TOR",
+   "source": "ESPN",
+   "min": 26.8,
+   "typ_dd": 0.0267
   }
  ],
  "parlay": {
   "picks": [
+   {
+    "id": 6583,
+    "name": "Anthony Davis",
+    "team": "WAS",
+    "game_id": "401910117",
+    "p_model": 0.5883,
+    "p": 0.609,
+    "price": -185,
+    "book": "Hard Rock Bet",
+    "priced": true
+   },
+   {
+    "id": 4871144,
+    "name": "Alperen Sengun",
+    "team": "HOU",
+    "game_id": "401910128",
+    "p_model": 0.5576,
+    "p": 0.5633,
+    "price": -135,
+    "book": "Hard Rock Bet",
+    "priced": true
+   },
+   {
+    "id": 3155942,
+    "name": "Domantas Sabonis",
+    "team": "SAC",
+    "game_id": "401910127",
+    "p_model": 0.5046,
+    "p": 0.5073,
+    "price": -120,
+    "book": "theScore Bet",
+    "priced": true
+   },
+   {
+    "id": 4017837,
+    "name": "Ivica Zubac",
+    "team": "IND",
+    "game_id": "401910120",
+    "p_model": 0.4716,
+    "p": 0.5203,
+    "price": -143,
+    "book": "betPARX",
+    "priced": true
+   },
    {
     "id": 4065648,
     "name": "Jayson Tatum",
     "team": "BOS",
     "game_id": "401910117",
     "p_model": 0.4715,
-    "p": 0.4715,
-    "price": -110,
-    "book": "FanDuel",
+    "p": 0.4704,
+    "price": 101,
+    "book": "DraftKings",
     "priced": true
    },
    {
@@ -1996,54 +4667,10 @@
     "name": "Luka Doncic",
     "team": "LAL",
     "game_id": "401910129",
-    "p_model": 0.4258,
-    "p": 0.4258,
-    "price": 136,
-    "book": "FanDuel",
-    "priced": true
-   },
-   {
-    "id": 4433136,
-    "name": "Walker Kessler",
-    "team": "LAL",
-    "game_id": "401910129",
-    "p_model": 0.4061,
-    "p": 0.4061,
-    "price": -114,
-    "book": "FanDuel",
-    "priced": true
-   },
-   {
-    "id": 4066261,
-    "name": "Bam Adebayo",
-    "team": "MIA",
-    "game_id": "401910125",
-    "p_model": 0.3796,
-    "p": 0.3796,
-    "price": 128,
-    "book": "DraftKings",
-    "priced": true
-   },
-   {
-    "id": 4433249,
-    "name": "Moussa Diabate",
-    "team": "CHA",
-    "game_id": "401910118",
-    "p_model": 0.3048,
-    "p": 0.3048,
-    "price": 185,
-    "book": "Hard Rock Bet",
-    "priced": true
-   },
-   {
-    "id": 5041939,
-    "name": "Cooper Flagg",
-    "team": "DAL",
-    "game_id": "401910122",
-    "p_model": 0.2945,
-    "p": 0.2945,
-    "price": 148,
-    "book": "betPARX",
+    "p_model": 0.434,
+    "p": 0.3981,
+    "price": 160,
+    "book": "theScore Bet",
     "priced": true
    }
   ],
@@ -2055,21 +4682,24 @@
   },
   "priced_legs": 6,
   "books_with_all_6": [
-   "FanDuel"
+   "DraftKings",
+   "FanDuel",
+   "Hard Rock Bet",
+   "theScore Bet"
   ],
   "formats": {
    "2": {
     "name": "2-pick",
-    "book": "FanDuel",
+    "book": "Hard Rock Bet",
     "bets": 15,
     "stake_each": 2.0,
     "total": 30.0,
-    "exp_profit": -9.93,
-    "roi": -0.3309,
-    "p_profit": 0.2192,
-    "p_lose_all": 0.2624,
+    "exp_profit": -3.09,
+    "roi": -0.103,
+    "p_profit": 0.3639,
+    "p_lose_all": 0.0966,
     "breakeven_hits": 4,
-    "can_profit_at": 3,
+    "can_profit_at": 4,
     "payout_by_hits": {
      "0": [
       0,
@@ -2080,45 +4710,45 @@
       0
      ],
      "2": [
-      7.17,
-      12.93
+      5.21,
+      10.2
      ],
      "3": [
-      22.46,
-      35.37
+      16.45,
+      26.88
      ],
      "4": [
-      48.01,
-      64.86
+      34.68,
+      49.11
      ],
      "5": [
-      85.8,
-      100.45
+      61.9,
+      76.56
      ],
      "6": [
-      142.61,
-      142.61
+      106.8,
+      106.8
      ]
     },
-    "score": 1.0,
+    "score": 3.4,
     "best_price": {
-     "exp_profit": -8.1,
-     "roi": -0.2701,
-     "p_profit": 0.2679
+     "exp_profit": -2.81,
+     "roi": -0.0937,
+     "p_profit": 0.3639
     },
-    "rating": 1
+    "rating": 3
    },
    "3": {
     "name": "3-pick",
-    "book": "FanDuel",
+    "book": "Hard Rock Bet",
     "bets": 20,
     "stake_each": 1.5,
     "total": 30.0,
-    "exp_profit": -13.67,
-    "roi": -0.4558,
-    "p_profit": 0.1508,
-    "p_lose_all": 0.5853,
-    "breakeven_hits": 4,
+    "exp_profit": -4.53,
+    "roi": -0.1509,
+    "p_profit": 0.335,
+    "p_lose_all": 0.3208,
+    "breakeven_hits": 5,
     "can_profit_at": 4,
     "payout_by_hits": {
      "0": [
@@ -2134,43 +4764,43 @@
       0
      ],
      "3": [
-      10.86,
-      21.34
+      6.8,
+      14.02
      ],
      "4": [
-      47.92,
-      74.93
+      29.42,
+      49.12
      ],
      "5": [
-      132.91,
-      167.8
+      81.44,
+      111.35
      ],
      "6": [
-      309.23,
-      309.23
+      199.81,
+      199.81
      ]
     },
-    "score": 1.0,
+    "score": 2.9,
     "best_price": {
-     "exp_profit": -11.35,
-     "roi": -0.3785,
-     "p_profit": 0.1508
+     "exp_profit": -4.13,
+     "roi": -0.1378,
+     "p_profit": 0.335
     },
-    "rating": 1
+    "rating": 3
    }
   },
   "better": "2",
   "same_game": [
    {
-    "game": "LAL at MIN",
+    "game": "WAS at BOS",
     "players": [
-     "Luka Doncic",
-     "Walker Kessler"
+     "Anthony Davis",
+     "Jayson Tatum"
     ]
    }
   ],
   "notes": [
-   "Same-game picks are treated as independent: Luka Doncic, Walker Kessler (LAL at MIN)."
+   "Same-game picks are treated as independent: Anthony Davis, Jayson Tatum (WAS at BOS)."
   ],
   "rules": {
    "stake_total": 30.0,
