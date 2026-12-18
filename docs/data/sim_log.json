@@ -326022,5 +326022,37 @@
   "logged": "2026-12-17T22:20+00:00",
   "status": "pending",
   "units": null
+ },
+ {
+  "date": "2026-12-17",
+  "game_id": "401910132",
+  "player_id": 4397183,
+  "name": "Aaron Wiggins",
+  "team": "ATL",
+  "opp": "DEN",
+  "market": "thr_u2.5",
+  "kind": "bet",
+  "p": 0.4762,
+  "p_model": 0.5495,
+  "p_mkt": 0.4367,
+  "fair": 110,
+  "price": 124,
+  "book": "FanDuel",
+  "prices": {
+   "FanDuel": 124,
+   "DraftKings": 118,
+   "BetRivers": 110,
+   "betPARX": 110,
+   "theScore Bet": 120,
+   "Hard Rock Bet": 115,
+   "BetMGM": 105
+  },
+  "ev": 0.0666,
+  "min": 26.4,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-18T01:36+00:00",
+  "status": "pending",
+  "units": null
  }
 ]
