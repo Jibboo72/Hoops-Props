@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T17:40+00:00",
+ "generated": "2026-12-20T20:46+00:00",
  "games": [
   {
    "id": "401910149",
@@ -382,7 +382,6 @@
    "exp_reb": 10.53,
    "exp_ast": 2.72,
    "env": 1.0,
-   "status": "Day-To-Day",
    "thr_o1.5": {
     "p_model": 0.1095,
     "line": 1.5,
@@ -1223,68 +1222,6 @@
     "line": 2.5,
     "p": 0.5533,
     "fair": -124
-   }
-  },
-  {
-   "id": 3134908,
-   "name": "Jakob Poeltl",
-   "team": "TOR",
-   "opp": "HOU",
-   "pos": "B",
-   "game_id": "401910150",
-   "min": 25.7,
-   "exp_thr": 0.03,
-   "exp_reb": 6.97,
-   "exp_ast": 1.65,
-   "env": 1.0,
-   "status": "Day-To-Day",
-   "thr_o1.5": {
-    "p_model": 0.0004,
-    "line": 1.5,
-    "p": 0.0004,
-    "fair": 9900
-   },
-   "thr_u1.5": {
-    "p_model": 0.9996,
-    "line": 1.5,
-    "p": 0.9996,
-    "fair": -9900
-   },
-   "thr_o2.5": {
-    "p_model": 0.0,
-    "line": 2.5,
-    "p": 0.0,
-    "fair": 9900
-   },
-   "thr_u2.5": {
-    "p_model": 1.0,
-    "line": 2.5,
-    "p": 1.0,
-    "fair": -9900
-   },
-   "reb_o6.5": {
-    "p_model": 0.5137,
-    "line": 6.5,
-    "p": 0.5137,
-    "fair": -106
-   },
-   "reb_u6.5": {
-    "p_model": 0.4863,
-    "line": 6.5,
-    "p": 0.4863,
-    "fair": 106
-   },
-   "ast_o1.5": {
-    "p_model": 0.4777,
-    "line": 1.5,
-    "p": 0.4777,
-    "fair": 109
-   },
-   "ast_u1.5": {
-    "p_model": 0.5223,
-    "line": 1.5,
-    "p": 0.5223,
-    "fair": -109
    }
   },
   {
@@ -2704,7 +2641,6 @@
    "exp_reb": 2.75,
    "exp_ast": 8.26,
    "env": 1.0,
-   "status": "Day-To-Day",
    "thr_o1.5": {
     "p_model": 0.5253,
     "line": 1.5,
@@ -3976,6 +3912,67 @@
    }
   },
   {
+   "id": 4431893,
+   "name": "Jamison Battle",
+   "team": "TOR",
+   "opp": "HOU",
+   "pos": "W",
+   "game_id": "401910150",
+   "min": 18.5,
+   "exp_thr": 1.73,
+   "exp_reb": 3.01,
+   "exp_ast": 0.57,
+   "env": 1.0,
+   "thr_o1.5": {
+    "p_model": 0.4952,
+    "line": 1.5,
+    "p": 0.4952,
+    "fair": 102
+   },
+   "thr_u1.5": {
+    "p_model": 0.5048,
+    "line": 1.5,
+    "p": 0.5048,
+    "fair": -102
+   },
+   "thr_o2.5": {
+    "p_model": 0.2574,
+    "line": 2.5,
+    "p": 0.2574,
+    "fair": 289
+   },
+   "thr_u2.5": {
+    "p_model": 0.7426,
+    "line": 2.5,
+    "p": 0.7426,
+    "fair": -289
+   },
+   "reb_o3.5": {
+    "p_model": 0.3543,
+    "line": 3.5,
+    "p": 0.3543,
+    "fair": 182
+   },
+   "reb_u3.5": {
+    "p_model": 0.6457,
+    "line": 3.5,
+    "p": 0.6457,
+    "fair": -182
+   },
+   "ast_o0.5": {
+    "p_model": 0.4247,
+    "line": 0.5,
+    "p": 0.4247,
+    "fair": 135
+   },
+   "ast_u0.5": {
+    "p_model": 0.5753,
+    "line": 0.5,
+    "p": 0.5753,
+    "fair": -135
+   }
+  },
+  {
    "id": 4432158,
    "name": "Evan Mobley",
    "team": "CLE",
@@ -4109,7 +4106,6 @@
    "exp_reb": 1.7,
    "exp_ast": 5.59,
    "env": 1.0,
-   "status": "Day-To-Day",
    "thr_o1.5": {
     "p_model": 0.222,
     "line": 1.5,
@@ -4401,68 +4397,6 @@
     "line": 1.5,
     "p": 0.5169,
     "fair": -107
-   }
-  },
-  {
-   "id": 4433621,
-   "name": "Jalen Duren",
-   "team": "DET",
-   "opp": "BOS",
-   "pos": "B",
-   "game_id": "401910156",
-   "min": 24.2,
-   "exp_thr": 0.2,
-   "exp_reb": 8.78,
-   "exp_ast": 2.02,
-   "env": 1.0,
-   "status": "Day-To-Day",
-   "thr_o1.5": {
-    "p_model": 0.0188,
-    "line": 1.5,
-    "p": 0.0188,
-    "fair": 5219
-   },
-   "thr_u1.5": {
-    "p_model": 0.9812,
-    "line": 1.5,
-    "p": 0.9812,
-    "fair": -5219
-   },
-   "thr_o2.5": {
-    "p_model": 0.0015,
-    "line": 2.5,
-    "p": 0.0015,
-    "fair": 9900
-   },
-   "thr_u2.5": {
-    "p_model": 0.9985,
-    "line": 2.5,
-    "p": 0.9985,
-    "fair": -9900
-   },
-   "reb_o8.5": {
-    "p_model": 0.4868,
-    "line": 8.5,
-    "p": 0.4868,
-    "fair": 105
-   },
-   "reb_u8.5": {
-    "p_model": 0.5132,
-    "line": 8.5,
-    "p": 0.5132,
-    "fair": -105
-   },
-   "ast_o2.5": {
-    "p_model": 0.3268,
-    "line": 2.5,
-    "p": 0.3268,
-    "fair": 206
-   },
-   "ast_u2.5": {
-    "p_model": 0.6732,
-    "line": 2.5,
-    "p": 0.6732,
-    "fair": -206
    }
   },
   {
@@ -5073,6 +5007,67 @@
     "line": 1.5,
     "p": 0.4782,
     "fair": 109
+   }
+  },
+  {
+   "id": 4684272,
+   "name": "Ja'Kobe Walter",
+   "team": "TOR",
+   "opp": "HOU",
+   "pos": "G",
+   "game_id": "401910150",
+   "min": 29.0,
+   "exp_thr": 1.99,
+   "exp_reb": 3.6,
+   "exp_ast": 1.97,
+   "env": 1.0,
+   "thr_o1.5": {
+    "p_model": 0.5614,
+    "line": 1.5,
+    "p": 0.5614,
+    "fair": -128
+   },
+   "thr_u1.5": {
+    "p_model": 0.4386,
+    "line": 1.5,
+    "p": 0.4386,
+    "fair": 128
+   },
+   "thr_o2.5": {
+    "p_model": 0.3198,
+    "line": 2.5,
+    "p": 0.3198,
+    "fair": 213
+   },
+   "thr_u2.5": {
+    "p_model": 0.6802,
+    "line": 2.5,
+    "p": 0.6802,
+    "fair": -213
+   },
+   "reb_o3.5": {
+    "p_model": 0.4687,
+    "line": 3.5,
+    "p": 0.4687,
+    "fair": 113
+   },
+   "reb_u3.5": {
+    "p_model": 0.5313,
+    "line": 3.5,
+    "p": 0.5313,
+    "fair": -113
+   },
+   "ast_o1.5": {
+    "p_model": 0.5663,
+    "line": 1.5,
+    "p": 0.5663,
+    "fair": -131
+   },
+   "ast_u1.5": {
+    "p_model": 0.4337,
+    "line": 1.5,
+    "p": 0.4337,
+    "fair": 131
    }
   },
   {
@@ -5808,6 +5803,67 @@
    }
   },
   {
+   "id": 4898371,
+   "name": "Maxime Raynaud",
+   "team": "SAC",
+   "opp": "MIA",
+   "pos": "B",
+   "game_id": "401910153",
+   "min": 22.3,
+   "exp_thr": 0.27,
+   "exp_reb": 6.15,
+   "exp_ast": 2.08,
+   "env": 1.0,
+   "thr_o1.5": {
+    "p_model": 0.0328,
+    "line": 1.5,
+    "p": 0.0328,
+    "fair": 2949
+   },
+   "thr_u1.5": {
+    "p_model": 0.9672,
+    "line": 1.5,
+    "p": 0.9672,
+    "fair": -2949
+   },
+   "thr_o2.5": {
+    "p_model": 0.0035,
+    "line": 2.5,
+    "p": 0.0035,
+    "fair": 9900
+   },
+   "thr_u2.5": {
+    "p_model": 0.9965,
+    "line": 2.5,
+    "p": 0.9965,
+    "fair": -9900
+   },
+   "reb_o6.5": {
+    "p_model": 0.4113,
+    "line": 6.5,
+    "p": 0.4113,
+    "fair": 143
+   },
+   "reb_u6.5": {
+    "p_model": 0.5887,
+    "line": 6.5,
+    "p": 0.5887,
+    "fair": -143
+   },
+   "ast_o2.5": {
+    "p_model": 0.3417,
+    "line": 2.5,
+    "p": 0.3417,
+    "fair": 193
+   },
+   "ast_u2.5": {
+    "p_model": 0.6583,
+    "line": 2.5,
+    "p": 0.6583,
+    "fair": -193
+   }
+  },
+  {
    "id": 4903027,
    "name": "Cedric Coward",
    "team": "MEM",
@@ -5866,6 +5922,67 @@
     "line": 3.5,
     "p": 0.573,
     "fair": -134
+   }
+  },
+  {
+   "id": 4997526,
+   "name": "Ousmane Dieng",
+   "team": "MIL",
+   "opp": "GSW",
+   "pos": "W",
+   "game_id": "401910157",
+   "min": 17.9,
+   "exp_thr": 0.96,
+   "exp_reb": 2.84,
+   "exp_ast": 2.74,
+   "env": 1.0,
+   "thr_o1.5": {
+    "p_model": 0.2501,
+    "line": 1.5,
+    "p": 0.2501,
+    "fair": 300
+   },
+   "thr_u1.5": {
+    "p_model": 0.7499,
+    "line": 1.5,
+    "p": 0.7499,
+    "fair": -300
+   },
+   "thr_o2.5": {
+    "p_model": 0.0831,
+    "line": 2.5,
+    "p": 0.0831,
+    "fair": 1103
+   },
+   "thr_u2.5": {
+    "p_model": 0.9169,
+    "line": 2.5,
+    "p": 0.9169,
+    "fair": -1103
+   },
+   "reb_o2.5": {
+    "p_model": 0.519,
+    "line": 2.5,
+    "p": 0.519,
+    "fair": -108
+   },
+   "reb_u2.5": {
+    "p_model": 0.481,
+    "line": 2.5,
+    "p": 0.481,
+    "fair": 108
+   },
+   "ast_o2.5": {
+    "p_model": 0.4978,
+    "line": 2.5,
+    "p": 0.4978,
+    "fair": 101
+   },
+   "ast_u2.5": {
+    "p_model": 0.5022,
+    "line": 2.5,
+    "p": 0.5022,
+    "fair": -101
    }
   },
   {
@@ -6171,6 +6288,67 @@
     "line": 3.5,
     "p": 0.634,
     "fair": -173
+   }
+  },
+  {
+   "id": 5093267,
+   "name": "Collin Murray-Boyles",
+   "team": "TOR",
+   "opp": "HOU",
+   "pos": "W",
+   "game_id": "401910150",
+   "min": 23.2,
+   "exp_thr": 0.46,
+   "exp_reb": 5.01,
+   "exp_ast": 1.83,
+   "env": 1.0,
+   "thr_o1.5": {
+    "p_model": 0.0838,
+    "line": 1.5,
+    "p": 0.0838,
+    "fair": 1093
+   },
+   "thr_u1.5": {
+    "p_model": 0.9162,
+    "line": 1.5,
+    "p": 0.9162,
+    "fair": -1093
+   },
+   "thr_o2.5": {
+    "p_model": 0.0148,
+    "line": 2.5,
+    "p": 0.0148,
+    "fair": 6657
+   },
+   "thr_u2.5": {
+    "p_model": 0.9852,
+    "line": 2.5,
+    "p": 0.9852,
+    "fair": -6657
+   },
+   "reb_o5.5": {
+    "p_model": 0.3834,
+    "line": 5.5,
+    "p": 0.3834,
+    "fair": 161
+   },
+   "reb_u5.5": {
+    "p_model": 0.6166,
+    "line": 5.5,
+    "p": 0.6166,
+    "fair": -161
+   },
+   "ast_o1.5": {
+    "p_model": 0.5289,
+    "line": 1.5,
+    "p": 0.5289,
+    "fair": -112
+   },
+   "ast_u1.5": {
+    "p_model": 0.4711,
+    "line": 1.5,
+    "p": 0.4711,
+    "fair": 112
    }
   },
   {
@@ -7331,9 +7509,70 @@
     "p": 0.4836,
     "fair": 107
    }
+  },
+  {
+   "id": 5254165,
+   "name": "Keaton Wagler",
+   "team": "LAC",
+   "opp": "IND",
+   "pos": "G",
+   "game_id": "401910158",
+   "min": 20.7,
+   "exp_thr": 1.39,
+   "exp_reb": 3.18,
+   "exp_ast": 2.36,
+   "env": 1.0,
+   "thr_o1.5": {
+    "p_model": 0.3944,
+    "line": 1.5,
+    "p": 0.3944,
+    "fair": 154
+   },
+   "thr_u1.5": {
+    "p_model": 0.6056,
+    "line": 1.5,
+    "p": 0.6056,
+    "fair": -154
+   },
+   "thr_o2.5": {
+    "p_model": 0.1752,
+    "line": 2.5,
+    "p": 0.1752,
+    "fair": 471
+   },
+   "thr_u2.5": {
+    "p_model": 0.8248,
+    "line": 2.5,
+    "p": 0.8248,
+    "fair": -471
+   },
+   "reb_o3.5": {
+    "p_model": 0.3876,
+    "line": 3.5,
+    "p": 0.3876,
+    "fair": 158
+   },
+   "reb_u3.5": {
+    "p_model": 0.6124,
+    "line": 3.5,
+    "p": 0.6124,
+    "fair": -158
+   },
+   "ast_o2.5": {
+    "p_model": 0.4101,
+    "line": 2.5,
+    "p": 0.4101,
+    "fair": 144
+   },
+   "ast_u2.5": {
+    "p_model": 0.5899,
+    "line": 2.5,
+    "p": 0.5899,
+    "fair": -144
+   }
   }
  ],
- "odds_status": "Odds from 10 games (double-doubles). 111 odds credits left this month. Credit budget (121 left, 8 days to reset): skipped threes prices. Game lines skipped to save credits.",
+ "odds_status": "Odds from 10 games (double-doubles). 101 odds credits left this month. Credit budget (111 left, 8 days to reset): skipped threes prices. Game lines skipped to save credits.",
  "unmatched": [
   "r j barrett"
  ],
