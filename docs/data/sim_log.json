@@ -346159,7 +346159,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -346183,7 +346183,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -346255,7 +346255,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -346303,7 +346303,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -346327,7 +346327,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -346351,7 +346351,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -346375,7 +346375,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -346423,7 +346423,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -346495,7 +346495,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -346567,7 +346567,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -346759,7 +346759,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -346831,7 +346831,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -346879,7 +346879,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -346951,7 +346951,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -346975,7 +346975,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -347023,7 +347023,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -347095,7 +347095,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347119,7 +347119,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -347143,7 +347143,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347191,7 +347191,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347215,7 +347215,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347263,7 +347263,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -347287,7 +347287,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -347311,7 +347311,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347431,7 +347431,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -347455,7 +347455,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347479,7 +347479,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347575,7 +347575,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347623,7 +347623,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -347647,7 +347647,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347695,7 +347695,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -347767,7 +347767,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347815,7 +347815,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -347839,7 +347839,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -347887,7 +347887,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -348055,7 +348055,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -348079,7 +348079,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -348343,7 +348343,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -348391,7 +348391,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -348415,7 +348415,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -348463,7 +348463,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -348487,7 +348487,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -348535,7 +348535,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -348559,7 +348559,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -348607,7 +348607,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -348631,7 +348631,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -348727,7 +348727,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -348775,7 +348775,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -348871,7 +348871,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -348919,7 +348919,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -349039,7 +349039,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -349087,7 +349087,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -349111,7 +349111,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -349135,7 +349135,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -349207,7 +349207,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -349231,7 +349231,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -349255,7 +349255,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -349303,7 +349303,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -349375,7 +349375,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -349423,7 +349423,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -349543,7 +349543,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -349591,7 +349591,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -349687,7 +349687,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -349711,7 +349711,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -349735,7 +349735,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -349759,7 +349759,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -349783,7 +349783,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -349807,7 +349807,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -349855,7 +349855,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -349879,7 +349879,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350023,7 +350023,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350143,7 +350143,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -350239,7 +350239,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350263,7 +350263,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350287,7 +350287,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350311,7 +350311,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350359,7 +350359,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350407,7 +350407,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350527,7 +350527,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350623,7 +350623,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -350647,7 +350647,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -350671,7 +350671,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350695,7 +350695,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350767,7 +350767,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350791,7 +350791,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -350911,7 +350911,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T05:23+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -351031,7 +351031,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -351079,7 +351079,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -351151,7 +351151,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -351175,7 +351175,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -351223,7 +351223,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -351247,7 +351247,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -351367,7 +351367,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -351439,7 +351439,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -351727,7 +351727,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -351847,7 +351847,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -351919,7 +351919,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -352087,7 +352087,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -352207,7 +352207,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -352303,7 +352303,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -352351,7 +352351,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -352375,7 +352375,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -352423,7 +352423,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -352591,7 +352591,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -352783,7 +352783,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -352903,7 +352903,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -352951,7 +352951,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -352999,7 +352999,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -353023,7 +353023,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -353047,7 +353047,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -353071,7 +353071,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -353119,7 +353119,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -353167,7 +353167,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -353215,7 +353215,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -353431,7 +353431,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -353623,7 +353623,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -353839,7 +353839,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -353983,7 +353983,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -354031,7 +354031,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -354223,7 +354223,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -354247,7 +354247,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -354295,7 +354295,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -354535,7 +354535,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -354583,7 +354583,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -354631,7 +354631,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -354847,7 +354847,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -354967,7 +354967,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -355183,7 +355183,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -355207,7 +355207,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -355255,7 +355255,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -355471,7 +355471,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -355495,7 +355495,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -355687,7 +355687,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -355711,6 +355711,102 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-21T21:38+00:00",
+  "status": "win",
+  "units": null
+ },
+ {
+  "date": "2026-12-21",
+  "game_id": "401910167",
+  "player_id": 3149673,
+  "name": "Pascal Siakam",
+  "team": "IND",
+  "opp": "LAL",
+  "market": "ast_o3.5",
+  "kind": "watch",
+  "p": 0.4322,
+  "p_model": 0.4322,
+  "p_mkt": null,
+  "fair": 131,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 31.7,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-22T02:52+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-21",
+  "game_id": "401910167",
+  "player_id": 4065731,
+  "name": "Jay Huff",
+  "team": "IND",
+  "opp": "LAL",
+  "market": "reb_o2.5",
+  "kind": "watch",
+  "p": 0.5024,
+  "p_model": 0.5024,
+  "p_mkt": null,
+  "fair": -101,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 14.2,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-22T02:52+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-21",
+  "game_id": "401910168",
+  "player_id": 5254165,
+  "name": "Keaton Wagler",
+  "team": "LAC",
+  "opp": "DEN",
+  "market": "reb_u3.5",
+  "kind": "watch",
+  "p": 0.615,
+  "p_model": 0.615,
+  "p_mkt": null,
+  "fair": -160,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 21.6,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-22T02:52+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-21",
+  "game_id": "401910168",
+  "player_id": 3913176,
+  "name": "Brandon Ingram",
+  "team": "LAC",
+  "opp": "DEN",
+  "market": "reb_o4.5",
+  "kind": "watch",
+  "p": 0.5292,
+  "p_model": 0.5292,
+  "p_mkt": null,
+  "fair": -112,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 31.0,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-22T02:52+00:00",
   "status": "pending",
   "units": null
  }
