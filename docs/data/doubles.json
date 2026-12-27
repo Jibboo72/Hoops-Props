@@ -1,14 +1,14 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T18:26+00:00",
+ "generated": "2026-12-27T22:34+00:00",
  "games": [
   {
    "id": "401910195",
    "start": "2026-12-27T20:30Z",
    "away": "OKC",
    "home": "HOU",
-   "total": 219.5,
-   "spread_home": -17.5
+   "total": 216.5,
+   "spread_home": 2.5
   },
   {
    "id": "401910196",
@@ -23,7 +23,7 @@
    "start": "2026-12-27T23:00Z",
    "away": "CHA",
    "home": "MIA",
-   "total": 215.5,
+   "total": 216.5,
    "spread_home": -10.5
   },
   {
@@ -39,7 +39,7 @@
    "start": "2026-12-27T23:00Z",
    "away": "MIL",
    "home": "ORL",
-   "total": 221.5,
+   "total": 222.5,
    "spread_home": -8.5
   },
   {
@@ -47,7 +47,7 @@
    "start": "2026-12-27T23:00Z",
    "away": "UTA",
    "home": "SAC",
-   "total": 235.5,
+   "total": 234.5,
    "spread_home": 2.5
   },
   {
@@ -55,7 +55,7 @@
    "start": "2026-12-28T00:00Z",
    "away": "POR",
    "home": "DET",
-   "total": 217.5,
+   "total": 219.5,
    "spread_home": -1.5
   },
   {
@@ -63,16 +63,16 @@
    "start": "2026-12-28T00:00Z",
    "away": "ATL",
    "home": "SAS",
-   "total": 221.5,
-   "spread_home": -4.5
+   "total": 218.5,
+   "spread_home": -3.5
   },
   {
    "id": "401910203",
    "start": "2026-12-28T01:00Z",
    "away": "IND",
    "home": "DEN",
-   "total": 232.5,
-   "spread_home": -10.5
+   "total": 231.5,
+   "spread_home": -12.5
   },
   {
    "id": "401910204",
@@ -87,7 +87,7 @@
    "start": "2026-12-28T02:00Z",
    "away": "PHI",
    "home": "LAC",
-   "total": 220.5,
+   "total": 219.5,
    "spread_home": 9.5
   },
   {
@@ -95,7 +95,7 @@
    "start": "2026-12-28T02:00Z",
    "away": "MEM",
    "home": "LAL",
-   "total": 220.5,
+   "total": 222.5,
    "spread_home": -2.5
   }
  ],
@@ -108,8 +108,8 @@
    "game_id": "401910203",
    "min": 35.1,
    "status": "",
-   "p_dd": 0.7687,
-   "p_td": 0.3465,
+   "p_dd": 0.7678,
+   "p_td": 0.3449,
    "typ_dd": 0.7718,
    "typ_td": 0.3413,
    "exp_pts": 23.2,
@@ -156,8 +156,8 @@
    "game_id": "401910197",
    "min": 30.4,
    "status": "",
-   "p_dd": 0.5824,
-   "p_td": 0.0379,
+   "p_dd": 0.5834,
+   "p_td": 0.0381,
    "typ_dd": 0.6009,
    "typ_td": 0.0615,
    "exp_pts": 25.7,
@@ -172,13 +172,13 @@
    "game_id": "401910200",
    "min": 30.7,
    "status": "",
-   "p_dd": 0.5782,
-   "p_td": 0.0188,
+   "p_dd": 0.577,
+   "p_td": 0.0187,
    "typ_dd": 0.5896,
    "typ_td": 0.0213,
    "exp_pts": 15.6,
-   "exp_reb": 11.9,
-   "exp_ast": 4.2
+   "exp_reb": 11.8,
+   "exp_ast": 4.1
   },
   {
    "id": 4871144,
@@ -188,11 +188,11 @@
    "game_id": "401910195",
    "min": 32.9,
    "status": "",
-   "p_dd": 0.516,
-   "p_td": 0.1087,
+   "p_dd": 0.5125,
+   "p_td": 0.1064,
    "typ_dd": 0.509,
    "typ_td": 0.1074,
-   "exp_pts": 21.6,
+   "exp_pts": 21.4,
    "exp_reb": 9.0,
    "exp_ast": 7.0
   },
@@ -204,7 +204,7 @@
    "game_id": "401910203",
    "min": 28.0,
    "status": "",
-   "p_dd": 0.4379,
+   "p_dd": 0.4367,
    "p_td": 0.0001,
    "typ_dd": 0.5042,
    "typ_td": 0.0002,
@@ -220,12 +220,12 @@
    "game_id": "401910206",
    "min": 31.1,
    "status": "",
-   "p_dd": 0.409,
+   "p_dd": 0.4116,
    "p_td": 0.0004,
    "typ_dd": 0.4544,
    "typ_td": 0.001,
-   "exp_pts": 12.1,
-   "exp_reb": 10.6,
+   "exp_pts": 12.2,
+   "exp_reb": 10.7,
    "exp_ast": 2.1
   },
   {
@@ -236,12 +236,12 @@
    "game_id": "401910206",
    "min": 35.2,
    "status": "Day-To-Day",
-   "p_dd": 0.3956,
-   "p_td": 0.0667,
+   "p_dd": 0.3976,
+   "p_td": 0.0677,
    "typ_dd": 0.3769,
    "typ_td": 0.0739,
-   "exp_pts": 34.3,
-   "exp_reb": 6.6,
+   "exp_pts": 34.5,
+   "exp_reb": 6.7,
    "exp_ast": 7.7
   },
   {
@@ -252,11 +252,11 @@
    "game_id": "401910201",
    "min": 27.4,
    "status": "",
-   "p_dd": 0.3855,
+   "p_dd": 0.3881,
    "p_td": 0.0001,
    "typ_dd": 0.4532,
    "typ_td": 0.0001,
-   "exp_pts": 11.2,
+   "exp_pts": 11.3,
    "exp_reb": 10.6,
    "exp_ast": 1.9
   },
@@ -277,6 +277,22 @@
    "exp_ast": 3.4
   },
   {
+   "id": 4066261,
+   "name": "Bam Adebayo",
+   "team": "MIA",
+   "opp": "CHA",
+   "game_id": "401910197",
+   "min": 32.3,
+   "status": "",
+   "p_dd": 0.3609,
+   "p_td": 0.0059,
+   "typ_dd": 0.3739,
+   "typ_td": 0.0197,
+   "exp_pts": 17.8,
+   "exp_reb": 8.7,
+   "exp_ast": 3.1
+  },
+  {
    "id": 3032976,
    "name": "Rudy Gobert",
    "team": "MIN",
@@ -293,22 +309,6 @@
    "exp_ast": 2.4
   },
   {
-   "id": 4066261,
-   "name": "Bam Adebayo",
-   "team": "MIA",
-   "opp": "CHA",
-   "game_id": "401910197",
-   "min": 32.3,
-   "status": "",
-   "p_dd": 0.3599,
-   "p_td": 0.0058,
-   "typ_dd": 0.3739,
-   "typ_td": 0.0197,
-   "exp_pts": 17.7,
-   "exp_reb": 8.7,
-   "exp_ast": 3.1
-  },
-  {
    "id": 4683021,
    "name": "Deni Avdija",
    "team": "POR",
@@ -316,11 +316,11 @@
    "game_id": "401910201",
    "min": 34.6,
    "status": "",
-   "p_dd": 0.3365,
-   "p_td": 0.0419,
+   "p_dd": 0.3386,
+   "p_td": 0.0427,
    "typ_dd": 0.3154,
    "typ_td": 0.0174,
-   "exp_pts": 20.3,
+   "exp_pts": 20.4,
    "exp_reb": 7.4,
    "exp_ast": 6.4
   },
@@ -364,29 +364,13 @@
    "game_id": "401910199",
    "min": 25.3,
    "status": "",
-   "p_dd": 0.2809,
+   "p_dd": 0.282,
    "p_td": 0.0,
    "typ_dd": 0.2873,
    "typ_td": 0.0001,
    "exp_pts": 12.8,
    "exp_reb": 8.8,
-   "exp_ast": 1.3
-  },
-  {
-   "id": 1966,
-   "name": "LeBron James",
-   "team": "PHI",
-   "opp": "LAC",
-   "game_id": "401910205",
-   "min": 33.0,
-   "status": "",
-   "p_dd": 0.2688,
-   "p_td": 0.0335,
-   "typ_dd": 0.2578,
-   "typ_td": 0.0439,
-   "exp_pts": 18.9,
-   "exp_reb": 6.3,
-   "exp_ast": 6.5
+   "exp_ast": 1.4
   },
   {
    "id": 4431680,
@@ -396,12 +380,12 @@
    "game_id": "401910202",
    "min": 30.5,
    "status": "",
-   "p_dd": 0.2633,
+   "p_dd": 0.2606,
    "p_td": 0.0007,
    "typ_dd": 0.2428,
    "typ_td": 0.0001,
-   "exp_pts": 17.2,
-   "exp_reb": 8.0,
+   "exp_pts": 17.1,
+   "exp_reb": 7.9,
    "exp_ast": 2.8
   },
   {
@@ -411,12 +395,12 @@
    "opp": "ATL",
    "game_id": "401910202",
    "min": 31.9,
-   "status": "",
-   "p_dd": 0.24,
-   "p_td": 0.0198,
+   "status": "Day-To-Day",
+   "p_dd": 0.2372,
+   "p_td": 0.0192,
    "typ_dd": 0.2119,
    "typ_td": 0.0256,
-   "exp_pts": 16.7,
+   "exp_pts": 16.5,
    "exp_reb": 5.1,
    "exp_ast": 7.3
   },
@@ -428,13 +412,13 @@
    "game_id": "401910202",
    "min": 33.0,
    "status": "",
-   "p_dd": 0.2331,
-   "p_td": 0.0226,
+   "p_dd": 0.2297,
+   "p_td": 0.0217,
    "typ_dd": 0.2359,
    "typ_td": 0.01,
-   "exp_pts": 10.2,
+   "exp_pts": 10.1,
    "exp_reb": 8.2,
-   "exp_ast": 5.9
+   "exp_ast": 5.8
   },
   {
    "id": 4684742,
@@ -444,29 +428,13 @@
    "game_id": "401910201",
    "min": 28.2,
    "status": "",
-   "p_dd": 0.2161,
-   "p_td": 0.0214,
+   "p_dd": 0.2182,
+   "p_td": 0.0218,
    "typ_dd": 0.2172,
    "typ_td": 0.0401,
    "exp_pts": 11.7,
    "exp_reb": 7.6,
    "exp_ast": 5.3
-  },
-  {
-   "id": 4684740,
-   "name": "Amen Thompson",
-   "team": "HOU",
-   "opp": "OKC",
-   "game_id": "401910195",
-   "min": 33.3,
-   "status": "",
-   "p_dd": 0.2118,
-   "p_td": 0.0028,
-   "typ_dd": 0.2214,
-   "typ_td": 0.0001,
-   "exp_pts": 16.4,
-   "exp_reb": 7.1,
-   "exp_ast": 3.7
   },
   {
    "id": 4395712,
@@ -476,13 +444,29 @@
    "game_id": "401910203",
    "min": 32.3,
    "status": "",
-   "p_dd": 0.2111,
+   "p_dd": 0.2102,
    "p_td": 0.0008,
    "typ_dd": 0.2194,
    "typ_td": 0.0002,
    "exp_pts": 13.3,
    "exp_reb": 2.9,
    "exp_ast": 7.6
+  },
+  {
+   "id": 4684740,
+   "name": "Amen Thompson",
+   "team": "HOU",
+   "opp": "OKC",
+   "game_id": "401910195",
+   "min": 33.3,
+   "status": "",
+   "p_dd": 0.2095,
+   "p_td": 0.0027,
+   "typ_dd": 0.2214,
+   "typ_td": 0.0001,
+   "exp_pts": 16.3,
+   "exp_reb": 7.1,
+   "exp_ast": 3.7
   },
   {
    "id": 4278053,
@@ -492,7 +476,7 @@
    "game_id": "401910197",
    "min": 32.0,
    "status": "",
-   "p_dd": 0.2075,
+   "p_dd": 0.2083,
    "p_td": 0.0004,
    "typ_dd": 0.2686,
    "typ_td": 0.0001,
@@ -524,11 +508,11 @@
    "game_id": "401910200",
    "min": 36.1,
    "status": "",
-   "p_dd": 0.204,
-   "p_td": 0.0046,
+   "p_dd": 0.2033,
+   "p_td": 0.0045,
    "typ_dd": 0.1723,
    "typ_td": 0.0021,
-   "exp_pts": 22.0,
+   "exp_pts": 21.9,
    "exp_reb": 3.9,
    "exp_ast": 7.1
   },
@@ -540,8 +524,8 @@
    "game_id": "401910200",
    "min": 33.4,
    "status": "",
-   "p_dd": 0.1941,
-   "p_td": 0.0031,
+   "p_dd": 0.1934,
+   "p_td": 0.003,
    "typ_dd": 0.1662,
    "typ_td": 0.0002,
    "exp_pts": 19.6,
@@ -556,29 +540,13 @@
    "game_id": "401910199",
    "min": 30.8,
    "status": "",
-   "p_dd": 0.1911,
+   "p_dd": 0.1921,
    "p_td": 0.0,
    "typ_dd": 0.1424,
    "typ_td": 0.0001,
    "exp_pts": 11.4,
    "exp_reb": 8.5,
    "exp_ast": 1.7
-  },
-  {
-   "id": 5174983,
-   "name": "Aday Mara",
-   "team": "OKC",
-   "opp": "HOU",
-   "game_id": "401910195",
-   "min": 25.2,
-   "status": "",
-   "p_dd": 0.1907,
-   "p_td": 0.0006,
-   "typ_dd": 0.2053,
-   "typ_td": 0.0022,
-   "exp_pts": 12.1,
-   "exp_reb": 7.6,
-   "exp_ast": 2.4
   },
   {
    "id": 4279888,
@@ -588,13 +556,29 @@
    "game_id": "401910201",
    "min": 30.2,
    "status": "",
-   "p_dd": 0.1878,
+   "p_dd": 0.1889,
    "p_td": 0.0017,
    "typ_dd": 0.2483,
    "typ_td": 0.0006,
-   "exp_pts": 19.9,
-   "exp_reb": 3.5,
+   "exp_pts": 20.0,
+   "exp_reb": 3.6,
    "exp_ast": 6.3
+  },
+  {
+   "id": 5174983,
+   "name": "Aday Mara",
+   "team": "OKC",
+   "opp": "HOU",
+   "game_id": "401910195",
+   "min": 25.2,
+   "status": "",
+   "p_dd": 0.1883,
+   "p_td": 0.0006,
+   "typ_dd": 0.2053,
+   "typ_td": 0.0022,
+   "exp_pts": 12.0,
+   "exp_reb": 7.5,
+   "exp_ast": 2.4
   },
   {
    "id": 4903027,
@@ -604,11 +588,11 @@
    "game_id": "401910206",
    "min": 28.4,
    "status": "",
-   "p_dd": 0.1784,
+   "p_dd": 0.1796,
    "p_td": 0.0011,
    "typ_dd": 0.2153,
    "typ_td": 0.0001,
-   "exp_pts": 17.1,
+   "exp_pts": 17.2,
    "exp_reb": 6.5,
    "exp_ast": 3.3
   },
@@ -668,8 +652,8 @@
    "game_id": "401910203",
    "min": 35.2,
    "status": "",
-   "p_dd": 0.1622,
-   "p_td": 0.0059,
+   "p_dd": 0.1616,
+   "p_td": 0.0058,
    "typ_dd": 0.1373,
    "typ_td": 0.0001,
    "exp_pts": 27.4,
@@ -693,22 +677,6 @@
    "exp_ast": 4.6
   },
   {
-   "id": 4432639,
-   "name": "Jabari Smith Jr.",
-   "team": "HOU",
-   "opp": "OKC",
-   "game_id": "401910195",
-   "min": 31.2,
-   "status": "Day-To-Day",
-   "p_dd": 0.151,
-   "p_td": 0.0,
-   "typ_dd": 0.1735,
-   "typ_td": 0.0001,
-   "exp_pts": 14.0,
-   "exp_reb": 6.6,
-   "exp_ast": 1.9
-  },
-  {
    "id": 5041935,
    "name": "Cameron Boozer",
    "team": "MEM",
@@ -716,11 +684,11 @@
    "game_id": "401910206",
    "min": 27.3,
    "status": "",
-   "p_dd": 0.1502,
-   "p_td": 0.0085,
+   "p_dd": 0.1515,
+   "p_td": 0.0086,
    "typ_dd": 0.1652,
    "typ_td": 0.0283,
-   "exp_pts": 14.0,
+   "exp_pts": 14.1,
    "exp_reb": 6.4,
    "exp_ast": 4.1
   },
@@ -741,20 +709,20 @@
    "exp_ast": 4.8
   },
   {
-   "id": 4396907,
-   "name": "Darius Garland",
-   "team": "LAC",
-   "opp": "PHI",
-   "game_id": "401910205",
-   "min": 29.5,
-   "status": "Day-To-Day",
-   "p_dd": 0.1419,
-   "p_td": 0.0001,
-   "typ_dd": 0.1238,
-   "typ_td": 0.0002,
-   "exp_pts": 17.4,
-   "exp_reb": 2.2,
-   "exp_ast": 6.6
+   "id": 4432639,
+   "name": "Jabari Smith Jr.",
+   "team": "HOU",
+   "opp": "OKC",
+   "game_id": "401910195",
+   "min": 31.2,
+   "status": "",
+   "p_dd": 0.1491,
+   "p_td": 0.0,
+   "typ_dd": 0.1735,
+   "typ_td": 0.0001,
+   "exp_pts": 13.9,
+   "exp_reb": 6.6,
+   "exp_ast": 1.8
   },
   {
    "id": 4600663,
@@ -764,11 +732,11 @@
    "game_id": "401910206",
    "min": 21.6,
    "status": "",
-   "p_dd": 0.1403,
+   "p_dd": 0.1416,
    "p_td": 0.0001,
    "typ_dd": 0.1851,
    "typ_td": 0.0007,
-   "exp_pts": 9.7,
+   "exp_pts": 9.8,
    "exp_reb": 7.2,
    "exp_ast": 1.1
   },
@@ -796,11 +764,11 @@
    "game_id": "401910200",
    "min": 32.8,
    "status": "",
-   "p_dd": 0.1307,
+   "p_dd": 0.1301,
    "p_td": 0.0001,
    "typ_dd": 0.0911,
    "typ_td": 0.0003,
-   "exp_pts": 21.1,
+   "exp_pts": 21.0,
    "exp_reb": 6.5,
    "exp_ast": 2.0
   },
@@ -828,11 +796,11 @@
    "game_id": "401910199",
    "min": 29.5,
    "status": "",
-   "p_dd": 0.1257,
-   "p_td": 0.0076,
+   "p_dd": 0.1263,
+   "p_td": 0.0077,
    "typ_dd": 0.1049,
    "typ_td": 0.0079,
-   "exp_pts": 16.7,
+   "exp_pts": 16.8,
    "exp_reb": 5.2,
    "exp_ast": 5.5
   },
@@ -860,13 +828,13 @@
    "game_id": "401910206",
    "min": 27.5,
    "status": "",
-   "p_dd": 0.1184,
+   "p_dd": 0.1195,
    "p_td": 0.0007,
    "typ_dd": 0.1066,
    "typ_td": 0.0001,
-   "exp_pts": 14.3,
+   "exp_pts": 14.4,
    "exp_reb": 3.2,
-   "exp_ast": 6.3
+   "exp_ast": 6.4
   },
   {
    "id": 3917376,
@@ -876,11 +844,11 @@
    "game_id": "401910205",
    "min": 31.1,
    "status": "",
-   "p_dd": 0.1181,
+   "p_dd": 0.1177,
    "p_td": 0.0049,
    "typ_dd": 0.1695,
    "typ_td": 0.0199,
-   "exp_pts": 20.1,
+   "exp_pts": 20.0,
    "exp_reb": 5.3,
    "exp_ast": 3.6
   },
@@ -892,7 +860,7 @@
    "game_id": "401910199",
    "min": 22.8,
    "status": "",
-   "p_dd": 0.1155,
+   "p_dd": 0.1161,
    "p_td": 0.0001,
    "typ_dd": 0.1441,
    "typ_td": 0.0002,
@@ -908,12 +876,12 @@
    "game_id": "401910200",
    "min": 26.3,
    "status": "",
-   "p_dd": 0.1101,
+   "p_dd": 0.1095,
    "p_td": 0.0,
    "typ_dd": 0.1124,
    "typ_td": 0.0001,
-   "exp_pts": 11.6,
-   "exp_reb": 6.6,
+   "exp_pts": 11.5,
+   "exp_reb": 6.5,
    "exp_ast": 1.4
   },
   {
@@ -940,29 +908,13 @@
    "game_id": "401910206",
    "min": 35.0,
    "status": "",
-   "p_dd": 0.1024,
+   "p_dd": 0.1033,
    "p_td": 0.0028,
    "typ_dd": 0.0949,
    "typ_td": 0.0002,
-   "exp_pts": 23.9,
+   "exp_pts": 24.0,
    "exp_reb": 4.4,
    "exp_ast": 5.3
-  },
-  {
-   "id": 3149673,
-   "name": "Pascal Siakam",
-   "team": "IND",
-   "opp": "DEN",
-   "game_id": "401910203",
-   "min": 32.5,
-   "status": "",
-   "p_dd": 0.1022,
-   "p_td": 0.0011,
-   "typ_dd": 0.1019,
-   "typ_td": 0.0002,
-   "exp_pts": 21.6,
-   "exp_reb": 5.6,
-   "exp_ast": 3.6
   },
   {
    "id": 4898371,
@@ -972,12 +924,12 @@
    "game_id": "401910200",
    "min": 20.8,
    "status": "",
-   "p_dd": 0.0996,
+   "p_dd": 0.0992,
    "p_td": 0.0001,
    "typ_dd": 0.1603,
    "typ_td": 0.0002,
    "exp_pts": 9.8,
-   "exp_reb": 6.0,
+   "exp_reb": 5.9,
    "exp_ast": 2.0
   },
   {
@@ -1020,11 +972,11 @@
    "game_id": "401910195",
    "min": 25.7,
    "status": "",
-   "p_dd": 0.0896,
+   "p_dd": 0.0882,
    "p_td": 0.0,
    "typ_dd": 0.0991,
    "typ_td": 0.0002,
-   "exp_pts": 11.7,
+   "exp_pts": 11.6,
    "exp_reb": 6.0,
    "exp_ast": 1.8
   },
@@ -1036,13 +988,29 @@
    "game_id": "401910202",
    "min": 25.3,
    "status": "",
-   "p_dd": 0.0828,
+   "p_dd": 0.0814,
    "p_td": 0.0001,
    "typ_dd": 0.0765,
    "typ_td": 0.0003,
-   "exp_pts": 11.9,
+   "exp_pts": 11.8,
    "exp_reb": 6.1,
    "exp_ast": 2.3
+  },
+  {
+   "id": 4397140,
+   "name": "Kevin Porter Jr.",
+   "team": "ORL",
+   "opp": "MIL",
+   "game_id": "401910199",
+   "min": 23.4,
+   "status": "",
+   "p_dd": 0.0789,
+   "p_td": 0.0064,
+   "typ_dd": 0.1555,
+   "typ_td": 0.0304,
+   "exp_pts": 12.7,
+   "exp_reb": 3.9,
+   "exp_ast": 4.0
   },
   {
    "id": 3202,
@@ -1052,45 +1020,13 @@
    "game_id": "401910195",
    "min": 33.7,
    "status": "",
-   "p_dd": 0.0796,
-   "p_td": 0.001,
+   "p_dd": 0.0787,
+   "p_td": 0.0009,
    "typ_dd": 0.0955,
    "typ_td": 0.0001,
-   "exp_pts": 22.6,
+   "exp_pts": 22.5,
    "exp_reb": 4.9,
-   "exp_ast": 3.9
-  },
-  {
-   "id": 4397140,
-   "name": "Kevin Porter Jr.",
-   "team": "ORL",
-   "opp": "MIL",
-   "game_id": "401910199",
-   "min": 23.4,
-   "status": "Day-To-Day",
-   "p_dd": 0.0788,
-   "p_td": 0.0064,
-   "typ_dd": 0.1555,
-   "typ_td": 0.0304,
-   "exp_pts": 12.6,
-   "exp_reb": 3.9,
-   "exp_ast": 4.0
-  },
-  {
-   "id": 3908845,
-   "name": "John Collins",
-   "team": "DET",
-   "opp": "POR",
-   "game_id": "401910201",
-   "min": 24.9,
-   "status": "Day-To-Day",
-   "p_dd": 0.0784,
-   "p_td": 0.0,
-   "typ_dd": 0.0962,
-   "typ_td": 0.0001,
-   "exp_pts": 12.6,
-   "exp_reb": 5.6,
-   "exp_ast": 1.2
+   "exp_ast": 3.8
   },
   {
    "id": 3934719,
@@ -1116,11 +1052,11 @@
    "game_id": "401910201",
    "min": 29.5,
    "status": "",
-   "p_dd": 0.073,
+   "p_dd": 0.0738,
    "p_td": 0.0012,
    "typ_dd": 0.0919,
    "typ_td": 0.0002,
-   "exp_pts": 13.5,
+   "exp_pts": 13.6,
    "exp_reb": 4.2,
    "exp_ast": 4.9
   },
@@ -1132,11 +1068,11 @@
    "game_id": "401910205",
    "min": 35.3,
    "status": "",
-   "p_dd": 0.0723,
+   "p_dd": 0.072,
    "p_td": 0.0006,
    "typ_dd": 0.0793,
    "typ_td": 0.0001,
-   "exp_pts": 24.0,
+   "exp_pts": 23.9,
    "exp_reb": 3.5,
    "exp_ast": 5.0
   },
@@ -1148,11 +1084,11 @@
    "game_id": "401910205",
    "min": 34.4,
    "status": "",
-   "p_dd": 0.0703,
-   "p_td": 0.0019,
+   "p_dd": 0.0699,
+   "p_td": 0.0018,
    "typ_dd": 0.0568,
    "typ_td": 0.0001,
-   "exp_pts": 13.2,
+   "exp_pts": 13.1,
    "exp_reb": 5.3,
    "exp_ast": 4.3
   },
@@ -1205,54 +1141,6 @@
    "exp_ast": 0.8
   },
   {
-   "id": 5037871,
-   "name": "Dylan Harper",
-   "team": "SAS",
-   "opp": "ATL",
-   "game_id": "401910202",
-   "min": 29.5,
-   "status": "",
-   "p_dd": 0.0609,
-   "p_td": 0.0023,
-   "typ_dd": 0.0233,
-   "typ_td": 0.0001,
-   "exp_pts": 17.2,
-   "exp_reb": 4.8,
-   "exp_ast": 4.8
-  },
-  {
-   "id": 4592479,
-   "name": "Julian Champagnie",
-   "team": "SAS",
-   "opp": "ATL",
-   "game_id": "401910202",
-   "min": 29.9,
-   "status": "",
-   "p_dd": 0.0608,
-   "p_td": 0.0,
-   "typ_dd": 0.0495,
-   "typ_td": 0.0001,
-   "exp_pts": 11.7,
-   "exp_reb": 5.7,
-   "exp_ast": 1.8
-  },
-  {
-   "id": 3064290,
-   "name": "Aaron Gordon",
-   "team": "LAC",
-   "opp": "PHI",
-   "game_id": "401910205",
-   "min": 27.3,
-   "status": "",
-   "p_dd": 0.0602,
-   "p_td": 0.0001,
-   "typ_dd": 0.068,
-   "typ_td": 0.0003,
-   "exp_pts": 12.2,
-   "exp_reb": 5.3,
-   "exp_ast": 2.5
-  },
-  {
    "id": 3975,
    "name": "Stephen Curry",
    "team": "GSW",
@@ -1267,6 +1155,54 @@
    "exp_pts": 28.5,
    "exp_reb": 4.2,
    "exp_ast": 4.4
+  },
+  {
+   "id": 3064290,
+   "name": "Aaron Gordon",
+   "team": "LAC",
+   "opp": "PHI",
+   "game_id": "401910205",
+   "min": 27.3,
+   "status": "",
+   "p_dd": 0.0599,
+   "p_td": 0.0001,
+   "typ_dd": 0.068,
+   "typ_td": 0.0003,
+   "exp_pts": 12.1,
+   "exp_reb": 5.3,
+   "exp_ast": 2.5
+  },
+  {
+   "id": 5037871,
+   "name": "Dylan Harper",
+   "team": "SAS",
+   "opp": "ATL",
+   "game_id": "401910202",
+   "min": 29.5,
+   "status": "",
+   "p_dd": 0.0597,
+   "p_td": 0.0022,
+   "typ_dd": 0.0233,
+   "typ_td": 0.0001,
+   "exp_pts": 17.1,
+   "exp_reb": 4.8,
+   "exp_ast": 4.8
+  },
+  {
+   "id": 4592479,
+   "name": "Julian Champagnie",
+   "team": "SAS",
+   "opp": "ATL",
+   "game_id": "401910202",
+   "min": 29.9,
+   "status": "",
+   "p_dd": 0.0596,
+   "p_td": 0.0,
+   "typ_dd": 0.0495,
+   "typ_td": 0.0001,
+   "exp_pts": 11.6,
+   "exp_reb": 5.7,
+   "exp_ast": 1.8
   },
   {
    "id": 6585,
@@ -1292,7 +1228,7 @@
    "game_id": "401910199",
    "min": 31.1,
    "status": "",
-   "p_dd": 0.0569,
+   "p_dd": 0.0573,
    "p_td": 0.0018,
    "typ_dd": 0.0366,
    "typ_td": 0.0002,
@@ -1308,13 +1244,29 @@
    "game_id": "401910197",
    "min": 31.5,
    "status": "",
-   "p_dd": 0.0549,
+   "p_dd": 0.0552,
    "p_td": 0.0004,
    "typ_dd": 0.0617,
    "typ_td": 0.0002,
-   "exp_pts": 19.2,
+   "exp_pts": 19.3,
    "exp_reb": 4.7,
    "exp_ast": 3.4
+  },
+  {
+   "id": 4278562,
+   "name": "Paul Reed",
+   "team": "DET",
+   "opp": "POR",
+   "game_id": "401910201",
+   "min": 19.4,
+   "status": "",
+   "p_dd": 0.0542,
+   "p_td": 0.0,
+   "typ_dd": 0.0658,
+   "typ_td": 0.0002,
+   "exp_pts": 9.0,
+   "exp_reb": 5.8,
+   "exp_ast": 1.7
   },
   {
    "id": 4395725,
@@ -1324,11 +1276,11 @@
    "game_id": "401910199",
    "min": 31.3,
    "status": "",
-   "p_dd": 0.0538,
+   "p_dd": 0.0541,
    "p_td": 0.0006,
    "typ_dd": 0.0693,
    "typ_td": 0.0003,
-   "exp_pts": 18.6,
+   "exp_pts": 18.7,
    "exp_reb": 4.0,
    "exp_ast": 4.2
   },
@@ -1340,29 +1292,13 @@
    "game_id": "401910199",
    "min": 27.5,
    "status": "",
-   "p_dd": 0.0538,
+   "p_dd": 0.0541,
    "p_td": 0.0006,
    "typ_dd": 0.0662,
    "typ_td": 0.002,
    "exp_pts": 12.4,
    "exp_reb": 5.0,
    "exp_ast": 3.0
-  },
-  {
-   "id": 4278562,
-   "name": "Paul Reed",
-   "team": "DET",
-   "opp": "POR",
-   "game_id": "401910201",
-   "min": 19.4,
-   "status": "",
-   "p_dd": 0.0536,
-   "p_td": 0.0,
-   "typ_dd": 0.0658,
-   "typ_td": 0.0002,
-   "exp_pts": 9.0,
-   "exp_reb": 5.8,
-   "exp_ast": 1.7
   },
   {
    "id": 4066648,
@@ -1372,11 +1308,11 @@
    "game_id": "401910203",
    "min": 28.6,
    "status": "Day-To-Day",
-   "p_dd": 0.0533,
+   "p_dd": 0.0531,
    "p_td": 0.0,
    "typ_dd": 0.0527,
    "typ_td": 0.0002,
-   "exp_pts": 13.3,
+   "exp_pts": 13.2,
    "exp_reb": 5.2,
    "exp_ast": 1.3
   },
@@ -1388,7 +1324,7 @@
    "game_id": "401910199",
    "min": 29.1,
    "status": "",
-   "p_dd": 0.052,
+   "p_dd": 0.0523,
    "p_td": 0.0013,
    "typ_dd": 0.0322,
    "typ_td": 0.0001,
@@ -1404,7 +1340,7 @@
    "game_id": "401910200",
    "min": 24.6,
    "status": "",
-   "p_dd": 0.0518,
+   "p_dd": 0.0516,
    "p_td": 0.0001,
    "typ_dd": 0.0756,
    "typ_td": 0.0003,
@@ -1429,22 +1365,6 @@
    "exp_ast": 2.0
   },
   {
-   "id": 4066211,
-   "name": "Robert Williams III",
-   "team": "POR",
-   "opp": "DET",
-   "game_id": "401910201",
-   "min": 16.5,
-   "status": "",
-   "p_dd": 0.0473,
-   "p_td": 0.0,
-   "typ_dd": 0.0817,
-   "typ_td": 0.0002,
-   "exp_pts": 6.2,
-   "exp_reb": 6.6,
-   "exp_ast": 0.9
-  },
-  {
    "id": 4397002,
    "name": "Ayo Dosunmu",
    "team": "MIN",
@@ -1461,22 +1381,6 @@
    "exp_ast": 3.6
   },
   {
-   "id": 5149077,
-   "name": "Kingston Flemings",
-   "team": "ATL",
-   "opp": "SAS",
-   "game_id": "401910202",
-   "min": 28.2,
-   "status": "",
-   "p_dd": 0.0457,
-   "p_td": 0.0008,
-   "typ_dd": 0.0531,
-   "typ_td": 0.0022,
-   "exp_pts": 11.3,
-   "exp_reb": 3.6,
-   "exp_ast": 4.9
-  },
-  {
    "id": 4684793,
    "name": "Kyle Filipowski",
    "team": "UTA",
@@ -1484,13 +1388,29 @@
    "game_id": "401910200",
    "min": 14.2,
    "status": "",
-   "p_dd": 0.0452,
+   "p_dd": 0.0451,
    "p_td": 0.0,
    "typ_dd": 0.1065,
    "typ_td": 0.0002,
    "exp_pts": 6.5,
    "exp_reb": 4.2,
    "exp_ast": 1.3
+  },
+  {
+   "id": 5149077,
+   "name": "Kingston Flemings",
+   "team": "ATL",
+   "opp": "SAS",
+   "game_id": "401910202",
+   "min": 28.2,
+   "status": "",
+   "p_dd": 0.045,
+   "p_td": 0.0008,
+   "typ_dd": 0.0531,
+   "typ_td": 0.0022,
+   "exp_pts": 11.2,
+   "exp_reb": 3.6,
+   "exp_ast": 4.9
   },
   {
    "id": 4873138,
@@ -1500,29 +1420,13 @@
    "game_id": "401910200",
    "min": 30.3,
    "status": "",
-   "p_dd": 0.0451,
+   "p_dd": 0.0449,
    "p_td": 0.0,
    "typ_dd": 0.0453,
    "typ_td": 0.0001,
    "exp_pts": 15.9,
    "exp_reb": 4.8,
    "exp_ast": 1.9
-  },
-  {
-   "id": 4397077,
-   "name": "Jaxson Hayes",
-   "team": "UTA",
-   "opp": "SAC",
-   "game_id": "401910200",
-   "min": 21.5,
-   "status": "",
-   "p_dd": 0.0436,
-   "p_td": 0.0,
-   "typ_dd": 0.0497,
-   "typ_td": 0.0002,
-   "exp_pts": 9.1,
-   "exp_reb": 5.6,
-   "exp_ast": 1.5
   },
   {
    "id": 3064482,
@@ -1532,13 +1436,29 @@
    "game_id": "401910197",
    "min": 19.5,
    "status": "",
-   "p_dd": 0.0433,
+   "p_dd": 0.0435,
    "p_td": 0.0,
    "typ_dd": 0.0815,
    "typ_td": 0.0001,
    "exp_pts": 7.5,
    "exp_reb": 5.2,
    "exp_ast": 1.2
+  },
+  {
+   "id": 4397077,
+   "name": "Jaxson Hayes",
+   "team": "UTA",
+   "opp": "SAC",
+   "game_id": "401910200",
+   "min": 21.5,
+   "status": "",
+   "p_dd": 0.0433,
+   "p_td": 0.0,
+   "typ_dd": 0.0497,
+   "typ_td": 0.0002,
+   "exp_pts": 9.1,
+   "exp_reb": 5.6,
+   "exp_ast": 1.5
   },
   {
    "id": 5107199,
@@ -1548,11 +1468,11 @@
    "game_id": "401910201",
    "min": 29.0,
    "status": "",
-   "p_dd": 0.0417,
+   "p_dd": 0.0422,
    "p_td": 0.0003,
    "typ_dd": 0.0367,
    "typ_td": 0.0001,
-   "exp_pts": 14.2,
+   "exp_pts": 14.3,
    "exp_reb": 3.3,
    "exp_ast": 4.8
   },
@@ -1580,7 +1500,7 @@
    "game_id": "401910200",
    "min": 18.1,
    "status": "",
-   "p_dd": 0.0393,
+   "p_dd": 0.0392,
    "p_td": 0.0001,
    "typ_dd": 0.079,
    "typ_td": 0.0002,
@@ -1612,12 +1532,12 @@
    "game_id": "401910202",
    "min": 18.5,
    "status": "",
-   "p_dd": 0.0387,
+   "p_dd": 0.0383,
    "p_td": 0.0,
    "typ_dd": 0.0693,
    "typ_td": 0.0002,
-   "exp_pts": 7.6,
-   "exp_reb": 5.2,
+   "exp_pts": 7.5,
+   "exp_reb": 5.1,
    "exp_ast": 1.7
   },
   {
@@ -1628,29 +1548,13 @@
    "game_id": "401910195",
    "min": 29.2,
    "status": "",
-   "p_dd": 0.0362,
+   "p_dd": 0.0355,
    "p_td": 0.0007,
    "typ_dd": 0.0321,
    "typ_td": 0.0023,
-   "exp_pts": 11.6,
+   "exp_pts": 11.5,
    "exp_reb": 3.2,
    "exp_ast": 4.9
-  },
-  {
-   "id": 3913176,
-   "name": "Brandon Ingram",
-   "team": "LAC",
-   "opp": "PHI",
-   "game_id": "401910205",
-   "min": 30.0,
-   "status": "",
-   "p_dd": 0.0343,
-   "p_td": 0.0004,
-   "typ_dd": 0.0169,
-   "typ_td": 0.0002,
-   "exp_pts": 16.7,
-   "exp_reb": 4.6,
-   "exp_ast": 3.5
   },
   {
    "id": 3448,
@@ -1660,7 +1564,7 @@
    "game_id": "401910205",
    "min": 22.8,
    "status": "",
-   "p_dd": 0.0339,
+   "p_dd": 0.0337,
    "p_td": 0.0,
    "typ_dd": 0.0468,
    "typ_td": 0.0001,
@@ -1692,29 +1596,13 @@
    "game_id": "401910201",
    "min": 33.8,
    "status": "",
-   "p_dd": 0.0324,
+   "p_dd": 0.0329,
    "p_td": 0.0,
    "typ_dd": 0.0152,
    "typ_td": 0.0001,
-   "exp_pts": 15.0,
+   "exp_pts": 15.1,
    "exp_reb": 4.9,
    "exp_ast": 1.7
-  },
-  {
-   "id": 4065732,
-   "name": "De'Andre Hunter",
-   "team": "SAC",
-   "opp": "UTA",
-   "game_id": "401910200",
-   "min": 31.2,
-   "status": "",
-   "p_dd": 0.0301,
-   "p_td": 0.0001,
-   "typ_dd": 0.0243,
-   "typ_td": 0.0002,
-   "exp_pts": 14.5,
-   "exp_reb": 4.6,
-   "exp_ast": 2.1
   },
   {
    "id": 4576060,
@@ -1724,13 +1612,29 @@
    "game_id": "401910197",
    "min": 21.3,
    "status": "",
-   "p_dd": 0.0298,
+   "p_dd": 0.03,
    "p_td": 0.0,
    "typ_dd": 0.0389,
    "typ_td": 0.0001,
    "exp_pts": 6.7,
    "exp_reb": 6.1,
    "exp_ast": 1.6
+  },
+  {
+   "id": 4065732,
+   "name": "De'Andre Hunter",
+   "team": "SAC",
+   "opp": "UTA",
+   "game_id": "401910200",
+   "min": 31.2,
+   "status": "",
+   "p_dd": 0.0299,
+   "p_td": 0.0001,
+   "typ_dd": 0.0243,
+   "typ_td": 0.0002,
+   "exp_pts": 14.5,
+   "exp_reb": 4.6,
+   "exp_ast": 2.1
   },
   {
    "id": 4066399,
@@ -1762,7 +1666,7 @@
    "typ_td": 0.0013,
    "exp_pts": 9.4,
    "exp_reb": 2.1,
-   "exp_ast": 1.3
+   "exp_ast": 1.4
   },
   {
    "id": 3136196,
@@ -1788,7 +1692,7 @@
    "game_id": "401910195",
    "min": 17.0,
    "status": "",
-   "p_dd": 0.0281,
+   "p_dd": 0.0279,
    "p_td": 0.0001,
    "typ_dd": 0.0568,
    "typ_td": 0.0004,
@@ -1820,7 +1724,7 @@
    "game_id": "401910205",
    "min": 25.5,
    "status": "",
-   "p_dd": 0.027,
+   "p_dd": 0.0268,
    "p_td": 0.0002,
    "typ_dd": 0.0324,
    "typ_td": 0.0007,
@@ -1836,11 +1740,11 @@
    "game_id": "401910203",
    "min": 27.9,
    "status": "",
-   "p_dd": 0.0261,
+   "p_dd": 0.026,
    "p_td": 0.0,
    "typ_dd": 0.0398,
    "typ_td": 0.0002,
-   "exp_pts": 12.6,
+   "exp_pts": 12.5,
    "exp_reb": 4.1,
    "exp_ast": 1.1
   },
@@ -1852,7 +1756,7 @@
    "game_id": "401910200",
    "min": 13.3,
    "status": "",
-   "p_dd": 0.0254,
+   "p_dd": 0.0253,
    "p_td": 0.0001,
    "typ_dd": 0.0608,
    "typ_td": 0.0003,
@@ -1867,13 +1771,13 @@
    "opp": "PHI",
    "game_id": "401910205",
    "min": 17.2,
-   "status": "",
+   "status": "Day-To-Day",
    "p_dd": 0.0242,
    "p_td": 0.0005,
    "typ_dd": 0.0556,
    "typ_td": 0.0023,
    "exp_pts": 7.1,
-   "exp_reb": 3.8,
+   "exp_reb": 3.7,
    "exp_ast": 1.7
   },
   {
@@ -1932,12 +1836,28 @@
    "game_id": "401910200",
    "min": 22.0,
    "status": "",
-   "p_dd": 0.0208,
+   "p_dd": 0.0207,
    "p_td": 0.0,
    "typ_dd": 0.0402,
    "typ_td": 0.0001,
    "exp_pts": 12.5,
    "exp_reb": 3.6,
+   "exp_ast": 1.7
+  },
+  {
+   "id": 4702382,
+   "name": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "MIL",
+   "game_id": "401910199",
+   "min": 30.3,
+   "status": "",
+   "p_dd": 0.0201,
+   "p_td": 0.0,
+   "typ_dd": 0.0227,
+   "typ_td": 0.0001,
+   "exp_pts": 13.1,
+   "exp_reb": 4.1,
    "exp_ast": 1.7
   },
   {
@@ -1948,29 +1868,13 @@
    "game_id": "401910203",
    "min": 15.4,
    "status": "",
-   "p_dd": 0.0201,
+   "p_dd": 0.02,
    "p_td": 0.0,
    "typ_dd": 0.0399,
    "typ_td": 0.0002,
-   "exp_pts": 7.5,
+   "exp_pts": 7.4,
    "exp_reb": 4.2,
    "exp_ast": 0.8
-  },
-  {
-   "id": 4702382,
-   "name": "Tristan da Silva",
-   "team": "ORL",
-   "opp": "MIL",
-   "game_id": "401910199",
-   "min": 30.3,
-   "status": "",
-   "p_dd": 0.02,
-   "p_td": 0.0,
-   "typ_dd": 0.0227,
-   "typ_td": 0.0001,
-   "exp_pts": 13.0,
-   "exp_reb": 4.1,
-   "exp_ast": 1.7
   },
   {
    "id": 4277922,
@@ -1996,7 +1900,7 @@
    "game_id": "401910197",
    "min": 24.1,
    "status": "",
-   "p_dd": 0.0191,
+   "p_dd": 0.0192,
    "p_td": 0.0001,
    "typ_dd": 0.023,
    "typ_td": 0.0002,
@@ -2044,11 +1948,11 @@
    "game_id": "401910199",
    "min": 34.4,
    "status": "",
-   "p_dd": 0.018,
+   "p_dd": 0.0182,
    "p_td": 0.0002,
    "typ_dd": 0.0064,
    "typ_td": 0.0001,
-   "exp_pts": 21.7,
+   "exp_pts": 21.8,
    "exp_reb": 3.8,
    "exp_ast": 3.6
   },
@@ -2064,7 +1968,7 @@
    "p_td": 0.0006,
    "typ_dd": 0.0425,
    "typ_td": 0.003,
-   "exp_pts": 3.3,
+   "exp_pts": 3.2,
    "exp_reb": 1.7,
    "exp_ast": 1.1
   },
@@ -2082,7 +1986,7 @@
    "typ_td": 0.003,
    "exp_pts": 7.5,
    "exp_reb": 1.3,
-   "exp_ast": 1.1
+   "exp_ast": 1.2
   },
   {
    "id": 3936099,
@@ -2092,29 +1996,13 @@
    "game_id": "401910203",
    "min": 25.9,
    "status": "",
-   "p_dd": 0.0165,
+   "p_dd": 0.0164,
    "p_td": 0.0,
    "typ_dd": 0.0103,
    "typ_td": 0.0002,
-   "exp_pts": 10.9,
+   "exp_pts": 10.8,
    "exp_reb": 4.5,
    "exp_ast": 1.1
-  },
-  {
-   "id": 4278039,
-   "name": "Nickeil Alexander-Walker",
-   "team": "ATL",
-   "opp": "SAS",
-   "game_id": "401910202",
-   "min": 32.5,
-   "status": "",
-   "p_dd": 0.0162,
-   "p_td": 0.0001,
-   "typ_dd": 0.0114,
-   "typ_td": 0.0001,
-   "exp_pts": 20.7,
-   "exp_reb": 3.7,
-   "exp_ast": 3.3
   },
   {
    "id": 4433629,
@@ -2144,9 +2032,25 @@
    "p_td": 0.0,
    "typ_dd": 0.0362,
    "typ_td": 0.0002,
-   "exp_pts": 8.8,
+   "exp_pts": 8.9,
    "exp_reb": 3.2,
    "exp_ast": 0.8
+  },
+  {
+   "id": 4278039,
+   "name": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "opp": "SAS",
+   "game_id": "401910202",
+   "min": 32.5,
+   "status": "",
+   "p_dd": 0.0159,
+   "p_td": 0.0001,
+   "typ_dd": 0.0114,
+   "typ_td": 0.0001,
+   "exp_pts": 20.6,
+   "exp_reb": 3.7,
+   "exp_ast": 3.3
   },
   {
    "id": 5106262,
@@ -2156,28 +2060,12 @@
    "game_id": "401910202",
    "min": 16.8,
    "status": "",
-   "p_dd": 0.016,
+   "p_dd": 0.0159,
    "p_td": 0.0005,
    "typ_dd": 0.0328,
    "typ_td": 0.0023,
-   "exp_pts": 7.6,
+   "exp_pts": 7.5,
    "exp_reb": 3.9,
-   "exp_ast": 1.3
-  },
-  {
-   "id": 3064560,
-   "name": "Luke Kornet",
-   "team": "SAS",
-   "opp": "ATL",
-   "game_id": "401910202",
-   "min": 15.6,
-   "status": "",
-   "p_dd": 0.0158,
-   "p_td": 0.0,
-   "typ_dd": 0.0382,
-   "typ_td": 0.0001,
-   "exp_pts": 4.3,
-   "exp_reb": 4.3,
    "exp_ast": 1.3
   },
   {
@@ -2197,14 +2085,30 @@
    "exp_ast": 0.7
   },
   {
+   "id": 3064560,
+   "name": "Luke Kornet",
+   "team": "SAS",
+   "opp": "ATL",
+   "game_id": "401910202",
+   "min": 15.6,
+   "status": "",
+   "p_dd": 0.0157,
+   "p_td": 0.0,
+   "typ_dd": 0.0382,
+   "typ_td": 0.0001,
+   "exp_pts": 4.2,
+   "exp_reb": 4.3,
+   "exp_ast": 1.2
+  },
+  {
    "id": 2530530,
    "name": "T.J. McConnell",
    "team": "IND",
    "opp": "DEN",
    "game_id": "401910203",
    "min": 16.5,
-   "status": "",
-   "p_dd": 0.0157,
+   "status": "Day-To-Day",
+   "p_dd": 0.0155,
    "p_td": 0.0001,
    "typ_dd": 0.0121,
    "typ_td": 0.0002,
@@ -2220,12 +2124,12 @@
    "game_id": "401910206",
    "min": 27.2,
    "status": "",
-   "p_dd": 0.0151,
+   "p_dd": 0.0152,
    "p_td": 0.0,
    "typ_dd": 0.0263,
    "typ_td": 0.0001,
    "exp_pts": 7.7,
-   "exp_reb": 4.2,
+   "exp_reb": 4.3,
    "exp_ast": 1.8
   },
   {
@@ -2261,22 +2165,6 @@
    "exp_ast": 2.4
   },
   {
-   "id": 4395630,
-   "name": "Devin Vassell",
-   "team": "SAS",
-   "opp": "ATL",
-   "game_id": "401910202",
-   "min": 31.7,
-   "status": "",
-   "p_dd": 0.0146,
-   "p_td": 0.0001,
-   "typ_dd": 0.0073,
-   "typ_td": 0.0001,
-   "exp_pts": 13.1,
-   "exp_reb": 4.1,
-   "exp_ast": 2.9
-  },
-  {
    "id": 4601025,
    "name": "Pelle Larsson",
    "team": "MIA",
@@ -2293,22 +2181,6 @@
    "exp_ast": 2.8
   },
   {
-   "id": 4397882,
-   "name": "Tolu Smith",
-   "team": "DET",
-   "opp": "POR",
-   "game_id": "401910201",
-   "min": 12.6,
-   "status": "",
-   "p_dd": 0.0144,
-   "p_td": 0.0001,
-   "typ_dd": 0.0349,
-   "typ_td": 0.0007,
-   "exp_pts": 4.2,
-   "exp_reb": 4.4,
-   "exp_ast": 0.9
-  },
-  {
    "id": 5164559,
    "name": "Nate Ament",
    "team": "MIL",
@@ -2323,6 +2195,22 @@
    "exp_pts": 8.2,
    "exp_reb": 3.4,
    "exp_ast": 1.2
+  },
+  {
+   "id": 4395630,
+   "name": "Devin Vassell",
+   "team": "SAS",
+   "opp": "ATL",
+   "game_id": "401910202",
+   "min": 31.7,
+   "status": "",
+   "p_dd": 0.0142,
+   "p_td": 0.0001,
+   "typ_dd": 0.0073,
+   "typ_td": 0.0001,
+   "exp_pts": 13.0,
+   "exp_reb": 4.1,
+   "exp_ast": 2.9
   },
   {
    "id": 4683934,
@@ -2348,7 +2236,7 @@
    "game_id": "401910206",
    "min": 19.4,
    "status": "",
-   "p_dd": 0.0135,
+   "p_dd": 0.0137,
    "p_td": 0.0,
    "typ_dd": 0.0159,
    "typ_td": 0.0002,
@@ -2380,13 +2268,13 @@
    "game_id": "401910206",
    "min": 18.3,
    "status": "",
-   "p_dd": 0.013,
+   "p_dd": 0.0131,
    "p_td": 0.0001,
    "typ_dd": 0.0258,
    "typ_td": 0.0003,
    "exp_pts": 7.6,
    "exp_reb": 2.7,
-   "exp_ast": 3.7
+   "exp_ast": 3.8
   },
   {
    "id": 5023693,
@@ -2428,7 +2316,7 @@
    "game_id": "401910201",
    "min": 25.6,
    "status": "",
-   "p_dd": 0.0125,
+   "p_dd": 0.0126,
    "p_td": 0.0,
    "typ_dd": 0.0274,
    "typ_td": 0.0002,
@@ -2485,22 +2373,6 @@
    "exp_ast": 2.4
   },
   {
-   "id": 4431767,
-   "name": "Christian Braun",
-   "team": "DEN",
-   "opp": "IND",
-   "game_id": "401910203",
-   "min": 30.3,
-   "status": "",
-   "p_dd": 0.0118,
-   "p_td": 0.0001,
-   "typ_dd": 0.0031,
-   "typ_td": 0.0002,
-   "exp_pts": 11.1,
-   "exp_reb": 4.3,
-   "exp_ast": 2.5
-  },
-  {
    "id": 5106058,
    "name": "Emanuel Sharp",
    "team": "SAC",
@@ -2533,20 +2405,20 @@
    "exp_ast": 1.7
   },
   {
-   "id": 4280151,
-   "name": "Corey Kispert",
-   "team": "ATL",
-   "opp": "SAS",
-   "game_id": "401910202",
-   "min": 19.8,
+   "id": 4431767,
+   "name": "Christian Braun",
+   "team": "DEN",
+   "opp": "IND",
+   "game_id": "401910203",
+   "min": 30.3,
    "status": "",
    "p_dd": 0.0117,
-   "p_td": 0.0,
-   "typ_dd": 0.0259,
+   "p_td": 0.0001,
+   "typ_dd": 0.0031,
    "typ_td": 0.0002,
-   "exp_pts": 9.7,
-   "exp_reb": 3.0,
-   "exp_ast": 1.6
+   "exp_pts": 11.0,
+   "exp_reb": 4.3,
+   "exp_ast": 2.5
   },
   {
    "id": 2990969,
@@ -2571,12 +2443,12 @@
    "opp": "DEN",
    "game_id": "401910203",
    "min": 14.5,
-   "status": "",
-   "p_dd": 0.0116,
+   "status": "Day-To-Day",
+   "p_dd": 0.0115,
    "p_td": 0.0001,
    "typ_dd": 0.0284,
    "typ_td": 0.0005,
-   "exp_pts": 5.0,
+   "exp_pts": 4.9,
    "exp_reb": 3.2,
    "exp_ast": 0.9
   },
@@ -2592,7 +2464,7 @@
    "p_td": 0.0004,
    "typ_dd": 0.0283,
    "typ_td": 0.002,
-   "exp_pts": 8.1,
+   "exp_pts": 8.0,
    "exp_reb": 2.3,
    "exp_ast": 2.0
   },
@@ -2608,8 +2480,8 @@
    "p_td": 0.0,
    "typ_dd": 0.0285,
    "typ_td": 0.0001,
-   "exp_pts": 5.2,
-   "exp_reb": 2.1,
+   "exp_pts": 5.3,
+   "exp_reb": 2.2,
    "exp_ast": 0.4
   },
   {
@@ -2625,7 +2497,7 @@
    "typ_dd": 0.0246,
    "typ_td": 0.0002,
    "exp_pts": 10.0,
-   "exp_reb": 1.5,
+   "exp_reb": 1.4,
    "exp_ast": 3.0
   },
   {
@@ -2641,7 +2513,7 @@
    "typ_dd": 0.0274,
    "typ_td": 0.0005,
    "exp_pts": 4.8,
-   "exp_reb": 1.6,
+   "exp_reb": 1.7,
    "exp_ast": 2.8
   },
   {
@@ -2652,12 +2524,12 @@
    "game_id": "401910203",
    "min": 27.8,
    "status": "",
-   "p_dd": 0.0106,
+   "p_dd": 0.0105,
    "p_td": 0.0,
    "typ_dd": 0.01,
    "typ_td": 0.0002,
    "exp_pts": 12.5,
-   "exp_reb": 3.8,
+   "exp_reb": 3.7,
    "exp_ast": 2.3
   },
   {
@@ -2668,13 +2540,13 @@
    "game_id": "401910203",
    "min": 19.4,
    "status": "",
-   "p_dd": 0.0101,
+   "p_dd": 0.01,
    "p_td": 0.0001,
    "typ_dd": 0.0052,
    "typ_td": 0.0004,
    "exp_pts": 12.1,
    "exp_reb": 4.0,
-   "exp_ast": 1.7
+   "exp_ast": 1.6
   },
   {
    "id": 4870562,
@@ -2693,6 +2565,22 @@
    "exp_ast": 0.7
   },
   {
+   "id": 4397014,
+   "name": "Quentin Grimes",
+   "team": "LAL",
+   "opp": "MEM",
+   "game_id": "401910206",
+   "min": 29.0,
+   "status": "",
+   "p_dd": 0.0092,
+   "p_td": 0.0,
+   "typ_dd": 0.012,
+   "typ_td": 0.0001,
+   "exp_pts": 12.4,
+   "exp_reb": 3.1,
+   "exp_ast": 3.1
+  },
+  {
    "id": 4702670,
    "name": "Grant Nelson",
    "team": "BKN",
@@ -2709,22 +2597,6 @@
    "exp_ast": 1.9
   },
   {
-   "id": 4397014,
-   "name": "Quentin Grimes",
-   "team": "LAL",
-   "opp": "MEM",
-   "game_id": "401910206",
-   "min": 29.0,
-   "status": "",
-   "p_dd": 0.0091,
-   "p_td": 0.0,
-   "typ_dd": 0.012,
-   "typ_td": 0.0001,
-   "exp_pts": 12.4,
-   "exp_reb": 3.1,
-   "exp_ast": 3.1
-  },
-  {
    "id": 4278580,
    "name": "Sandro Mamukelashvili",
    "team": "LAL",
@@ -2732,11 +2604,11 @@
    "game_id": "401910206",
    "min": 18.5,
    "status": "",
-   "p_dd": 0.009,
+   "p_dd": 0.0091,
    "p_td": 0.0,
    "typ_dd": 0.0155,
    "typ_td": 0.0001,
-   "exp_pts": 7.6,
+   "exp_pts": 7.7,
    "exp_reb": 3.9,
    "exp_ast": 1.3
   },
@@ -2748,13 +2620,29 @@
    "game_id": "401910201",
    "min": 26.3,
    "status": "",
-   "p_dd": 0.0088,
+   "p_dd": 0.0089,
    "p_td": 0.0001,
    "typ_dd": 0.0074,
    "typ_td": 0.0001,
    "exp_pts": 11.0,
    "exp_reb": 3.4,
    "exp_ast": 3.4
+  },
+  {
+   "id": 4683771,
+   "name": "Ronald Holland II",
+   "team": "DET",
+   "opp": "POR",
+   "game_id": "401910201",
+   "min": 17.5,
+   "status": "",
+   "p_dd": 0.0084,
+   "p_td": 0.0,
+   "typ_dd": 0.0119,
+   "typ_td": 0.0001,
+   "exp_pts": 8.7,
+   "exp_reb": 3.8,
+   "exp_ast": 1.6
   },
   {
    "id": 5106060,
@@ -2768,25 +2656,9 @@
    "p_td": 0.0,
    "typ_dd": 0.0193,
    "typ_td": 0.0001,
-   "exp_pts": 6.3,
+   "exp_pts": 6.2,
    "exp_reb": 3.4,
    "exp_ast": 1.5
-  },
-  {
-   "id": 4683771,
-   "name": "Ronald Holland II",
-   "team": "DET",
-   "opp": "POR",
-   "game_id": "401910201",
-   "min": 17.5,
-   "status": "",
-   "p_dd": 0.0083,
-   "p_td": 0.0,
-   "typ_dd": 0.0119,
-   "typ_td": 0.0001,
-   "exp_pts": 8.7,
-   "exp_reb": 3.8,
-   "exp_ast": 1.6
   },
   {
    "id": 3133626,
@@ -2796,45 +2668,13 @@
    "game_id": "401910195",
    "min": 23.1,
    "status": "",
-   "p_dd": 0.0081,
+   "p_dd": 0.0079,
    "p_td": 0.0,
    "typ_dd": 0.0088,
    "typ_td": 0.0002,
-   "exp_pts": 8.4,
+   "exp_pts": 8.3,
    "exp_reb": 4.0,
    "exp_ast": 1.7
-  },
-  {
-   "id": 4396909,
-   "name": "Aaron Nesmith",
-   "team": "IND",
-   "opp": "DEN",
-   "game_id": "401910203",
-   "min": 29.9,
-   "status": "",
-   "p_dd": 0.0079,
-   "p_td": 0.0001,
-   "typ_dd": 0.003,
-   "typ_td": 0.0002,
-   "exp_pts": 16.0,
-   "exp_reb": 3.6,
-   "exp_ast": 2.4
-  },
-  {
-   "id": 4397020,
-   "name": "Luguentz Dort",
-   "team": "ATL",
-   "opp": "SAS",
-   "game_id": "401910202",
-   "min": 27.8,
-   "status": "",
-   "p_dd": 0.0078,
-   "p_td": 0.0,
-   "typ_dd": 0.002,
-   "typ_td": 0.0001,
-   "exp_pts": 11.6,
-   "exp_reb": 3.9,
-   "exp_ast": 1.5
   },
   {
    "id": 4895758,
@@ -2851,6 +2691,22 @@
    "exp_pts": 3.3,
    "exp_reb": 1.5,
    "exp_ast": 0.8
+  },
+  {
+   "id": 4397020,
+   "name": "Luguentz Dort",
+   "team": "ATL",
+   "opp": "SAS",
+   "game_id": "401910202",
+   "min": 27.8,
+   "status": "",
+   "p_dd": 0.0075,
+   "p_td": 0.0,
+   "typ_dd": 0.002,
+   "typ_td": 0.0001,
+   "exp_pts": 11.5,
+   "exp_reb": 3.9,
+   "exp_ast": 1.5
   },
   {
    "id": 4703889,
@@ -2901,6 +2757,22 @@
    "exp_ast": 1.4
   },
   {
+   "id": 4431785,
+   "name": "Scotty Pippen Jr.",
+   "team": "MEM",
+   "opp": "LAL",
+   "game_id": "401910206",
+   "min": 19.0,
+   "status": "Day-To-Day",
+   "p_dd": 0.0064,
+   "p_td": 0.0002,
+   "typ_dd": 0.0142,
+   "typ_td": 0.001,
+   "exp_pts": 9.9,
+   "exp_reb": 2.3,
+   "exp_ast": 2.6
+  },
+  {
    "id": 3059319,
    "name": "Andrew Wiggins",
    "team": "MIA",
@@ -2915,22 +2787,6 @@
    "exp_pts": 8.8,
    "exp_reb": 3.0,
    "exp_ast": 1.5
-  },
-  {
-   "id": 4431785,
-   "name": "Scotty Pippen Jr.",
-   "team": "MEM",
-   "opp": "LAL",
-   "game_id": "401910206",
-   "min": 19.0,
-   "status": "",
-   "p_dd": 0.0063,
-   "p_td": 0.0002,
-   "typ_dd": 0.0142,
-   "typ_td": 0.001,
-   "exp_pts": 9.8,
-   "exp_reb": 2.3,
-   "exp_ast": 2.6
   },
   {
    "id": 4433225,
@@ -2956,7 +2812,7 @@
    "game_id": "401910199",
    "min": 20.1,
    "status": "",
-   "p_dd": 0.0061,
+   "p_dd": 0.0062,
    "p_td": 0.0001,
    "typ_dd": 0.015,
    "typ_td": 0.0003,
@@ -3009,7 +2865,7 @@
    "typ_dd": 0.0149,
    "typ_td": 0.0002,
    "exp_pts": 4.1,
-   "exp_reb": 3.1,
+   "exp_reb": 3.0,
    "exp_ast": 0.6
   },
   {
@@ -3020,11 +2876,11 @@
    "game_id": "401910200",
    "min": 30.6,
    "status": "",
-   "p_dd": 0.0057,
+   "p_dd": 0.0056,
    "p_td": 0.0001,
    "typ_dd": 0.0039,
    "typ_td": 0.0003,
-   "exp_pts": 19.7,
+   "exp_pts": 19.6,
    "exp_reb": 3.2,
    "exp_ast": 2.4
   },
@@ -3088,7 +2944,7 @@
    "p_td": 0.0,
    "typ_dd": 0.0115,
    "typ_td": 0.0001,
-   "exp_pts": 9.2,
+   "exp_pts": 9.1,
    "exp_reb": 2.1,
    "exp_ast": 2.6
   },
@@ -3099,7 +2955,7 @@
    "opp": "CLE",
    "game_id": "401910196",
    "min": 20.6,
-   "status": "Day-To-Day",
+   "status": "",
    "p_dd": 0.0051,
    "p_td": 0.0,
    "typ_dd": 0.0122,
@@ -3168,9 +3024,9 @@
    "p_td": 0.0,
    "typ_dd": 0.0075,
    "typ_td": 0.0001,
-   "exp_pts": 11.6,
+   "exp_pts": 11.7,
    "exp_reb": 1.9,
-   "exp_ast": 2.5
+   "exp_ast": 2.6
   },
   {
    "id": 4278077,
@@ -3216,7 +3072,7 @@
    "p_td": 0.0001,
    "typ_dd": 0.005,
    "typ_td": 0.0004,
-   "exp_pts": 12.6,
+   "exp_pts": 12.5,
    "exp_reb": 2.1,
    "exp_ast": 2.9
   },
@@ -3248,7 +3104,7 @@
    "p_td": 0.0,
    "typ_dd": 0.0078,
    "typ_td": 0.0001,
-   "exp_pts": 5.7,
+   "exp_pts": 5.6,
    "exp_reb": 3.0,
    "exp_ast": 1.1
   },
@@ -3260,13 +3116,13 @@
    "game_id": "401910195",
    "min": 25.0,
    "status": "",
-   "p_dd": 0.0032,
+   "p_dd": 0.0031,
    "p_td": 0.0,
    "typ_dd": 0.0024,
    "typ_td": 0.0002,
-   "exp_pts": 9.5,
-   "exp_reb": 3.0,
-   "exp_ast": 3.1
+   "exp_pts": 9.4,
+   "exp_reb": 2.9,
+   "exp_ast": 3.0
   },
   {
    "id": 4683935,
@@ -3292,11 +3148,11 @@
    "game_id": "401910205",
    "min": 13.2,
    "status": "",
-   "p_dd": 0.0031,
+   "p_dd": 0.003,
    "p_td": 0.0001,
    "typ_dd": 0.0055,
    "typ_td": 0.0004,
-   "exp_pts": 5.7,
+   "exp_pts": 5.6,
    "exp_reb": 3.7,
    "exp_ast": 0.5
   },
@@ -3381,6 +3237,22 @@
    "exp_ast": 0.9
   },
   {
+   "id": 3157465,
+   "name": "Duncan Robinson",
+   "team": "DET",
+   "opp": "POR",
+   "game_id": "401910201",
+   "min": 29.2,
+   "status": "",
+   "p_dd": 0.0023,
+   "p_td": 0.0,
+   "typ_dd": 0.002,
+   "typ_td": 0.0001,
+   "exp_pts": 14.5,
+   "exp_reb": 2.6,
+   "exp_ast": 2.5
+  },
+  {
    "id": 4683778,
    "name": "Jared McCain",
    "team": "OKC",
@@ -3388,12 +3260,12 @@
    "game_id": "401910195",
    "min": 27.1,
    "status": "",
-   "p_dd": 0.0024,
+   "p_dd": 0.0023,
    "p_td": 0.0,
    "typ_dd": 0.002,
    "typ_td": 0.0001,
-   "exp_pts": 16.0,
-   "exp_reb": 2.9,
+   "exp_pts": 15.8,
+   "exp_reb": 2.8,
    "exp_ast": 1.7
   },
   {
@@ -3408,25 +3280,25 @@
    "p_td": 0.0001,
    "typ_dd": 0.0056,
    "typ_td": 0.0004,
-   "exp_pts": 4.5,
+   "exp_pts": 4.4,
    "exp_reb": 1.6,
    "exp_ast": 1.3
   },
   {
-   "id": 3157465,
-   "name": "Duncan Robinson",
-   "team": "DET",
-   "opp": "POR",
-   "game_id": "401910201",
-   "min": 29.2,
+   "id": 5112087,
+   "name": "Jaylen Wells",
+   "team": "MEM",
+   "opp": "LAL",
+   "game_id": "401910206",
+   "min": 24.5,
    "status": "",
-   "p_dd": 0.0022,
+   "p_dd": 0.0021,
    "p_td": 0.0,
-   "typ_dd": 0.002,
+   "typ_dd": 0.0018,
    "typ_td": 0.0001,
-   "exp_pts": 14.5,
-   "exp_reb": 2.6,
-   "exp_ast": 2.5
+   "exp_pts": 9.0,
+   "exp_reb": 3.2,
+   "exp_ast": 1.2
   },
   {
    "id": 2991139,
@@ -3436,13 +3308,13 @@
    "game_id": "401910203",
    "min": 23.2,
    "status": "",
-   "p_dd": 0.0021,
+   "p_dd": 0.002,
    "p_td": 0.0,
    "typ_dd": 0.0017,
    "typ_td": 0.0001,
    "exp_pts": 5.8,
    "exp_reb": 3.2,
-   "exp_ast": 3.8
+   "exp_ast": 3.7
   },
   {
    "id": 3150844,
@@ -3477,22 +3349,6 @@
    "exp_ast": 0.8
   },
   {
-   "id": 5112087,
-   "name": "Jaylen Wells",
-   "team": "MEM",
-   "opp": "LAL",
-   "game_id": "401910206",
-   "min": 24.5,
-   "status": "",
-   "p_dd": 0.002,
-   "p_td": 0.0,
-   "typ_dd": 0.0018,
-   "typ_td": 0.0001,
-   "exp_pts": 8.9,
-   "exp_reb": 3.1,
-   "exp_ast": 1.2
-  },
-  {
    "id": 4432181,
    "name": "Julian Strawther",
    "team": "DEN",
@@ -3520,7 +3376,7 @@
    "p_td": 0.0,
    "typ_dd": 0.0027,
    "typ_td": 0.0002,
-   "exp_pts": 12.8,
+   "exp_pts": 12.9,
    "exp_reb": 2.5,
    "exp_ast": 1.8
   },
@@ -3589,6 +3445,22 @@
    "exp_ast": 1.5
   },
   {
+   "id": 3914044,
+   "name": "Landry Shamet",
+   "team": "NYK",
+   "opp": "BKN",
+   "game_id": "401910198",
+   "min": 28.0,
+   "status": "",
+   "p_dd": 0.0015,
+   "p_td": 0.0,
+   "typ_dd": 0.0027,
+   "typ_td": 0.0002,
+   "exp_pts": 11.7,
+   "exp_reb": 2.4,
+   "exp_ast": 1.8
+  },
+  {
    "id": 4277956,
    "name": "Jordan Poole",
    "team": "BKN",
@@ -3603,6 +3475,22 @@
    "exp_pts": 9.9,
    "exp_reb": 1.5,
    "exp_ast": 2.1
+  },
+  {
+   "id": 4433137,
+   "name": "Ziaire Williams",
+   "team": "LAL",
+   "opp": "MEM",
+   "game_id": "401910206",
+   "min": 22.3,
+   "status": "",
+   "p_dd": 0.0015,
+   "p_td": 0.0,
+   "typ_dd": 0.0025,
+   "typ_td": 0.0002,
+   "exp_pts": 8.9,
+   "exp_reb": 2.7,
+   "exp_ast": 1.3
   },
   {
    "id": 2991043,
@@ -3621,22 +3509,6 @@
    "exp_ast": 1.6
   },
   {
-   "id": 4433137,
-   "name": "Ziaire Williams",
-   "team": "LAL",
-   "opp": "MEM",
-   "game_id": "401910206",
-   "min": 22.3,
-   "status": "",
-   "p_dd": 0.0014,
-   "p_td": 0.0,
-   "typ_dd": 0.0025,
-   "typ_td": 0.0002,
-   "exp_pts": 8.8,
-   "exp_reb": 2.7,
-   "exp_ast": 1.3
-  },
-  {
    "id": 5214640,
    "name": "Kasparas Jakucionis",
    "team": "MIL",
@@ -3644,7 +3516,7 @@
    "game_id": "401910199",
    "min": 15.5,
    "status": "",
-   "p_dd": 0.0013,
+   "p_dd": 0.0014,
    "p_td": 0.0,
    "typ_dd": 0.003,
    "typ_td": 0.0002,
@@ -3675,7 +3547,7 @@
    "opp": "LAL",
    "game_id": "401910206",
    "min": 22.6,
-   "status": "",
+   "status": "Day-To-Day",
    "p_dd": 0.0012,
    "p_td": 0.0,
    "typ_dd": 0.0024,
@@ -3713,7 +3585,7 @@
    "typ_dd": 0.0025,
    "typ_td": 0.0002,
    "exp_pts": 5.8,
-   "exp_reb": 2.5,
+   "exp_reb": 2.4,
    "exp_ast": 1.6
   },
   {
@@ -3728,7 +3600,7 @@
    "p_td": 0.0,
    "typ_dd": 0.0028,
    "typ_td": 0.0002,
-   "exp_pts": 4.1,
+   "exp_pts": 4.2,
    "exp_reb": 1.4,
    "exp_ast": 1.6
   },
@@ -3826,7 +3698,7 @@
    "typ_td": 0.0001,
    "exp_pts": 5.9,
    "exp_reb": 3.1,
-   "exp_ast": 1.0
+   "exp_ast": 0.9
   },
   {
    "id": 5238230,
@@ -3905,7 +3777,7 @@
    "typ_dd": 0.0018,
    "typ_td": 0.0001,
    "exp_pts": 5.7,
-   "exp_reb": 2.8,
+   "exp_reb": 2.9,
    "exp_ast": 1.5
   },
   {
@@ -3920,7 +3792,7 @@
    "p_td": 0.0,
    "typ_dd": 0.0017,
    "typ_td": 0.0001,
-   "exp_pts": 5.6,
+   "exp_pts": 5.7,
    "exp_reb": 2.7,
    "exp_ast": 1.8
   },
@@ -3952,7 +3824,7 @@
    "p_td": 0.0,
    "typ_dd": 0.0019,
    "typ_td": 0.0001,
-   "exp_pts": 5.4,
+   "exp_pts": 5.3,
    "exp_reb": 2.5,
    "exp_ast": 1.1
   },
@@ -3985,7 +3857,7 @@
    "typ_dd": 0.0018,
    "typ_td": 0.0001,
    "exp_pts": 4.6,
-   "exp_reb": 1.7,
+   "exp_reb": 1.6,
    "exp_ast": 1.0
   }
  ],
@@ -4005,6 +3877,14 @@
    "source": "ESPN",
    "min": 33.3,
    "typ_dd": 0.1904
+  },
+  {
+   "name": "LeBron James",
+   "team": "PHI",
+   "opp": "LAC",
+   "source": "ESPN",
+   "min": 33.0,
+   "typ_dd": 0.2578
   },
   {
    "name": "Jalen Johnson",
@@ -4029,6 +3909,14 @@
    "source": "ESPN",
    "min": 32.6,
    "typ_dd": 0.0249
+  },
+  {
+   "name": "Pascal Siakam",
+   "team": "IND",
+   "opp": "DEN",
+   "source": "ESPN",
+   "min": 32.5,
+   "typ_dd": 0.1019
   },
   {
    "name": "Keegan Murray",
@@ -4063,20 +3951,36 @@
    "typ_dd": 0.052
   },
   {
+   "name": "Brandon Ingram",
+   "team": "LAC",
+   "opp": "PHI",
+   "source": "ESPN",
+   "min": 30.0,
+   "typ_dd": 0.0169
+  },
+  {
+   "name": "Aaron Nesmith",
+   "team": "IND",
+   "opp": "DEN",
+   "source": "ESPN",
+   "min": 29.9,
+   "typ_dd": 0.003
+  },
+  {
+   "name": "Darius Garland",
+   "team": "LAC",
+   "opp": "PHI",
+   "source": "ESPN",
+   "min": 29.5,
+   "typ_dd": 0.1238
+  },
+  {
    "name": "Jaime Jaquez Jr.",
    "team": "MIL",
    "opp": "ORL",
    "source": "ESPN",
    "min": 28.2,
    "typ_dd": 0.0816
-  },
-  {
-   "name": "Landry Shamet",
-   "team": "NYK",
-   "opp": "BKN",
-   "source": "ESPN",
-   "min": 28.0,
-   "typ_dd": 0.0027
   },
   {
    "name": "Ajay Mitchell",
@@ -4133,6 +4037,14 @@
    "source": "ESPN",
    "min": 25.3,
    "typ_dd": 0.0022
+  },
+  {
+   "name": "John Collins",
+   "team": "DET",
+   "opp": "POR",
+   "source": "ESPN",
+   "min": 24.9,
+   "typ_dd": 0.0962
   },
   {
    "name": "De'Anthony Melton",
@@ -4207,6 +4119,14 @@
    "typ_dd": 0.0412
   },
   {
+   "name": "Corey Kispert",
+   "team": "ATL",
+   "opp": "SAS",
+   "source": "ESPN",
+   "min": 19.8,
+   "typ_dd": 0.0259
+  },
+  {
    "name": "Bones Hyland",
    "team": "MIN",
    "opp": "GSW",
@@ -4239,6 +4159,14 @@
    "typ_dd": 0.0568
   },
   {
+   "name": "Robert Williams III",
+   "team": "POR",
+   "opp": "DET",
+   "source": "ESPN",
+   "min": 16.5,
+   "typ_dd": 0.0817
+  },
+  {
    "name": "Isaiah Jackson",
    "team": "LAC",
    "opp": "PHI",
@@ -4253,6 +4181,14 @@
    "source": "ESPN",
    "min": 14.0,
    "typ_dd": 0.0027
+  },
+  {
+   "name": "Tolu Smith",
+   "team": "DET",
+   "opp": "POR",
+   "source": "ESPN",
+   "min": 12.6,
+   "typ_dd": 0.0349
   }
  ],
  "parlay": {
@@ -4262,8 +4198,8 @@
     "name": "Nikola Jokic",
     "team": "DEN",
     "game_id": "401910203",
-    "p_model": 0.7687,
-    "p": 0.7687,
+    "p_model": 0.7678,
+    "p": 0.7678,
     "price": null,
     "book": null,
     "priced": false
@@ -4295,8 +4231,8 @@
     "name": "Giannis Antetokounmpo",
     "team": "MIA",
     "game_id": "401910197",
-    "p_model": 0.5824,
-    "p": 0.5824,
+    "p_model": 0.5834,
+    "p": 0.5834,
     "price": null,
     "book": null,
     "priced": false
@@ -4306,8 +4242,8 @@
     "name": "Domantas Sabonis",
     "team": "SAC",
     "game_id": "401910200",
-    "p_model": 0.5782,
-    "p": 0.5782,
+    "p_model": 0.577,
+    "p": 0.577,
     "price": null,
     "book": null,
     "priced": false
@@ -4317,8 +4253,8 @@
     "name": "Alperen Sengun",
     "team": "HOU",
     "game_id": "401910195",
-    "p_model": 0.516,
-    "p": 0.516,
+    "p_model": 0.5125,
+    "p": 0.5125,
     "price": null,
     "book": null,
     "priced": false
@@ -4341,8 +4277,8 @@
     "total": 30.0,
     "exp_profit": -4.05,
     "roi": -0.1351,
-    "p_profit": 0.2876,
-    "p_lose_all": 0.0246,
+    "p_profit": 0.2862,
+    "p_lose_all": 0.0248,
     "breakeven_hits": 5,
     "can_profit_at": 4,
     "payout_by_hits": {
@@ -4356,30 +4292,30 @@
      ],
      "2": [
       2.95,
-      5.8
+      5.85
      ],
      "3": [
-      10.61,
-      16.69
+      10.62,
+      16.77
      ],
      "4": [
-      23.4,
-      32.48
+      23.39,
+      32.61
      ],
      "5": [
-      41.42,
-      48.54
+      41.45,
+      48.69
      ],
      "6": [
-      67.42,
-      67.42
+      67.63,
+      67.63
      ]
     },
     "score": 2.6,
     "best_price": {
      "exp_profit": -4.05,
      "roi": -0.1351,
-     "p_profit": 0.2876
+     "p_profit": 0.2862
     },
     "rating": 3
    },
@@ -4391,8 +4327,8 @@
     "total": 30.0,
     "exp_profit": -5.87,
     "roi": -0.1956,
-    "p_profit": 0.282,
-    "p_lose_all": 0.1311,
+    "p_profit": 0.2806,
+    "p_lose_all": 0.1319,
     "breakeven_hits": 5,
     "can_profit_at": 5,
     "payout_by_hits": {
@@ -4410,26 +4346,26 @@
      ],
      "3": [
       3.49,
-      6.94
+      6.99
      ],
      "4": [
       16.19,
-      26.68
+      26.83
      ],
      "5": [
-      44.43,
-      56.38
+      44.46,
+      56.64
      ],
      "6": [
-      100.42,
-      100.42
+      100.87,
+      100.87
      ]
     },
     "score": 2.0,
     "best_price": {
      "exp_profit": -5.87,
      "roi": -0.1956,
-     "p_profit": 0.282
+     "p_profit": 0.2806
     },
     "rating": 2
    }
