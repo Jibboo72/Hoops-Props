@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T06:08+00:00",
+ "generated": "2026-12-28T23:18+00:00",
  "games": [
   {
    "id": "401910207",
@@ -8,7 +8,7 @@
    "away": "NOP",
    "home": "TOR",
    "total": 223.5,
-   "spread_home": -5.5
+   "spread_home": -4.5
   },
   {
    "id": "401910208",
@@ -16,14 +16,14 @@
    "away": "CLE",
    "home": "BOS",
    "total": 222.5,
-   "spread_home": -10.5
+   "spread_home": -9.5
   },
   {
    "id": "401910209",
    "start": "2026-12-29T02:00Z",
    "away": "GSW",
    "home": "PHX",
-   "total": 218.5,
+   "total": 219.5,
    "spread_home": -9.5
   },
   {
@@ -32,7 +32,7 @@
    "away": "MIN",
    "home": "DEN",
    "total": 229.5,
-   "spread_home": -5.5
+   "spread_home": -6.5
   }
  ],
  "players": [
@@ -204,7 +204,7 @@
    "game_id": "401910209",
    "min": 32.8,
    "status": "",
-   "p_dd": 0.1531,
+   "p_dd": 0.1538,
    "p_td": 0.0054,
    "typ_dd": 0.1047,
    "typ_td": 0.002,
@@ -252,12 +252,12 @@
    "game_id": "401910209",
    "min": 31.7,
    "status": "",
-   "p_dd": 0.1244,
+   "p_dd": 0.125,
    "p_td": 0.0004,
    "typ_dd": 0.1184,
    "typ_td": 0.0001,
    "exp_pts": 16.5,
-   "exp_reb": 6.2,
+   "exp_reb": 6.3,
    "exp_ast": 2.8
   },
   {
@@ -316,11 +316,11 @@
    "game_id": "401910209",
    "min": 16.1,
    "status": "",
-   "p_dd": 0.0854,
+   "p_dd": 0.0856,
    "p_td": 0.0001,
    "typ_dd": 0.1725,
    "typ_td": 0.0006,
-   "exp_pts": 7.7,
+   "exp_pts": 7.8,
    "exp_reb": 5.6,
    "exp_ast": 1.0
   },
@@ -396,7 +396,7 @@
    "game_id": "401910209",
    "min": 34.9,
    "status": "",
-   "p_dd": 0.0609,
+   "p_dd": 0.0612,
    "p_td": 0.0009,
    "typ_dd": 0.0362,
    "typ_td": 0.0001,
@@ -405,20 +405,20 @@
    "exp_ast": 5.1
   },
   {
-   "id": 4433247,
-   "name": "Jonathan Kuminga",
-   "team": "MIN",
-   "opp": "DEN",
+   "id": 4066648,
+   "name": "Rui Hachimura",
+   "team": "DEN",
+   "opp": "MIN",
    "game_id": "401910210",
-   "min": 29.3,
+   "min": 28.6,
    "status": "Day-To-Day",
-   "p_dd": 0.0591,
-   "p_td": 0.0001,
-   "typ_dd": 0.0326,
+   "p_dd": 0.0555,
+   "p_td": 0.0,
+   "typ_dd": 0.0527,
    "typ_td": 0.0002,
-   "exp_pts": 14.3,
-   "exp_reb": 5.6,
-   "exp_ast": 2.4
+   "exp_pts": 13.3,
+   "exp_reb": 5.3,
+   "exp_ast": 1.3
   },
   {
    "id": 3078576,
@@ -444,11 +444,11 @@
    "game_id": "401910209",
    "min": 32.6,
    "status": "",
-   "p_dd": 0.0499,
+   "p_dd": 0.0502,
    "p_td": 0.0007,
    "typ_dd": 0.0446,
    "typ_td": 0.0001,
-   "exp_pts": 16.3,
+   "exp_pts": 16.4,
    "exp_reb": 4.7,
    "exp_ast": 3.8
   },
@@ -540,7 +540,7 @@
    "game_id": "401910209",
    "min": 18.0,
    "status": "",
-   "p_dd": 0.0372,
+   "p_dd": 0.0374,
    "p_td": 0.0,
    "typ_dd": 0.0693,
    "typ_td": 0.0002,
@@ -556,7 +556,7 @@
    "game_id": "401910209",
    "min": 27.1,
    "status": "",
-   "p_dd": 0.0344,
+   "p_dd": 0.0346,
    "p_td": 0.0005,
    "typ_dd": 0.0377,
    "typ_td": 0.0007,
@@ -620,7 +620,7 @@
    "game_id": "401910209",
    "min": 27.4,
    "status": "",
-   "p_dd": 0.0325,
+   "p_dd": 0.0327,
    "p_td": 0.0003,
    "typ_dd": 0.0389,
    "typ_td": 0.0001,
@@ -684,7 +684,7 @@
    "game_id": "401910209",
    "min": 22.8,
    "status": "",
-   "p_dd": 0.0213,
+   "p_dd": 0.0214,
    "p_td": 0.0,
    "typ_dd": 0.0392,
    "typ_td": 0.0001,
@@ -796,7 +796,7 @@
    "game_id": "401910209",
    "min": 22.4,
    "status": "",
-   "p_dd": 0.0132,
+   "p_dd": 0.0133,
    "p_td": 0.0,
    "typ_dd": 0.0134,
    "typ_td": 0.0001,
@@ -979,6 +979,22 @@
    "exp_pts": 4.2,
    "exp_reb": 4.8,
    "exp_ast": 0.9
+  },
+  {
+   "id": 3978,
+   "name": "DeMar DeRozan",
+   "team": "DEN",
+   "opp": "MIN",
+   "game_id": "401910210",
+   "min": 22.1,
+   "status": "",
+   "p_dd": 0.0063,
+   "p_td": 0.0,
+   "typ_dd": 0.0125,
+   "typ_td": 0.0001,
+   "exp_pts": 12.0,
+   "exp_reb": 2.6,
+   "exp_ast": 2.6
   },
   {
    "id": 4683689,
@@ -1216,7 +1232,7 @@
    "p_td": 0.0001,
    "typ_dd": 0.0038,
    "typ_td": 0.0003,
-   "exp_pts": 5.6,
+   "exp_pts": 5.7,
    "exp_reb": 1.7,
    "exp_ast": 2.2
   },
@@ -1319,20 +1335,20 @@
    "typ_dd": 0.0616
   },
   {
+   "name": "Jonathan Kuminga",
+   "team": "MIN",
+   "opp": "DEN",
+   "source": "ESPN",
+   "min": 29.3,
+   "typ_dd": 0.0326
+  },
+  {
    "name": "Dillon Brooks",
    "team": "PHX",
    "opp": "GSW",
    "source": "ESPN",
    "min": 29.1,
    "typ_dd": 0.0025
-  },
-  {
-   "name": "Rui Hachimura",
-   "team": "DEN",
-   "opp": "MIN",
-   "source": "ESPN",
-   "min": 28.6,
-   "typ_dd": 0.0527
   },
   {
    "name": "Draymond Green",
@@ -1357,14 +1373,6 @@
    "source": "ESPN",
    "min": 22.3,
    "typ_dd": 0.0035
-  },
-  {
-   "name": "DeMar DeRozan",
-   "team": "DEN",
-   "opp": "MIN",
-   "source": "ESPN",
-   "min": 22.1,
-   "typ_dd": 0.0125
   },
   {
    "name": "Bones Hyland",
@@ -1470,9 +1478,9 @@
   ],
   "calibration": {
    "k": 1.0,
-   "picks": 375,
-   "hits": 202,
-   "expected": 191.53
+   "picks": 380,
+   "hits": 207,
+   "expected": 194.82
   },
   "priced_legs": 0,
   "books_with_all_6": [],
