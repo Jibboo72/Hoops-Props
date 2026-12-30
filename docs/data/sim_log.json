@@ -396290,7 +396290,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -396842,7 +396842,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -396866,7 +396866,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -397106,7 +397106,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -397490,7 +397490,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -397706,7 +397706,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -397922,7 +397922,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -398258,7 +398258,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -398426,7 +398426,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -398522,7 +398522,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -398834,7 +398834,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -398882,7 +398882,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -399002,7 +399002,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -399146,7 +399146,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -399290,7 +399290,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -399362,7 +399362,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -399554,7 +399554,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -399794,7 +399794,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -399890,7 +399890,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -400034,7 +400034,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -400202,7 +400202,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -400658,7 +400658,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -400706,7 +400706,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -401162,7 +401162,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -401186,7 +401186,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -401282,7 +401282,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -401306,7 +401306,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -401810,7 +401810,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -402074,7 +402074,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -402170,7 +402170,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -402290,7 +402290,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -402482,7 +402482,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -402842,7 +402842,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -402866,7 +402866,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -403058,7 +403058,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T06:58+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -403250,7 +403250,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T20:43+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -403274,7 +403274,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T20:43+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -403370,7 +403370,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-29T20:43+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -403394,7 +403394,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-30T01:39+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -403418,7 +403418,7 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-30T01:39+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -409730,6 +409730,366 @@
   "flag": false,
   "likely": false,
   "logged": "2026-12-30T06:06+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910221",
+  "player_id": 4684272,
+  "name": "Ja'Kobe Walter",
+  "team": "TOR",
+  "opp": "WAS",
+  "market": "ast_o1.5",
+  "kind": "watch",
+  "p": 0.5039,
+  "p_model": 0.5039,
+  "p_mkt": null,
+  "fair": -102,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 27.7,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910221",
+  "player_id": 5238230,
+  "name": "Tre Johnson",
+  "team": "WAS",
+  "opp": "TOR",
+  "market": "ast_u1.5",
+  "kind": "watch",
+  "p": 0.6492,
+  "p_model": 0.6492,
+  "p_mkt": null,
+  "fair": -185,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 20.3,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910222",
+  "player_id": 4278067,
+  "name": "Nic Claxton",
+  "team": "CHI",
+  "opp": "BOS",
+  "market": "ast_u2.5",
+  "kind": "watch",
+  "p": 0.5994,
+  "p_model": 0.5994,
+  "p_mkt": null,
+  "fair": -150,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 25.4,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910225",
+  "player_id": 4684740,
+  "name": "Amen Thompson",
+  "team": "HOU",
+  "opp": "GSW",
+  "market": "ast_o3.5",
+  "kind": "watch",
+  "p": 0.4843,
+  "p_model": 0.4843,
+  "p_mkt": null,
+  "fair": 106,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 33.7,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910225",
+  "player_id": 4709138,
+  "name": "Brandin Podziemski",
+  "team": "GSW",
+  "opp": "HOU",
+  "market": "ast_u3.5",
+  "kind": "watch",
+  "p": 0.4938,
+  "p_model": 0.4938,
+  "p_mkt": null,
+  "fair": 103,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 32.4,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910225",
+  "player_id": 2991230,
+  "name": "Fred VanVleet",
+  "team": "HOU",
+  "opp": "GSW",
+  "market": "ast_u4.5",
+  "kind": "watch",
+  "p": 0.5165,
+  "p_model": 0.5165,
+  "p_mkt": null,
+  "fair": -107,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 29.4,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910225",
+  "player_id": 4711272,
+  "name": "Reed Sheppard",
+  "team": "HOU",
+  "opp": "GSW",
+  "market": "reb_o1.5",
+  "kind": "watch",
+  "p": 0.5618,
+  "p_model": 0.5618,
+  "p_mkt": null,
+  "fair": -128,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 21.1,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910223",
+  "player_id": 2581018,
+  "name": "Kentavious Caldwell-Pope",
+  "team": "PHI",
+  "opp": "PHX",
+  "market": "reb_u2.5",
+  "kind": "watch",
+  "p": 0.6135,
+  "p_model": 0.6135,
+  "p_mkt": null,
+  "fair": -159,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 21.1,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910223",
+  "player_id": 4278402,
+  "name": "Jordan Goodwin",
+  "team": "PHX",
+  "opp": "PHI",
+  "market": "reb_o4.5",
+  "kind": "watch",
+  "p": 0.4569,
+  "p_model": 0.4569,
+  "p_mkt": null,
+  "fair": 119,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 22.4,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910221",
+  "player_id": 5093267,
+  "name": "Collin Murray-Boyles",
+  "team": "TOR",
+  "opp": "WAS",
+  "market": "reb_o6.5",
+  "kind": "watch",
+  "p": 0.4307,
+  "p_model": 0.4307,
+  "p_mkt": null,
+  "fair": 132,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 25.5,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910224",
+  "player_id": 4066336,
+  "name": "Lauri Markkanen",
+  "team": "UTA",
+  "opp": "NYK",
+  "market": "reb_u6.5",
+  "kind": "watch",
+  "p": 0.5291,
+  "p_model": 0.5291,
+  "p_mkt": null,
+  "fair": -112,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 33.7,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910225",
+  "player_id": 5175737,
+  "name": "Yaxel Lendeborg",
+  "team": "GSW",
+  "opp": "HOU",
+  "market": "reb_u6.5",
+  "kind": "watch",
+  "p": 0.5143,
+  "p_model": 0.5143,
+  "p_mkt": null,
+  "fair": -106,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 32.6,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910225",
+  "player_id": 4871144,
+  "name": "Alperen Sengun",
+  "team": "HOU",
+  "opp": "GSW",
+  "market": "reb_o9.5",
+  "kind": "watch",
+  "p": 0.4287,
+  "p_model": 0.4287,
+  "p_mkt": null,
+  "fair": 133,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 34.2,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910225",
+  "player_id": 4871144,
+  "name": "Alperen Sengun",
+  "team": "HOU",
+  "opp": "GSW",
+  "market": "reb_u9.5",
+  "kind": "watch",
+  "p": 0.5713,
+  "p_model": 0.5713,
+  "p_mkt": null,
+  "fair": -133,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 34.2,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2026-12-30",
+  "game_id": "401910225",
+  "player_id": 2991235,
+  "name": "Steven Adams",
+  "team": "HOU",
+  "opp": "GSW",
+  "market": "thr_u1.5",
+  "kind": "watch",
+  "p": 0.9982,
+  "p_model": 0.9982,
+  "p_mkt": null,
+  "fair": -9900,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 16.2,
+  "flag": false,
+  "likely": false,
+  "logged": "2026-12-30T20:11+00:00",
   "status": "pending",
   "units": null
  }
