@@ -417554,7 +417554,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -417650,7 +417650,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -417674,7 +417674,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -417698,7 +417698,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -417794,7 +417794,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -417842,7 +417842,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -418154,7 +418154,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -418298,7 +418298,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -418418,7 +418418,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -418562,7 +418562,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -418874,7 +418874,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -419258,7 +419258,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -419330,7 +419330,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -419378,7 +419378,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -419402,7 +419402,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -419498,7 +419498,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -419618,7 +419618,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -419690,7 +419690,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -419810,7 +419810,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -419954,7 +419954,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -420098,7 +420098,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -420242,7 +420242,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -420338,7 +420338,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -420434,7 +420434,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -420554,7 +420554,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -420746,7 +420746,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -420890,7 +420890,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "void",
   "units": null
  },
  {
@@ -421010,7 +421010,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -421226,7 +421226,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -421370,7 +421370,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -421490,7 +421490,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -421778,7 +421778,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -421802,7 +421802,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -422177,8 +422177,8 @@
   "flag": false,
   "likely": true,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
-  "units": null
+  "status": "win",
+  "units": 0.455
  },
  {
   "date": "2027-01-01",
@@ -422206,8 +422206,8 @@
   "flag": false,
   "likely": true,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
-  "units": null
+  "status": "void",
+  "units": 0.0
  },
  {
   "date": "2027-01-01",
@@ -422235,8 +422235,8 @@
   "flag": false,
   "likely": true,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
-  "units": null
+  "status": "win",
+  "units": 0.719
  },
  {
   "date": "2027-01-01",
@@ -422293,8 +422293,8 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
-  "units": null
+  "status": "loss",
+  "units": -1.0
  },
  {
   "date": "2027-01-01",
@@ -422492,8 +422492,8 @@
   "flag": false,
   "likely": true,
   "logged": "2027-01-01T06:40+00:00",
-  "status": "pending",
-  "units": null
+  "status": "void",
+  "units": 0.0
  },
  {
   "date": "2027-01-01",
@@ -422683,7 +422683,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T20:48+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -422707,7 +422707,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T20:48+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -422875,7 +422875,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T20:48+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -423139,7 +423139,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T20:48+00:00",
-  "status": "pending",
+  "status": "win",
   "units": null
  },
  {
@@ -423451,7 +423451,7 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T20:48+00:00",
-  "status": "pending",
+  "status": "loss",
   "units": null
  },
  {
@@ -423827,8 +423827,8 @@
   "flag": false,
   "likely": true,
   "logged": "2027-01-01T20:48+00:00",
-  "status": "pending",
-  "units": null
+  "status": "loss",
+  "units": -1.0
  },
  {
   "date": "2027-01-01",
@@ -423859,8 +423859,8 @@
   "flag": false,
   "likely": false,
   "logged": "2027-01-01T20:48+00:00",
-  "status": "pending",
-  "units": null
+  "status": "win",
+  "units": 1.3
  },
  {
   "date": "2027-01-01",
@@ -424011,6 +424011,30 @@
   "flag": false,
   "likely": true,
   "logged": "2027-01-01T20:48+00:00",
+  "status": "pending",
+  "units": null
+ },
+ {
+  "date": "2027-01-01",
+  "game_id": "401910240",
+  "player_id": 4251,
+  "name": "Paul George",
+  "team": "BOS",
+  "opp": "UTA",
+  "market": "reb_o5.5",
+  "kind": "watch",
+  "p": 0.3867,
+  "p_model": 0.3867,
+  "p_mkt": null,
+  "fair": 159,
+  "price": null,
+  "book": null,
+  "prices": null,
+  "ev": null,
+  "min": 31.6,
+  "flag": false,
+  "likely": false,
+  "logged": "2027-01-02T01:55+00:00",
   "status": "pending",
   "units": null
  }
